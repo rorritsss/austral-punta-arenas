@@ -1,0 +1,116 @@
+// Estilo real de las casas por barrio, tomado de Street View. Lo mantiene el agente de barrios.
+// Clave = nombre exacto del barrio en el mapa. m: T tinglado de madera | E estuco | L ladrillo. pisos: 1 o 2.
+// muros/techos: 1 a 3 colores hex que se reparten entre las casas del barrio.
+window.ESTILOS_BARRIOS = {
+  "San Miguel": { m: "T", muros: ["#4fb89a","#e6d3a8","#d9a441"], techos: ["#9a3b34","#4f9a6a"], pisos: 1, iguales: false },
+  "Cerro de la Cruz": { m: "T", muros: ["#d9a04e","#e8e4da","#5a8fb0"], techos: ["#a33a35","#6f8f7f"], pisos: 1, iguales: false },
+  "Barrio Croata": { m: "T", muros: ["#d6a55c","#7fb07a","#ece6d8"], techos: ["#5d8a4a","#8a8f94"], pisos: 1, iguales: false },
+  "Juan Ladrilleros": { m: "T", muros: ["#6fc1b4","#e2d49a"], techos: ["#8a8f94"], pisos: 1, iguales: false },
+  "Zanjón Río de la Mano": { m: "T", muros: ["#e6e1dc","#e3b62f","#7c9a4a"], techos: ["#7d8790","#3f6fa8"], pisos: 1, iguales: false },
+  "18 de Septiembre": { m: "T", muros: ["#a9adb0","#c98a86","#e9dcc0"], techos: ["#b0463c","#5f8f6a"], pisos: 1, iguales: false },
+  "Carlos Bories": { m: "T", muros: ["#ece8df","#ead9a6","#8fd07a"], techos: ["#4f8f5a","#a8404a"], pisos: 1, iguales: false },
+  "Jorge Cvitanic": { m: "T", muros: ["#8a2f2c","#e6e0c4","#a8683f"], techos: ["#6f757a","#9a5a3a"], pisos: 1, iguales: false },
+  "Centro de Punta Arenas": { m: "E", muros: ["#e8dfc8","#c9a56a","#2f5fb0"], techos: ["#7a7f85","#9a3b34"], pisos: 2, iguales: false },
+  "Carlos Ibáñez": { m: "T", muros: ["#ecebe8","#d9c9a0","#b5533f"], techos: ["#6a7078","#a8483c"], pisos: 1, iguales: false },
+  "Nuevo Horizonte": { m: "T", muros: ["#e6d36a","#e8e6e0","#5a9ac0"], techos: ["#8a8d8a"], pisos: 1, iguales: false },
+  "Lord Cochrane": { m: "T", muros: ["#d8d2c4","#e3c98a","#b9bcc0"], techos: ["#7a7f84","#b03a3a"], pisos: 1, iguales: false },
+  "Los Carrera": { m: "T", muros: ["#ecebe6","#c9c2b0"], techos: ["#b8323c","#5a5f66"], pisos: 1, iguales: false },
+  "Gobernador Viel": { m: "T", muros: ["#e3d6a4","#a86a4a","#ece8e0"], techos: ["#7f858a","#b03a30"], pisos: 1, iguales: false },
+  "Alfredo Lorca": { m: "T", muros: ["#b9bcc0","#ecebe6","#b0403a"], techos: ["#7f858a"], pisos: 1, iguales: false },
+  "El Pingüino": { m: "T", muros: ["#d9c98a","#e6e2d8"], techos: ["#a8362f","#6e7f96"], pisos: 1, iguales: false },
+  "Obrera": { m: "T", muros: ["#efeae0","#7fae8c","#e8d9b0"], techos: ["#a8402f","#5f8a4a"], pisos: 1, iguales: false },
+  "Villa Los Españoles": { m: "L", muros: ["#b5463a","#e8e6e0"], techos: ["#6f757c","#c0504a"], pisos: 1, iguales: false },
+  "Cardenal Silva Henríquez": { m: "E", muros: ["#2f6fc4","#d9cdb8"], techos: ["#7a7f85"], pisos: 2, iguales: true },
+  "Monseñor Boric": { m: "T", muros: ["#9a5a34","#e4e2dc"], techos: ["#8b8f92"], pisos: 1, iguales: false },
+  "Barrio Sur": { m: "T", muros: ["#c9793f","#e3d3a0","#ece8e0"], techos: ["#b5404a","#4f9a7a"], pisos: 1, iguales: false },
+  "Manuel Chaparro": { m: "T", muros: ["#e9e7e0","#c9a86a"], techos: ["#3f8f6a","#6f757a"], pisos: 1, iguales: false },
+  "Hermes": { m: "T", muros: ["#e9e7e2","#5f8f7a","#d9a890"], techos: ["#55656a","#4f8f6a"], pisos: 1, iguales: false },
+  "Archipiélago de Chiloé": { m: "T", muros: ["#e8e4d8","#7a4a38"], techos: ["#9a9c98"], pisos: 1, iguales: true },
+  "Pedro Aguirre Cerda": { m: "T", muros: ["#e9e9e6","#3fae9a"], techos: ["#8a9a94"], pisos: 1, iguales: false },
+  "Playa Norte": { m: "T", muros: ["#e6d5a8","#f0ece4","#d9c04a"], techos: ["#4f565c","#b0483c"], pisos: 1, iguales: false },
+  "Fitz Roy": { m: "T", muros: ["#7a4a34","#3f9ac0","#e6dfd0"], techos: ["#b0483c","#6a7a8a"], pisos: 1, iguales: false },
+  "Altos del Bosque": { m: "T", muros: ["#7a2f28","#e4dfd2"], techos: ["#5a4038"], pisos: 2, iguales: true },
+  "Barrio Prat": { m: "T", muros: ["#c9d24a","#cfc4a8","#e6dcb8"], techos: ["#a8483c","#6f757a"], pisos: 1, iguales: false },
+  "Aves Australes": { m: "E", muros: ["#e4e0d2","#d9d05a","#c9b89a"], techos: ["#8a8272"], pisos: 1, iguales: true },
+  "Villa Las Nieves": { m: "T", muros: ["#b5532f","#eeeeea","#d2a550"], techos: ["#8f9496"], pisos: 1, iguales: true },
+  "Santos Mardones": { m: "T", muros: ["#ecebe6","#d9cdb8"], techos: ["#4fa86a","#b0483c"], pisos: 1, iguales: false },
+  "Alto Bulnes II": { m: "T", muros: ["#d9903f","#7fcf9a","#3f7fcf"], techos: ["#4fa87a","#b04a4a"], pisos: 1, iguales: false },
+  "Villa Torres del Paine": { m: "E", muros: ["#eceae6","#b5482f"], techos: ["#b03a3a","#3f6fb0"], pisos: 1, iguales: false },
+  "Villa Selknam": { m: "E", muros: ["#ecebe6","#c9703a","#3f7ab0"], techos: ["#8f9498","#4f6a60"], pisos: 1, iguales: true },
+  "Camilo Henríquez": { m: "T", muros: ["#7a4a34","#e6e4de","#2f66b0"], techos: ["#8f9498","#4f9a6a"], pisos: 1, iguales: false },
+  "Diego Portales": { m: "T", muros: ["#e3dcc0","#ecebe6","#d9c04a"], techos: ["#b0403a","#3f7fc0"], pisos: 1, iguales: false },
+  "Población Naval Bermudez": { m: "T", muros: ["#e6e6e4"], techos: ["#b03a3a"], pisos: 2, iguales: true },
+  "Nueva Independencia": { m: "T", muros: ["#e6e4de","#3fb89a","#a8553f"], techos: ["#8a8f94","#5a6068"], pisos: 1, iguales: false },
+  "29 de Diciembre": { m: "T", muros: ["#ecebe6","#d9805a"], techos: ["#2f7fc0","#4f9a6a"], pisos: 1, iguales: false },
+  "Nelda Panicucci": { m: "T", muros: ["#eceee8","#8fa880"], techos: ["#2f7fd0"], pisos: 2, iguales: true },
+  "Cecil Rasmussen": { m: "E", muros: ["#eceae4","#a85a44"], techos: ["#5f9a7a","#8a7a6a"], pisos: 1, iguales: false },
+  "Villa Tehuelche": { m: "T", muros: ["#e9e8e2"], techos: ["#8a8f92"], pisos: 2, iguales: true },
+  "Villa Sendero Austral": { m: "T", muros: ["#e3dcc4","#b5463f","#c9803f"], techos: ["#7a7448"], pisos: 1, iguales: true },
+  "Santa Ana": { m: "T", muros: ["#e6e4dc","#c9553f","#8fb0d0"], techos: ["#3f8f5a","#b0403a"], pisos: 1, iguales: false },
+  "El Golf": { m: "E", muros: ["#f0eee8","#b0483c"], techos: ["#c03a3a","#b5a888"], pisos: 2, iguales: false },
+  "Juan Pablo II": { m: "T", muros: ["#e9e8e0","#7fcfb0","#e3d9a0"], techos: ["#8a8f94","#3f6fb0"], pisos: 1, iguales: false },
+  "El Ovejero": { m: "E", muros: ["#e3d8c0","#b5553f"], techos: ["#a8603f","#7a7f84"], pisos: 1, iguales: false },
+  "Javier Palacios": { m: "T", muros: ["#ececea","#3f7fc0","#e6e0c0"], techos: ["#8a9a9a","#b0483c"], pisos: 1, iguales: false },
+  "Villa Split": { m: "T", muros: ["#ecece8"], techos: ["#4f5a66","#b0503a"], pisos: 2, iguales: true },
+  "Barceló Lira": { m: "E", muros: ["#e9e2d0","#eceae6","#b5654f"], techos: ["#b0303a","#6f757a"], pisos: 1, iguales: false },
+  "Los Pioneros": { m: "T", muros: ["#ecebe6","#c9b58a","#5a5f5a"], techos: ["#8a8f94","#b04a3a"], pisos: 1, iguales: false },
+  "Villa Cervinia": { m: "E", muros: ["#b5553f","#ecebe6","#8a8a7a"], techos: ["#3f7a5a","#5f8fc0"], pisos: 2, iguales: false },
+  "Independencia": { m: "T", muros: ["#ecebe4","#3fb8a8","#5a7fc0"], techos: ["#b0403a","#7a7f84"], pisos: 1, iguales: false },
+  "Club Hípico": { m: "T", muros: ["#cfd6dc","#8a6a4a","#ecebe6"], techos: ["#5a5560","#4fa87a"], pisos: 1, iguales: false },
+  "Bicentenario": { m: "T", muros: ["#d9cdb5","#b5804a"], techos: ["#bfc0bc","#a8403a"], pisos: 1, iguales: true },
+  "Costanera Sur": { m: "T", muros: ["#b9bcc0","#8a4a3a"], techos: ["#6f757a"], pisos: 1, iguales: false },
+  "Villa Suiza": { m: "L", muros: ["#a8483c","#e6e2da"], techos: ["#c9963f","#3f9a5a"], pisos: 1, iguales: true },
+  "Manantiales": { m: "T", muros: ["#ececea","#a8323a"], techos: ["#b0403f","#5a6a7a"], pisos: 1, iguales: true },
+  "Población Jardín de la Patagonia Etapa 2": { m: "T", muros: ["#8a8a3a","#e3c9a0"], techos: ["#a8323a","#8fa07a"], pisos: 2, iguales: true },
+  "Sandy Point": { m: "E", muros: ["#ecebe6","#4a4a4a"], techos: ["#5a6068"], pisos: 2, iguales: false },
+  "Claudio Bustos": { m: "T", muros: ["#e6dcc0","#a8323a","#ecebe6"], techos: ["#3f7fc0","#8a8f94"], pisos: 1, iguales: false },
+  "Población Jardín de la Patagonia Etapa 1": { m: "T", muros: ["#ecebe6","#d9b89a"], techos: ["#8a2f35","#5fa05a"], pisos: 2, iguales: true },
+  "Villa Friburgo": { m: "T", muros: ["#e6dcb0","#8a3a34","#a8683f"], techos: ["#c0443f","#5a5f66"], pisos: 1, iguales: true },
+  "Loteo del Mar": { m: "T", muros: ["#e6e2d4","#cfc9b5","#b5553f"], techos: ["#8a8f94","#b0403a"], pisos: 2, iguales: false },
+  "Villa Los Flamencos": { m: "T", muros: ["#e3dcc0","#c9703f","#d9c0a0"], techos: ["#b9bcc0","#3f7fc0"], pisos: 1, iguales: true },
+  "Loteo Hornillas": { m: "T", muros: ["#c9b58a","#ecebe6"], techos: ["#5f8fc0","#8a8f94"], pisos: 1, iguales: false },
+  "Población Jardín de la Patagonia Etapa 4": { m: "T", muros: ["#a8683f","#8a8a3a","#c0353a"], techos: ["#3f4448","#a8323a"], pisos: 1, iguales: true },
+  "Villa General del Canto": { m: "T", muros: ["#c0353a","#b5653f","#8a8a3a"], techos: ["#3f4448","#5a9a5a"], pisos: 1, iguales: true },
+  "Villa Zurich": { m: "T", muros: ["#8a9060","#5f8fc0","#e3d8b0"], techos: ["#5a4038","#5a6068"], pisos: 2, iguales: false },
+  "Loteo del Estero": { m: "T", muros: ["#ecece8","#a8683f"], techos: ["#5a4540"], pisos: 2, iguales: true },
+  "Villa Santa Inés": { m: "T", muros: ["#e3d9b0","#a8483c"], techos: ["#b0403a","#8a8f94"], pisos: 1, iguales: false },
+  "Villa Helvecia": { m: "E", muros: ["#8a7a6a","#ecebe6","#c9b58a"], techos: ["#4a4a4c","#c0353a"], pisos: 1, iguales: false },
+  "Villa Portal del Estrecho": { m: "T", muros: ["#e6e0c8","#b03a2a"], techos: ["#b0403f","#6f6a70"], pisos: 1, iguales: true },
+  "Villa El Bosque": { m: "E", muros: ["#d9553a","#e3b85a","#ecebe6"], techos: ["#6f757a"], pisos: 2, iguales: false },
+  "Villa Berna": { m: "T", muros: ["#e3dcc8","#a8683f"], techos: ["#5a4a44","#8a8f94"], pisos: 1, iguales: false },
+  "Población Jardín de la Patagonia Etapa 3": { m: "T", muros: ["#c0353a","#b5653f","#8a8a3a"], techos: ["#3f4448","#5a9a5a"], pisos: 1, iguales: true },
+  "Loteo Bellavista": { m: "T", muros: ["#a8683f","#8a9a6a"], techos: ["#5a4038"], pisos: 2, iguales: false },
+  "Villa Anef": { m: "T", muros: ["#ecebe4","#e3dcc0"], techos: ["#8a8088","#c0353f"], pisos: 2, iguales: true },
+};
+
+// Zonas puntuales pedidas desde el MODO EDITOR. x, z = centro en coordenadas del juego; r = radio en metros.
+// min/max = área de la planta en m² a la que aplica (por defecto solo casas: hasta 260 m²). m: T | E | L | P | G.
+window.ESTILOS_ZONAS = [
+  // --- Nota #9 (Lomas del Estrecho; Street View 2026-12-09): casas pareadas de 2 pisos con
+  //     tinglado horizontal y techo de teja asfáltica gris oscuro. Junto a las plazas son terracota; el resto blanco, crema, verde oscuro, rojo y café.
+  { x: -1518, z: 2352, r: 30, m: "T", muros: ["#b5552f", "#a84f2e", "#b5552f", "#8a4a36"], techos: ["#4a4a4c", "#5a5650"], pisos: 2, max: 450 },
+  { x: -1500, z: 2415, r: 175, m: "T", muros: ["#ecebe6", "#e3dccb", "#3f5f52", "#b0403a", "#ecebe6", "#5a4a44", "#d9d2c0", "#8a5a44"], techos: ["#3a3d42", "#4a4a4c", "#6a6458"], pisos: 2, max: 450 },
+  // --- Notas #4 y #5 (El Ovejero / Claudio Bustos / Los Jazmines). Las más chicas primero.
+  // casa esquina Claudio Bustos con Río Canelo: muro de ladrillo pintado rojo, techo verde agua
+  { x: -127, z: -2660, r: 13, m: "L", muros: ["#b8403a"], techos: ["#3f9a8a"], pisos: 1, max: 300 },
+  // condominio de bloques de 4 pisos entre Río Canelo y El Ovejero (durazno, beige, rojo oscuro, verde pálido) + bloque hacia Los Jazmines
+  { x: -103, z: -2704, r: 30, m: "E", muros: ["#cfc8b4", "#d6cdb8", "#c9c0aa"], techos: ["#5f5a56"], pisos: 4, min: 100, max: 3000 },
+  { x: -124.5, z: -2725, r: 30, m: "E", muros: ["#e3c3a8", "#d9cdb0", "#9a3a36", "#bcd0b4"], techos: ["#6a6460"], pisos: 4, min: 100, max: 3000 },
+  { x: -147, z: -2747.6, r: 30, m: "E", muros: ["#e3c3a8", "#9a3a36", "#d9cdb0"], techos: ["#6a6460"], pisos: 4, min: 100, max: 3000 },
+  { x: -66, z: -2667, r: 24, m: "E", muros: ["#cfc8b4", "#d6cdb8"], techos: ["#5f5a56"], pisos: 4, min: 100, max: 3000 },
+  { x: -32, z: -2699, r: 14, m: "E", muros: ["#d6cdb8"], techos: ["#5f5a56"], pisos: 4, min: 262, max: 3000 },
+  // galpón de zinc gris con techo rojo y casetas oxidadas al lado NE de El Ovejero
+  { x: -142, z: -2825, r: 22, m: "G", muros: ["#9a9d9f"], techos: ["#a8403a"], pisos: 2, min: 262, max: 3000 },
+  { x: -128, z: -2800, r: 30, m: "G", muros: ["#8a6a50", "#9a9a96", "#7a5a44"], techos: ["#8a8f94", "#7a5a44"], pisos: 1 },
+  // casas del lado NE de El Ovejero (techos empinados gris/azul, muros crema, malva, blanco)
+  { x: -60, z: -2745, r: 45, m: "T", muros: ["#e6dcc0", "#8a5a6a", "#e9e6dc", "#c9b89a"], techos: ["#6f757a", "#2f66b0", "#5a5f66"], pisos: 1 },
+  // casas de 1 piso al NO de Claudio Bustos (crema, terracota, rojo; techos gris verdoso y verde)
+  { x: -177, z: -2666, r: 50, m: "T", muros: ["#e3d9b8", "#d9824a", "#e9e4d6", "#b5483e"], techos: ["#6f7a78", "#4f8a6a", "#8a8f94"], pisos: 1 },
+  // Nota #17 (Los Jazmines, más al NO; Street View 09-12): casas blancas/crema de 1 piso, techo de teja roja, pilares de ladrillo con reja
+  { x: -174, z: -2526, r: 70, m: "E", muros: ["#f2f0ea", "#ece6d8", "#f4f2ee", "#e8e2d2"], techos: ["#a8452e", "#b5552f", "#9a3a2a"], pisos: 1, max: 260 },
+  // Nota #16 (Los Gladiolos; Street View 09-12): villa nueva de casas de 1 piso, muros claros y techos de colores (verde, azul, rojo)
+  { x: -55, z: -2579, r: 55, m: "T", muros: ["#f0ede4", "#e6e0d0", "#d9cdb4", "#c9453a", "#ece8de"], techos: ["#4f8f5a", "#2a66c0", "#c9453a", "#3f9a8a", "#6f757a"], pisos: 1, max: 260 },
+  // Nota #5 (Los Jazmines): casas de ladrillo de 2 pisos con techos empinados azules, verdes y rojos.
+  // Radio reducido de 150 a 60 m: tapaba Los Gladiolos y el tramo NO de Los Jazmines, que son distintos (notas 16 y 17).
+  { x: -79, z: -2635, r: 60, m: "L", muros: ["#b5483e", "#a8402f", "#c05a48", "#b5483e"], techos: ["#2a66c0", "#4f8f5a", "#2a66c0", "#c9453a", "#3a8a8a"], pisos: 2, max: 260 },
+];

@@ -1,0 +1,9100 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-09T05:58:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 214197980,
+  "lat": -53.1501376,
+  "lon": -70.9206521,
+  "tags": {
+    "name": "Barrio Prat",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 214214318,
+  "lat": -53.1191525,
+  "lon": -70.8752005,
+  "tags": {
+    "name": "Tres Puentes",
+    "place": "neighbourhood",
+    "population": "130136"
+  }
+},
+{
+  "type": "node",
+  "id": 272178194,
+  "lat": -53.1612657,
+  "lon": -70.9249022,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Presidente Salvador Allende Gossens",
+    "amenity": "fuel",
+    "name": "Aramco"
+  }
+},
+{
+  "type": "node",
+  "id": 310832572,
+  "lat": -53.1668693,
+  "lon": -70.9089662,
+  "tags": {
+    "int_name": "Historical clock",
+    "name": "Reloj histórico",
+    "tourism": "artwork",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 435131984,
+  "lat": -53.1584596,
+  "lon": -70.9036046,
+  "tags": {
+    "addr:housenumber": "777",
+    "addr:street": "Mejicana",
+    "amenity": "cinema",
+    "name": "Sala Estrella"
+  }
+},
+{
+  "type": "node",
+  "id": 435131986,
+  "lat": -53.1584257,
+  "lon": -70.9087906,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Buses Fernández"
+  }
+},
+{
+  "type": "node",
+  "id": 460258957,
+  "lat": -53.1526642,
+  "lon": -70.9057027,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "7ma Compañia"
+  }
+},
+{
+  "type": "node",
+  "id": 460311240,
+  "lat": -53.1598085,
+  "lon": -70.9059309,
+  "tags": {
+    "name": "Hotel Tierra del Fuego",
+    "tourism": "hotel",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 460311247,
+  "lat": -53.1598309,
+  "lon": -70.9058786,
+  "tags": {
+    "amenity": "bar",
+    "name": "1900",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 460311326,
+  "lat": -53.1589045,
+  "lon": -70.9013653,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Capilla de la Sagrada Familia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 460311333,
+  "lat": -53.1596098,
+  "lon": -70.9025902,
+  "tags": {
+    "addr:housenumber": "678",
+    "addr:street": "Paseo Plaza Sampaio",
+    "amenity": "restaurant",
+    "name": "La Marmita",
+    "opening_hours": "Mo-Sa 12:00-15:00,19:00-23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 461515632,
+  "lat": -53.1601511,
+  "lon": -70.9049598,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "766",
+    "addr:postcode": "6200000",
+    "addr:street": "Avenida Cristóbal Colón",
+    "bar": "yes",
+    "brand": "Best Western",
+    "brand:wikidata": "Q830334",
+    "brand:wikipedia": "en:Best Western",
+    "floors": "6",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Best Western Hotel Finis Terrae",
+    "pets": "no",
+    "phone": "+56 61 220 9100",
+    "rooms": "4",
+    "smoking": "separated",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://bestwestern.worldexecutive.com/locations/chile/punta_arenas/73844.html",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 462077547,
+  "lat": -53.1556490,
+  "lon": -70.9015561,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Monumento al Presidente Manuel Bulnes Prieto"
+  }
+},
+{
+  "type": "node",
+  "id": 679290929,
+  "lat": -53.1382174,
+  "lon": -70.8957990,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "01050",
+    "addr:street": "José Davet",
+    "amenity": "place_of_worship",
+    "denomination": "lutheran",
+    "name": "Iglesia Evangélica Luterana",
+    "religion": "christian",
+    "website": "http://ielma.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 693145869,
+  "lat": -53.1603784,
+  "lon": -70.9112815,
+  "tags": {
+    "name": "Hotel Chapital",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 693145898,
+  "lat": -53.1611113,
+  "lon": -70.9067938,
+  "tags": {
+    "addr:housenumber": "722",
+    "addr:street": "José Menéndez",
+    "amenity": "restaurant",
+    "cuisine": "burger;hot_dog;ice_cream;sandwich",
+    "internet_access": "wlan",
+    "name": "Lomito's",
+    "opening_hours": "Mo-Su 10:00-02:30"
+  }
+},
+{
+  "type": "node",
+  "id": 693145904,
+  "lat": -53.1638695,
+  "lon": -70.9038157,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "internet_access": "wlan",
+    "name": "La Luna"
+  }
+},
+{
+  "type": "node",
+  "id": 1064100435,
+  "lat": -53.1588064,
+  "lon": -70.9082785,
+  "tags": {
+    "name": "Condor de Plata",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1064100462,
+  "lat": -53.1633695,
+  "lon": -70.9076243,
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Santander",
+    "brand:wikidata": "Q5835668",
+    "brand:wikipedia": "en:Santander Bank",
+    "name": "Santander"
+  }
+},
+{
+  "type": "node",
+  "id": 1064100648,
+  "lat": -53.1598516,
+  "lon": -70.9152968,
+  "tags": {
+    "name": "Cerro de la Cruz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1168715891,
+  "lat": -53.1455913,
+  "lon": -70.9259710,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fuel",
+    "brand": "Autogasco",
+    "fuel:cng": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Autogasco"
+  }
+},
+{
+  "type": "node",
+  "id": 1168736048,
+  "lat": -53.1457298,
+  "lon": -70.9257947,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Autogasco"
+  }
+},
+{
+  "type": "node",
+  "id": 1209198557,
+  "lat": -53.1568331,
+  "lon": -70.9112659,
+  "tags": {
+    "name": "Hotel ilaia",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1239312312,
+  "lat": -53.1658025,
+  "lon": -70.9057099,
+  "tags": {
+    "addr:housenumber": "1235",
+    "addr:street": "Libertador Bernardo O'Higgins",
+    "check_date": "2026-07-03",
+    "name": "Hotel Casino Dreams",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1239338326,
+  "lat": -53.1648431,
+  "lon": -70.9011334,
+  "tags": {
+    "designation": "Historical coal pier",
+    "historic": "ruins",
+    "name": "Muelle Loreto"
+  }
+},
+{
+  "type": "node",
+  "id": 1239360257,
+  "lat": -53.1636369,
+  "lon": -70.9068177,
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Banco de Chile",
+    "brand:en": "Bank of Chile",
+    "brand:es": "Banco de Chile",
+    "brand:wikidata": "Q2882085",
+    "brand:wikipedia": "es:Banco de Chile",
+    "name": "Banco de Chile",
+    "name:en": "Bank of Chile",
+    "name:es": "Banco de Chile"
+  }
+},
+{
+  "type": "node",
+  "id": 1239364610,
+  "lat": -53.1440753,
+  "lon": -70.8791286,
+  "tags": {
+    "historic": "ruins",
+    "name": "Antiguo muelle"
+  }
+},
+{
+  "type": "node",
+  "id": 1239435673,
+  "lat": -53.1405612,
+  "lon": -70.8825366,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Piscina IND",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789601,
+  "lat": -53.1301652,
+  "lon": -70.9087676,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "restaurant",
+    "name": "Revive Restoran"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789604,
+  "lat": -53.1302744,
+  "lon": -70.9095240,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "brand": "Ripley",
+    "brand:wikidata": "Q3433040",
+    "brand:wikipedia": "en:Ripley S.A.",
+    "name": "Ripley",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789609,
+  "lat": -53.1301425,
+  "lon": -70.9092773,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "brand": "Telepizza",
+    "cuisine": "pizza",
+    "name": "Telepizza Express",
+    "not:brand:wikidata": "Q2699863",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789612,
+  "lat": -53.1304387,
+  "lon": -70.9092073,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "brand": "Lider",
+    "brand:wikidata": "Q6711261",
+    "brand:wikipedia": "es:Líder (supermercado)",
+    "name": "Lider",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789614,
+  "lat": -53.1303291,
+  "lon": -70.9096957,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "Mall El Pionero",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "bank",
+    "brand": "Banco Estado",
+    "brand:en": "State Bank",
+    "brand:es": "Banco Estado",
+    "brand:wikidata": "Q5718188",
+    "brand:wikipedia": "es:Banco del Estado de Chile",
+    "name": "Banco Estado",
+    "name:en": "State Bank",
+    "name:es": "Banco Estado",
+    "official_name": "Banco del Estado de Chile",
+    "official_name:en": "Bank of the State of Chile",
+    "official_name:es": "Banco del Estado de Chile"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789620,
+  "lat": -53.1303131,
+  "lon": -70.9087676,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Big Sandwich"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789624,
+  "lat": -53.1301652,
+  "lon": -70.9097762,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Doggis"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789633,
+  "lat": -53.1302101,
+  "lon": -70.9099800,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Pollos Tarragona"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789644,
+  "lat": -53.1301489,
+  "lon": -70.9095562,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Savory"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789648,
+  "lat": -53.1302133,
+  "lon": -70.9089769,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "brand": "Falabella",
+    "brand:wikidata": "Q5135229",
+    "brand:wikipedia": "en:Falabella (retail store)",
+    "name": "Falabella",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789649,
+  "lat": -53.1301040,
+  "lon": -70.9090466,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "cafe",
+    "name": "Café Kran-Kreen"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789664,
+  "lat": -53.1305321,
+  "lon": -70.9092987,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "cinema",
+    "name": "Pavilion Entertainment"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789666,
+  "lat": -53.1303356,
+  "lon": -70.9090251,
+  "tags": {
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "name": "La Polar",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 1366789675,
+  "lat": -53.1302778,
+  "lon": -70.9101034,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Mall El Pionero",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "amenity": "fast_food",
+    "name": "Juan Maestro"
+  }
+},
+{
+  "type": "node",
+  "id": 1461560960,
+  "lat": -53.1351435,
+  "lon": -70.8809466,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Casino Universidad de Magallanes"
+  }
+},
+{
+  "type": "node",
+  "id": 1468548503,
+  "lat": -53.1603296,
+  "lon": -70.9068549,
+  "tags": {
+    "name": "Centro de Punta Arenas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1475030863,
+  "lat": -53.1660573,
+  "lon": -70.9061779,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Lucky 7"
+  }
+},
+{
+  "type": "node",
+  "id": 1475030866,
+  "lat": -53.1659645,
+  "lon": -70.9062469,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Doña Inés",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1475030868,
+  "lat": -53.1661649,
+  "lon": -70.9060720,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sky Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 1475105451,
+  "lat": -53.1330475,
+  "lon": -70.8762781,
+  "tags": {
+    "amenity": "bank",
+    "brand": "Banco de Chile",
+    "brand:wikidata": "Q2882085",
+    "name": "Banco de Chile"
+  }
+},
+{
+  "type": "node",
+  "id": 1475277695,
+  "lat": -53.1640326,
+  "lon": -70.9360576,
+  "tags": {
+    "name": "18 de Septiembre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1475277698,
+  "lat": -53.1823995,
+  "lon": -70.9467869,
+  "tags": {
+    "name": "Archipiélago de Chiloé",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1475873012,
+  "lat": -53.1566756,
+  "lon": -70.9043194,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Circulo Suizo"
+  }
+},
+{
+  "type": "node",
+  "id": 1475873017,
+  "lat": -53.1566900,
+  "lon": -70.9041176,
+  "tags": {
+    "amenity": "pub",
+    "name": "Suizo"
+  }
+},
+{
+  "type": "node",
+  "id": 1478214942,
+  "lat": -53.1781460,
+  "lon": -70.9211286,
+  "tags": {
+    "name": "Costanera Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1478221684,
+  "lat": -53.1830301,
+  "lon": -70.9267560,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "brand:wikipedia": "en:Royal Dutch Shell",
+    "name": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 1479250244,
+  "lat": -53.1395274,
+  "lon": -70.8743448,
+  "tags": {
+    "name": "El Golf",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1479250253,
+  "lat": -53.1349104,
+  "lon": -70.8837095,
+  "tags": {
+    "historic": "memorial",
+    "name": "Monumento al Cuerpo de Bomberos"
+  }
+},
+{
+  "type": "node",
+  "id": 1613815116,
+  "lat": -53.1618619,
+  "lon": -70.9078840,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "967",
+    "addr:street": "Gobernador Carlos Bories",
+    "name": "Hotel José Nogueira",
+    "tourism": "hotel",
+    "wikidata": "Q111885990"
+  }
+},
+{
+  "type": "node",
+  "id": 1613815117,
+  "lat": -53.1666706,
+  "lon": -70.9110361,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "amenity": "fuel",
+    "brand": "Copec",
+    "brand:wikidata": "Q1130956",
+    "brand:wikipedia": "en:Empresas Copec",
+    "name": "Copec"
+  }
+},
+{
+  "type": "node",
+  "id": 1613815118,
+  "lat": -53.1629121,
+  "lon": -70.9096654,
+  "tags": {
+    "name": "Hotel Plaza",
+    "tourism": "hotel",
+    "wikidata": "Q111885991"
+  }
+},
+{
+  "type": "node",
+  "id": 1659903083,
+  "lat": -53.1420034,
+  "lon": -70.8969924,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "5º Compañia \"Pompe France\""
+  }
+},
+{
+  "type": "node",
+  "id": 1659903086,
+  "lat": -53.1563367,
+  "lon": -70.9028143,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Quincho"
+  }
+},
+{
+  "type": "node",
+  "id": 1659903111,
+  "lat": -53.1414646,
+  "lon": -70.8963087,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Parroquia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 1659903117,
+  "lat": -53.1562680,
+  "lon": -70.9001609,
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:street": "Hernando de Magallanes",
+    "amenity": "restaurant",
+    "name": "Damiana Elena"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908815,
+  "lat": -53.1630633,
+  "lon": -70.9097473,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Las Lengas"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908824,
+  "lat": -53.1633250,
+  "lon": -70.9042330,
+  "tags": {
+    "addr:housenumber": "976",
+    "addr:street": "Presidente Pedro Montt",
+    "amenity": "fast_food",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "Cafe Montt",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 17:00-21:00",
+    "phone": "61-222 03 81"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908856,
+  "lat": -53.1602543,
+  "lon": -70.9087547,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "CarIoca"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908862,
+  "lat": -53.1630042,
+  "lon": -70.9050829,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "999",
+    "addr:street": "Lautaro Navarro",
+    "fixme": "Correcciones masivas de nombres con mayúsculas",
+    "information": "office",
+    "name": "SERNATUR",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908886,
+  "lat": -53.1635810,
+  "lon": -70.9043021,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "981",
+    "addr:street": "Presidente Pedro Montt",
+    "museum": "military",
+    "name": "Museo Naval Marítimo de Punta Arenas",
+    "name:en": "Naval Maritime Museum",
+    "source": "https://www.registromuseoschile.cl/663/w3-article-50670.html",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908889,
+  "lat": -53.1601048,
+  "lon": -70.9086207,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pali Aike"
+  }
+},
+{
+  "type": "node",
+  "id": 1659908903,
+  "lat": -53.1636893,
+  "lon": -70.9057839,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "History Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 1820779416,
+  "lat": -53.1578959,
+  "lon": -70.9326034,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Sandwicheria Komidas"
+  }
+},
+{
+  "type": "node",
+  "id": 1820789041,
+  "lat": -53.1597518,
+  "lon": -70.9212899,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "american",
+    "name": "El Eskondite"
+  }
+},
+{
+  "type": "node",
+  "id": 1824976997,
+  "lat": -53.1586231,
+  "lon": -70.9047284,
+  "tags": {
+    "amenity": "pub",
+    "name": "El Madero"
+  }
+},
+{
+  "type": "node",
+  "id": 1840712056,
+  "lat": -53.1505471,
+  "lon": -70.8966053,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "compressed_air": "yes",
+    "name": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 1840712775,
+  "lat": -53.1303775,
+  "lon": -70.8774891,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 1848514888,
+  "lat": -53.1565098,
+  "lon": -70.9154404,
+  "tags": {
+    "name": "Mirador",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 1848541728,
+  "lat": -53.1638193,
+  "lon": -70.8968951,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Parque Costanera"
+  }
+},
+{
+  "type": "node",
+  "id": 1848542323,
+  "lat": -53.1608445,
+  "lon": -70.8964465,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "599",
+    "addr:street": "Quillota",
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "name": "Café del Inmigrante",
+    "website": "http://www.inmigrante.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 1848552539,
+  "lat": -53.1659120,
+  "lon": -70.9060889,
+  "tags": {
+    "amenity": "cafe",
+    "name": "La Cioccoilata"
+  }
+},
+{
+  "type": "node",
+  "id": 1848591261,
+  "lat": -53.1640093,
+  "lon": -70.9039716,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-12-06",
+    "name": "Cantina De La Luna"
+  }
+},
+{
+  "type": "node",
+  "id": 1848592026,
+  "lat": -53.1639394,
+  "lon": -70.9038915,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Jekus"
+  }
+},
+{
+  "type": "node",
+  "id": 1848596657,
+  "lat": -53.1574988,
+  "lon": -70.8959436,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Osaka Sushi Patagonia",
+    "website": "https://www.osakasushi.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 1848600628,
+  "lat": -53.1558344,
+  "lon": -70.8997392,
+  "tags": {
+    "amenity": "pub",
+    "name": "Cyrano",
+    "website": "http://www.cafepubcyrano.cl"
+  }
+},
+{
+  "type": "node",
+  "id": 1848607220,
+  "lat": -53.1635052,
+  "lon": -70.9073030,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "1ª Compañia \"Bomba Magallanes\""
+  }
+},
+{
+  "type": "node",
+  "id": 2301826170,
+  "lat": -53.1589240,
+  "lon": -70.8991206,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Donde Mariano"
+  }
+},
+{
+  "type": "node",
+  "id": 2403222883,
+  "lat": -53.1497641,
+  "lon": -70.8965746,
+  "tags": {
+    "historic": "memorial",
+    "name": "Monumento al Ovejero",
+    "name:en": "Monument to the Sheep Shepherd"
+  }
+},
+{
+  "type": "node",
+  "id": 2403303522,
+  "lat": -53.1626935,
+  "lon": -70.8992609,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Arturo Prat"
+  }
+},
+{
+  "type": "node",
+  "id": 2403303653,
+  "lat": -53.1620971,
+  "lon": -70.9060710,
+  "tags": {
+    "addr:country": "CL",
+    "designation": "Museo Regional de Magallanes",
+    "name": "Museo Regional de Magallanes",
+    "tourism": "museum",
+    "wikidata": "Q6033717"
+  }
+},
+{
+  "type": "node",
+  "id": 2471349416,
+  "lat": -53.1673673,
+  "lon": -70.9474797,
+  "tags": {
+    "name": "Pablo Neruda",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471349417,
+  "lat": -53.1633163,
+  "lon": -70.9461175,
+  "tags": {
+    "name": "Cumbres Patagonicas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471349420,
+  "lat": -53.1743206,
+  "lon": -70.9475165,
+  "tags": {
+    "name": "Fresia Alessandri",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471349421,
+  "lat": -53.1723013,
+  "lon": -70.9511171,
+  "tags": {
+    "name": "Nelda Panicucci",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353838,
+  "lat": -53.1458734,
+  "lon": -70.9367877,
+  "tags": {
+    "name": "Gobernador Phillipi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353842,
+  "lat": -53.1446785,
+  "lon": -70.9271270,
+  "tags": {
+    "name": "Población Jardín de la Patagonia Etapa 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353847,
+  "lat": -53.1484240,
+  "lon": -70.9346317,
+  "tags": {
+    "name": "Santos Mardones",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353851,
+  "lat": -53.1597726,
+  "lon": -70.9452817,
+  "tags": {
+    "name": "Juan Pablo II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353854,
+  "lat": -53.1592065,
+  "lon": -70.9418056,
+  "tags": {
+    "name": "Monseñor Boric",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2471353855,
+  "lat": -53.1812021,
+  "lon": -70.9425813,
+  "tags": {
+    "name": "Bicentenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2709213657,
+  "lat": -53.1641909,
+  "lon": -70.9041364,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-12-06",
+    "name": "Secretos Nativos Restobar"
+  }
+},
+{
+  "type": "node",
+  "id": 3226765334,
+  "lat": -53.1597987,
+  "lon": -70.9086461,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Cuartel General"
+  }
+},
+{
+  "type": "node",
+  "id": 3226769367,
+  "lat": -53.1632246,
+  "lon": -70.9030903,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "4º Compañia \"Bomba Croata\""
+  }
+},
+{
+  "type": "node",
+  "id": 3228414430,
+  "lat": -53.1383827,
+  "lon": -70.8867969,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Monumento al Petróleo"
+  }
+},
+{
+  "type": "node",
+  "id": 3307774040,
+  "lat": -53.1607998,
+  "lon": -70.8933957,
+  "tags": {
+    "addr:housenumber": "1356",
+    "addr:street": "Croacia",
+    "amenity": "restaurant",
+    "name": "El Muelle"
+  }
+},
+{
+  "type": "node",
+  "id": 3307782161,
+  "lat": -53.1598209,
+  "lon": -70.8959237,
+  "tags": {
+    "amenity": "driving_school",
+    "name": "Avansur Ltda."
+  }
+},
+{
+  "type": "node",
+  "id": 3308358361,
+  "lat": -53.1640012,
+  "lon": -70.9057770,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "912",
+    "addr:postcode": "6201025",
+    "addr:street": "Presidente Julio Roca",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "no",
+    "name": "Café Tapiz",
+    "smoking": "no",
+    "website": "https://www.cafetapiz.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 3342874678,
+  "lat": -53.1300382,
+  "lon": -70.9145028,
+  "tags": {
+    "name": "Cardenal Silva Henríquez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3342876772,
+  "lat": -53.1421583,
+  "lon": -70.9302678,
+  "tags": {
+    "name": "Almirantazgo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3342876773,
+  "lat": -53.1374597,
+  "lon": -70.9296475,
+  "tags": {
+    "name": "Aves Australes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3342879564,
+  "lat": -53.1257009,
+  "lon": -70.8805141,
+  "tags": {
+    "name": "Villa Las Nieves",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394651741,
+  "lat": -53.1504035,
+  "lon": -70.9148347,
+  "tags": {
+    "name": "Jorge Cvitanic",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394651742,
+  "lat": -53.1424639,
+  "lon": -70.9247013,
+  "tags": {
+    "name": "La Concepción",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394651744,
+  "lat": -53.1330790,
+  "lon": -70.9248732,
+  "tags": {
+    "name": "Ríos Patagónicos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394651745,
+  "lat": -53.1371211,
+  "lon": -70.9203044,
+  "tags": {
+    "name": "Villa Selknam",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394651746,
+  "lat": -53.1306114,
+  "lon": -70.8727453,
+  "tags": {
+    "name": "Villa Torres del Paine",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394656528,
+  "lat": -53.1422505,
+  "lon": -70.9220435,
+  "tags": {
+    "name": "Chorrillos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666644,
+  "lat": -53.1561565,
+  "lon": -70.9333940,
+  "tags": {
+    "name": "21 de Mayo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666645,
+  "lat": -53.1538072,
+  "lon": -70.9385352,
+  "tags": {
+    "name": "El Pingüino",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666647,
+  "lat": -53.1510791,
+  "lon": -70.8935848,
+  "tags": {
+    "name": "5 de Abril",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666648,
+  "lat": -53.1343084,
+  "lon": -70.9270765,
+  "tags": {
+    "name": "Alfredo Lorca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666649,
+  "lat": -53.1414815,
+  "lon": -70.8920268,
+  "tags": {
+    "name": "Villa Bahía Catalina",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394666651,
+  "lat": -53.1590236,
+  "lon": -70.8963632,
+  "tags": {
+    "name": "Barrio Croata",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394671673,
+  "lat": -53.1645618,
+  "lon": -70.9225020,
+  "tags": {
+    "name": "San Miguel",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394671674,
+  "lat": -53.1706731,
+  "lon": -70.9195973,
+  "tags": {
+    "name": "Barrio Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394671675,
+  "lat": -53.1465557,
+  "lon": -70.8973005,
+  "tags": {
+    "name": "Bois de Chesne",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394671676,
+  "lat": -53.1402223,
+  "lon": -70.9128455,
+  "tags": {
+    "name": "Cecil Rasmussen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394671677,
+  "lat": -53.1574549,
+  "lon": -70.9280634,
+  "tags": {
+    "name": "Calixto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394672277,
+  "lat": -53.1614562,
+  "lon": -70.9425096,
+  "tags": {
+    "name": "Camilo Henríquez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394676995,
+  "lat": -53.1702551,
+  "lon": -70.9270564,
+  "tags": {
+    "name": "Carlos Bories",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394676996,
+  "lat": -53.1535659,
+  "lon": -70.9330453,
+  "tags": {
+    "name": "Carlos Ibáñez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394676997,
+  "lat": -53.1307359,
+  "lon": -70.9038851,
+  "tags": {
+    "name": "Cataratas del Niágara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394680652,
+  "lat": -53.1419931,
+  "lon": -70.9151770,
+  "tags": {
+    "name": "Claudio Bustos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394680653,
+  "lat": -53.1476811,
+  "lon": -70.8876825,
+  "tags": {
+    "name": "Club Hípico",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394680654,
+  "lat": -53.1638982,
+  "lon": -70.9434280,
+  "tags": {
+    "name": "Diego Portales",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394680655,
+  "lat": -53.1523122,
+  "lon": -70.9194183,
+  "tags": {
+    "name": "Dubrasic",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394681850,
+  "lat": -53.1341411,
+  "lon": -70.9164387,
+  "tags": {
+    "name": "El Ovejero",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394681861,
+  "lat": -53.1500828,
+  "lon": -70.9000284,
+  "tags": {
+    "name": "Empart",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394683016,
+  "lat": -53.1433536,
+  "lon": -70.8880218,
+  "tags": {
+    "name": "Enapolis",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394683017,
+  "lat": -53.1480496,
+  "lon": -70.9038227,
+  "tags": {
+    "name": "España",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394683752,
+  "lat": -53.1655224,
+  "lon": -70.9454144,
+  "tags": {
+    "name": "Eusebio Lillo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394683753,
+  "lat": -53.1428883,
+  "lon": -70.8890458,
+  "tags": {
+    "name": "Explotadora",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394698824,
+  "lat": -53.1419753,
+  "lon": -70.9022314,
+  "tags": {
+    "name": "Gobernador Viel",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394699700,
+  "lat": -53.1764683,
+  "lon": -70.9283941,
+  "tags": {
+    "name": "Fitz Roy",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394704816,
+  "lat": -53.1406620,
+  "lon": -70.8790297,
+  "tags": {
+    "name": "Javier Palacios",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394704858,
+  "lat": -53.1537168,
+  "lon": -70.9105775,
+  "tags": {
+    "name": "Juan Ladrilleros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394706740,
+  "lat": -53.1741018,
+  "lon": -70.9342168,
+  "tags": {
+    "name": "Lord Cochrane",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394706858,
+  "lat": -53.1422580,
+  "lon": -70.9268471,
+  "tags": {
+    "name": "General del Canto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394706863,
+  "lat": -53.1428995,
+  "lon": -70.8818383,
+  "tags": {
+    "name": "Las Naciones",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394706874,
+  "lat": -53.1380747,
+  "lon": -70.9115257,
+  "tags": {
+    "name": "Las Vertientes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394707911,
+  "lat": -53.1461577,
+  "lon": -70.9233376,
+  "tags": {
+    "name": "Manuel Chaparro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394708010,
+  "lat": -53.1371587,
+  "lon": -70.8831611,
+  "tags": {
+    "name": "Los Apeninos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394708039,
+  "lat": -53.1321592,
+  "lon": -70.8976238,
+  "tags": {
+    "name": "Loteo Bellavista",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394708255,
+  "lat": -53.1509836,
+  "lon": -70.9227970,
+  "tags": {
+    "name": "Costanera del Río",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394708948,
+  "lat": -53.1529782,
+  "lon": -70.9452809,
+  "tags": {
+    "name": "Loteo del Mar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394708968,
+  "lat": -53.1453984,
+  "lon": -70.8845569,
+  "tags": {
+    "name": "Manantiales",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394712073,
+  "lat": -53.1470034,
+  "lon": -70.9011843,
+  "tags": {
+    "name": "Mauricio Braun",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394712594,
+  "lat": -53.1763654,
+  "lon": -70.9363661,
+  "tags": {
+    "name": "Manuel Bulnes Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394712595,
+  "lat": -53.1798119,
+  "lon": -70.9413443,
+  "tags": {
+    "name": "Manuel Bulnes Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394713026,
+  "lat": -53.1396580,
+  "lon": -70.9088892,
+  "tags": {
+    "name": "Molinera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394713048,
+  "lat": -53.1443176,
+  "lon": -70.8956973,
+  "tags": {
+    "name": "Villa Tehuelche",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394713049,
+  "lat": -53.1340458,
+  "lon": -70.8931542,
+  "tags": {
+    "name": "Villa Zurich",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394715541,
+  "lat": -53.1348890,
+  "lon": -70.9011283,
+  "tags": {
+    "name": "Sandy Point",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394715601,
+  "lat": -53.1764042,
+  "lon": -70.9436044,
+  "tags": {
+    "name": "Pedro Aguirre Cerda",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717061,
+  "lat": -53.1345736,
+  "lon": -70.9070380,
+  "tags": {
+    "name": "Villa Split",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717062,
+  "lat": -53.1343508,
+  "lon": -70.8898211,
+  "tags": {
+    "name": "Villa Berna",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717063,
+  "lat": -53.1330191,
+  "lon": -70.8882894,
+  "tags": {
+    "name": "Villa El Bosque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717064,
+  "lat": -53.1368907,
+  "lon": -70.8975108,
+  "tags": {
+    "name": "Villa Cervinia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717065,
+  "lat": -53.1361055,
+  "lon": -70.8900436,
+  "tags": {
+    "name": "Villa Friburgo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717066,
+  "lat": -53.1365156,
+  "lon": -70.8969132,
+  "tags": {
+    "name": "Villa Helvecia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717691,
+  "lat": -53.1374314,
+  "lon": -70.8939274,
+  "tags": {
+    "name": "Las Lengas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394717692,
+  "lat": -53.1436097,
+  "lon": -70.9199341,
+  "tags": {
+    "name": "Villa Los Españoles",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394718400,
+  "lat": -53.1256129,
+  "lon": -70.8891816,
+  "tags": {
+    "name": "Villa Los Flamencos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394718571,
+  "lat": -53.1364788,
+  "lon": -70.9079748,
+  "tags": {
+    "name": "Villa Suiza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3394721362,
+  "lat": -53.1532360,
+  "lon": -70.8888167,
+  "tags": {
+    "name": "Playa Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3400814399,
+  "lat": -53.1601786,
+  "lon": -70.9068404,
+  "tags": {
+    "name": "Johnson",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3400814400,
+  "lat": -53.1604767,
+  "lon": -70.9071570,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;pancake;sandwich;coffee_shop;tea",
+    "internet_access": "wlan",
+    "name": "La Chocolatta",
+    "smoking": "no",
+    "website": "https://toteat.app/r/cl/La-Chocolatta/1822/checkin/87"
+  }
+},
+{
+  "type": "node",
+  "id": 3400815604,
+  "lat": -53.1610860,
+  "lon": -70.9077635,
+  "tags": {
+    "name": "Corona",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3400892093,
+  "lat": -53.1650980,
+  "lon": -70.9055600,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Los Ganaderos"
+  }
+},
+{
+  "type": "node",
+  "id": 3400923698,
+  "lat": -53.1642776,
+  "lon": -70.9042442,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "asian;chinese;sushi;thai",
+    "delivery": "yes",
+    "name": "Buda Express"
+  }
+},
+{
+  "type": "node",
+  "id": 3400940293,
+  "lat": -53.1638083,
+  "lon": -70.9037443,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1001",
+    "addr:street": "Libertador Bernardo O'Higgins",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "internet_access": "wlan",
+    "name": "Mesita Grande",
+    "opening_hours": "Mo-Sa 12:00-23:00; Su 13:00-22:00",
+    "phone": "+56 61 2244312",
+    "website": "https://www.mesitagrande.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 3462086326,
+  "lat": -53.1736751,
+  "lon": -70.9232433,
+  "tags": {
+    "name": "Población Naval Bermudez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3496252736,
+  "lat": -53.1638928,
+  "lon": -70.9068960,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "875",
+    "addr:street": "Presidente Julio Roca",
+    "amenity": "fast_food",
+    "name": "Kiosco Roca",
+    "name:he": "צוריסוס ובננה שייק. סנדוויץ ג'וריסו"
+  }
+},
+{
+  "type": "node",
+  "id": 3663938303,
+  "lat": -53.1578484,
+  "lon": -70.9311958,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Punto Copec"
+  }
+},
+{
+  "type": "node",
+  "id": 3679262025,
+  "lat": -53.1641046,
+  "lon": -70.9040736,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1037",
+    "addr:street": "Libertador Bernardo O'Higgins",
+    "amenity": "restaurant",
+    "capacity": "35",
+    "cuisine": "french",
+    "name": "La Cuisine",
+    "phone": "+56-61 2228641",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3736653575,
+  "lat": -53.1644089,
+  "lon": -70.9091046,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "amenity": "bank",
+    "brand": "BCI",
+    "brand:wikidata": "Q2882083",
+    "brand:wikipedia": "es:Banco de Crédito e Inversiones",
+    "fixme": "Correcciones masivas de nombres con mayúsculas",
+    "name": "BCI",
+    "official_name": "Banco de Crédito e Inversiones",
+    "official_name:en": "Bank of Credit and Investments",
+    "official_name:es": "Banco de Crédito e Inversiones"
+  }
+},
+{
+  "type": "node",
+  "id": 3897181574,
+  "lat": -53.1631882,
+  "lon": -70.9099151,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1140",
+    "addr:street": "José Nogueira",
+    "amenity": "bank",
+    "atm": "no",
+    "name": "Coopeuch",
+    "opening_hours": "09:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4057206612,
+  "lat": -53.1643673,
+  "lon": -70.9107684,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1267",
+    "addr:street": "José Nogueira",
+    "name": "Aysen - De Productos Alimenticios",
+    "operator": "Envasadora Aysen",
+    "phone": "+56-61-2223855",
+    "shop": "supermarket",
+    "website": "https://envasadoraaysen.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 4062129214,
+  "lat": -53.1387621,
+  "lon": -70.8898688,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01405",
+    "addr:street": "Avenida España",
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "brand:wikipedia": "en:Domino's Pizza",
+    "cuisine": "pizza",
+    "delivery": "yes",
+    "drive_through": "no",
+    "name": "Domino's",
+    "short_name": "Domino's",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4201115253,
+  "lat": -53.1310474,
+  "lon": -70.9082674,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Banco Estado",
+    "brand:en": "State Bank",
+    "brand:es": "Banco Estado",
+    "brand:wikidata": "Q5718188",
+    "brand:wikipedia": "es:Banco del Estado de Chile",
+    "drive_through": "no",
+    "name": "Banco Estado",
+    "name:en": "State Bank",
+    "name:es": "Banco Estado",
+    "official_name": "Banco del Estado de Chile",
+    "official_name:en": "Bank of the State of Chile",
+    "official_name:es": "Banco del Estado de Chile"
+  }
+},
+{
+  "type": "node",
+  "id": 4284791698,
+  "lat": -53.1650338,
+  "lon": -70.9054431,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sotito's"
+  }
+},
+{
+  "type": "node",
+  "id": 4334859689,
+  "lat": -53.1615218,
+  "lon": -70.9143626,
+  "tags": {
+    "addr:housenumber": "1163",
+    "addr:street": "Avenida España",
+    "amenity": "fast_food",
+    "name": "central market"
+  }
+},
+{
+  "type": "node",
+  "id": 4354941590,
+  "lat": -53.1356826,
+  "lon": -70.9218422,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Asamblea - Enseñanza de la Biblia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 4478064792,
+  "lat": -53.1582372,
+  "lon": -70.9042362,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Gyros Pizza",
+    "phone": "2240310"
+  }
+},
+{
+  "type": "node",
+  "id": 4478064793,
+  "lat": -53.1582129,
+  "lon": -70.9035008,
+  "tags": {
+    "addr:street": "Mejicana",
+    "amenity": "fast_food",
+    "brand": "Telepizza",
+    "brand:wikidata": "Q2699863",
+    "brand:wikipedia": "en:Telepizza",
+    "cuisine": "pizza",
+    "name": "Telepizza",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4478064794,
+  "lat": -53.1575975,
+  "lon": -70.9035964,
+  "tags": {
+    "addr:street": "Gobernador Carlos Bories",
+    "amenity": "fast_food",
+    "name": "Dinos Pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 4487032089,
+  "lat": -53.1651701,
+  "lon": -70.9096765,
+  "tags": {
+    "addr:housenumber": "1299",
+    "addr:street": "21 de Mayo",
+    "name": "Endurance ApartHotel",
+    "name:es": "Endurance ApartHotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4508112996,
+  "lat": -53.1580734,
+  "lon": -70.9039965,
+  "tags": {
+    "addr:housenumber": "702",
+    "addr:street": "Mejicana",
+    "amenity": "restaurant",
+    "cuisine": "fish;local;pasta;seafood",
+    "name": "Restaurant Sabores",
+    "name:en": "Restaurant Sabores",
+    "phone": "2227369",
+    "website": "https://www.restaurantsabores.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4511706994,
+  "lat": -53.1640661,
+  "lon": -70.9125703,
+  "tags": {
+    "addr:housenumber": "600",
+    "addr:street": "Presidente José Manuel Balmaceda",
+    "amenity": "restaurant",
+    "cuisine": "local;regional",
+    "name": "Restaurant Los Cisnes",
+    "name:en": "Restaurant Los Cisnes",
+    "name:es": "Restaurant Los Cisnes",
+    "opening_hours": "Mo-Sa 10:00-16:30, 19:00-22:00;Su 10:00-15:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4511709291,
+  "lat": -53.1642860,
+  "lon": -70.9120105,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Restaurant Sabores de Mamá",
+    "name:en": "Restaurant Sabores de Mamá",
+    "name:es": "Restaurant Sabores de Mamá"
+  }
+},
+{
+  "type": "node",
+  "id": 4511716191,
+  "lat": -53.1604684,
+  "lon": -70.9042856,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Amaranta"
+  }
+},
+{
+  "type": "node",
+  "id": 4573188598,
+  "lat": -53.1592796,
+  "lon": -70.9120151,
+  "tags": {
+    "addr:housenumber": "901",
+    "addr:street": "Avenida España",
+    "amenity": "restaurant",
+    "cuisine": "sandwich;local",
+    "name": "La Esquina Del Sandwich",
+    "name:en": "Sandwich Corner",
+    "opening_hours": "Mo-Su 10:00-03:00",
+    "phone": "+56 612 742956"
+  }
+},
+{
+  "type": "node",
+  "id": 4575123193,
+  "lat": -53.1607017,
+  "lon": -70.9069370,
+  "tags": {
+    "addr:housenumber": "869-A",
+    "addr:street": "Gobernador Carlos Bories",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;crepe;pizza;pancake;cake",
+    "name": "La Cafetera",
+    "opening_hours": "Mo-Sa 10:30-21:30",
+    "phone": "+56 612 741316"
+  }
+},
+{
+  "type": "node",
+  "id": 4616070089,
+  "lat": -53.1527506,
+  "lon": -70.9068455,
+  "tags": {
+    "addr:housenumber": "264",
+    "addr:street": "Avenida España",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Buses Barría",
+    "phone": "240646",
+    "public_transport": "station",
+    "website": "https://busesbarria.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 4649105394,
+  "lat": -53.1648616,
+  "lon": -70.9111466,
+  "tags": {
+    "addr:street": "Presidente José Manuel Balmaceda",
+    "amenity": "cafe",
+    "cuisine": "sandwich;pancake;breakfast;tea;cake;coffee_shop",
+    "name": "Café & Canela",
+    "name:en": "Café & Canela",
+    "name:es": "Café & Canela",
+    "opening_hours": "Mo-Sa 09:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4674687790,
+  "lat": -53.1505947,
+  "lon": -70.9110739,
+  "tags": {
+    "addr:housenumber": "172",
+    "addr:street": "José Ignacio Zenteno",
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Entre Ollas y Sartenes",
+    "opening_hours": "Mo-Sa 17:00-22:00",
+    "phone": "+56 61 232 1566",
+    "website": "https://www.entreollasysartenes.cl"
+  }
+},
+{
+  "type": "node",
+  "id": 4694408497,
+  "lat": -53.1574935,
+  "lon": -70.9055567,
+  "tags": {
+    "addr:housenumber": "617",
+    "addr:street": "Mejicana",
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "El Mercado",
+    "name:es": "El Mercado"
+  }
+},
+{
+  "type": "node",
+  "id": 4694471064,
+  "lat": -53.1566626,
+  "lon": -70.8989889,
+  "tags": {
+    "name": "Carpa Manzano",
+    "tourism": "hotel",
+    "wikidata": "Q111885986"
+  }
+},
+{
+  "type": "node",
+  "id": 4695488235,
+  "lat": -53.1627295,
+  "lon": -70.9047257,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sangre de Poro"
+  }
+},
+{
+  "type": "node",
+  "id": 4695488236,
+  "lat": -53.1633110,
+  "lon": -70.9037688,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Estilo Magallánico"
+  }
+},
+{
+  "type": "node",
+  "id": 4695996390,
+  "lat": -53.1581661,
+  "lon": -70.8975912,
+  "tags": {
+    "addr:street": "Pedro Sarmiento de Gamboa",
+    "name": "Mr Market",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 4697246592,
+  "lat": -53.1596009,
+  "lon": -70.9032517,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Akakiko Sushi"
+  }
+},
+{
+  "type": "node",
+  "id": 4697247261,
+  "lat": -53.1590830,
+  "lon": -70.9072491,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Branco & Preto"
+  }
+},
+{
+  "type": "node",
+  "id": 4697247262,
+  "lat": -53.1603393,
+  "lon": -70.9154817,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "La Yegua Loca"
+  }
+},
+{
+  "type": "node",
+  "id": 4697247406,
+  "lat": -53.1604841,
+  "lon": -70.9007921,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "La Otra Avenida"
+  }
+},
+{
+  "type": "node",
+  "id": 4697247407,
+  "lat": -53.1615370,
+  "lon": -70.9014004,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-12-11",
+    "name": "Okusa"
+  }
+},
+{
+  "type": "node",
+  "id": 4697247414,
+  "lat": -53.1594833,
+  "lon": -70.9034778,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "El \"Mercado Chilote\""
+  }
+},
+{
+  "type": "node",
+  "id": 4715960792,
+  "lat": -53.1430788,
+  "lon": -70.8828232,
+  "tags": {
+    "addr:housenumber": "956",
+    "addr:street": "Costa Rica",
+    "amenity": "fast_food",
+    "name": "La pica de la abuela",
+    "name:es": "La pica de la abuela",
+    "phone": "+56977189063"
+  }
+},
+{
+  "type": "node",
+  "id": 4719648603,
+  "lat": -53.1617776,
+  "lon": -70.9049592,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restobar Guarida"
+  }
+},
+{
+  "type": "node",
+  "id": 4719648604,
+  "lat": -53.1616946,
+  "lon": -70.9052279,
+  "tags": {
+    "addr:housenumber": "832",
+    "addr:street": "José Menéndez",
+    "amenity": "restaurant",
+    "name": "La Casa de Doña María"
+  }
+},
+{
+  "type": "node",
+  "id": 4729002621,
+  "lat": -53.1389742,
+  "lon": -70.8908164,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sandwich",
+    "name": "Bendito café"
+  }
+},
+{
+  "type": "node",
+  "id": 4744079168,
+  "lat": -53.1564469,
+  "lon": -70.9028822,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Gobernador Carlos Bories",
+    "amenity": "cafe",
+    "name": "La Mona Crespa Cafe",
+    "name:en": "La Mona Crespa Cafe",
+    "name:es": "La Mona Crespa Cafe",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 14:30-19:30",
+    "phone": "+56 9 8525 1039",
+    "website": "https://www.facebook.com/LaMonaCrespaCafe"
+  }
+},
+{
+  "type": "node",
+  "id": 4770168921,
+  "lat": -53.1700836,
+  "lon": -70.9487504,
+  "tags": {
+    "addr:street": "José Santana",
+    "name": "Pumalín 2",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 4777945527,
+  "lat": -53.1557682,
+  "lon": -70.8932347,
+  "tags": {
+    "addr:housenumber": "93",
+    "addr:street": "Presidente Jorge Montt",
+    "internet_access": "wlan",
+    "name": "Hostal Endless SKY",
+    "name:es": "Hostal Endless SKY",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4937829821,
+  "lat": -53.1632512,
+  "lon": -70.9085127,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "765",
+    "addr:street": "Plaza Benjamín Muñoz Gamero",
+    "amenity": "bank",
+    "brand": "Banco Falabella",
+    "brand:en": "Banco Falabella",
+    "brand:es": "Banco Falabella",
+    "brand:wikidata": "Q4854088",
+    "brand:wikipedia": "en:Banco Falabella",
+    "name": "Banco Falabella",
+    "name:en": "Banco Falabella",
+    "name:es": "Banco Falabella"
+  }
+},
+{
+  "type": "node",
+  "id": 4980810622,
+  "lat": -53.1560933,
+  "lon": -70.9003151,
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:housenumber": "324",
+    "addr:street": "Hernando de Magallanes",
+    "amenity": "cafe",
+    "name": "Cafe de Antano",
+    "name:en": "Antano",
+    "name:es": "Cafe de Antano",
+    "opening_hours": "Mo-Su 16:00-21:00",
+    "phone": "2229558"
+  }
+},
+{
+  "type": "node",
+  "id": 5217256923,
+  "lat": -53.1638670,
+  "lon": -70.9063031,
+  "tags": {
+    "addr:housenumber": "975",
+    "addr:street": "Lautaro Navarro",
+    "amenity": "fast_food",
+    "name": "Master's Sandwich PUQ"
+  }
+},
+{
+  "type": "node",
+  "id": 5219767621,
+  "lat": -53.1589461,
+  "lon": -70.9097256,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Algo Dulce"
+  }
+},
+{
+  "type": "node",
+  "id": 5219974221,
+  "lat": -53.1618823,
+  "lon": -70.9063773,
+  "tags": {
+    "addr:housenumber": "944",
+    "addr:street": "Hernando de Magallanes",
+    "amenity": "bank",
+    "brand": "Itaú Corpbanca",
+    "brand:wikidata": "Q2423252",
+    "name": "Itaú"
+  }
+},
+{
+  "type": "node",
+  "id": 5227111825,
+  "lat": -53.1643775,
+  "lon": -70.9055434,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Roca Mar"
+  }
+},
+{
+  "type": "node",
+  "id": 5227111826,
+  "lat": -53.1623559,
+  "lon": -70.9111815,
+  "tags": {
+    "name": "Hotel Mercurio",
+    "tourism": "hotel",
+    "wikidata": "Q112023786"
+  }
+},
+{
+  "type": "node",
+  "id": 5228214422,
+  "lat": -53.1638735,
+  "lon": -70.9080329,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "amenity": "bank",
+    "brand": "BBVA",
+    "brand:wikidata": "Q806189",
+    "brand:wikipedia": "en:Banco Bilbao Vizcaya Argentaria",
+    "fixme": "Correcciones masivas de nombres con mayúsculas",
+    "name": "BBVA",
+    "official_name": "Banco Bilbao Vizcaya Argentaria"
+  }
+},
+{
+  "type": "node",
+  "id": 5229219537,
+  "lat": -53.1634675,
+  "lon": -70.9118236,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "El Huaruno"
+  }
+},
+{
+  "type": "node",
+  "id": 5229225127,
+  "lat": -53.1619819,
+  "lon": -70.9231688,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "La luz del mundo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5229234622,
+  "lat": -53.1603331,
+  "lon": -70.9061654,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Il Panino"
+  }
+},
+{
+  "type": "node",
+  "id": 5229234921,
+  "lat": -53.1604444,
+  "lon": -70.9066898,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "bank",
+    "brand": "BCI",
+    "brand:wikidata": "Q2882083",
+    "fixme": "Correcciones masivas de nombres con mayúsculas",
+    "name": "BCI",
+    "official_name": "Banco de Crédito e Inversiones"
+  }
+},
+{
+  "type": "node",
+  "id": 5236980622,
+  "lat": -53.1631848,
+  "lon": -70.9087619,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "745",
+    "addr:street": "Plaza Benjamín Muñoz Gamero",
+    "amenity": "townhall",
+    "name": "Ilustre Municipalidad de Punta Arenas",
+    "name:en": "Punta Arenas City Hall",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería",
+    "townhall:type": "city"
+  }
+},
+{
+  "type": "node",
+  "id": 5250518224,
+  "lat": -53.1676070,
+  "lon": -70.9148305,
+  "tags": {
+    "name": "Hain Casa Hotel",
+    "tourism": "hotel",
+    "website": "https://hotelhain.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 5250653056,
+  "lat": -53.1338573,
+  "lon": -70.8773207,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Tarragona"
+  }
+},
+{
+  "type": "node",
+  "id": 5250656522,
+  "lat": -53.1332248,
+  "lon": -70.8760730,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "bank",
+    "brand": "BCI",
+    "brand:wikidata": "Q2882083",
+    "fixme": "Correcciones masivas de nombres con mayúsculas",
+    "name": "BCI",
+    "official_name": "Banco de Crédito e Inversiones"
+  }
+},
+{
+  "type": "node",
+  "id": 5250656722,
+  "lat": -53.1338090,
+  "lon": -70.8774202,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Pedro, Juan & Diego"
+  }
+},
+{
+  "type": "node",
+  "id": 5250691222,
+  "lat": -53.1339101,
+  "lon": -70.8772237,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Doggis"
+  }
+},
+{
+  "type": "node",
+  "id": 5250716021,
+  "lat": -53.1339645,
+  "lon": -70.8771427,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Livina"
+  }
+},
+{
+  "type": "node",
+  "id": 5268077077,
+  "lat": -53.1592640,
+  "lon": -70.9283075,
+  "tags": {
+    "addr:street": "Avenida Salvador Allende Gossens",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Donde Hueicha"
+  }
+},
+{
+  "type": "node",
+  "id": 5280987222,
+  "lat": -53.1624654,
+  "lon": -70.9091835,
+  "tags": {
+    "historic": "monument",
+    "name": "Maria Auxiliadora"
+  }
+},
+{
+  "type": "node",
+  "id": 5280987223,
+  "lat": -53.1623184,
+  "lon": -70.9077319,
+  "tags": {
+    "historic": "memorial",
+    "name": "José Menéndez"
+  }
+},
+{
+  "type": "node",
+  "id": 5282879622,
+  "lat": -53.1599027,
+  "lon": -70.9064226,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Plaza Derechos Humanos"
+  }
+},
+{
+  "type": "node",
+  "id": 5282886021,
+  "lat": -53.1552134,
+  "lon": -70.9013406,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "obelisk",
+    "name": "Punto origen"
+  }
+},
+{
+  "type": "node",
+  "id": 5282886022,
+  "lat": -53.1594792,
+  "lon": -70.9072218,
+  "tags": {
+    "historic": "memorial",
+    "name": "A los ejecutados y desaparecidos de la dictadura"
+  }
+},
+{
+  "type": "node",
+  "id": 5282886621,
+  "lat": -53.1602532,
+  "lon": -70.9055202,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Las socidedades mutuales"
+  }
+},
+{
+  "type": "node",
+  "id": 5284564221,
+  "lat": -53.1649481,
+  "lon": -70.9067424,
+  "tags": {
+    "addr:housenumber": "940",
+    "addr:street": "Presidente Federico Errázuriz",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Wake Up Cafe",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:30-19:30",
+    "phone": "+56938630745",
+    "website": "http://delivery.wakeupcafe.cl"
+  }
+},
+{
+  "type": "node",
+  "id": 5287642251,
+  "lat": -53.1532612,
+  "lon": -70.8852483,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287645833,
+  "lat": -53.1549176,
+  "lon": -70.8859244,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287657800,
+  "lat": -53.1560432,
+  "lon": -70.8864878,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287668851,
+  "lat": -53.1569877,
+  "lon": -70.8868675,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287671584,
+  "lat": -53.1580458,
+  "lon": -70.8874057,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287679113,
+  "lat": -53.1593574,
+  "lon": -70.8875486,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287681228,
+  "lat": -53.1604875,
+  "lon": -70.8880079,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287701132,
+  "lat": -53.1626048,
+  "lon": -70.8890264,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5287702938,
+  "lat": -53.1615477,
+  "lon": -70.8887206,
+  "tags": {
+    "name": "Barca de Vela",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5298831421,
+  "lat": -53.1823769,
+  "lon": -70.9244553,
+  "tags": {
+    "historic": "ship",
+    "image": "https://commons.wikimedia.org/wiki/File:Lonsdale_shipwreck,_Punta_Arenas_%2826355621808%29.jpg",
+    "name": "Pontón Lord Lonsdale",
+    "name:de": "Lord Lonsdale Schiffswrack",
+    "name:en": "Lord Lonsdale Shipwreck",
+    "seamark:type": "wreck",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5300591459,
+  "lat": -53.1624516,
+  "lon": -70.9085844,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "obelisk",
+    "name": "Mástil Anglo-Chileno"
+  }
+},
+{
+  "type": "node",
+  "id": 5312946099,
+  "lat": -53.1632301,
+  "lon": -70.8911082,
+  "tags": {
+    "artwork_type": "bust",
+    "name": "Hernando De Magallanes",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5314478131,
+  "lat": -53.1458925,
+  "lon": -70.8932891,
+  "tags": {
+    "artist:wikidata": "Q2422928",
+    "artist_name": "Miodrag Živković",
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Monumento al Emigrante Yugoslavo",
+    "name:en": "Monument to Yugoslav Immigrants",
+    "start_date": "1970"
+  }
+},
+{
+  "type": "node",
+  "id": 5314518075,
+  "lat": -53.1362613,
+  "lon": -70.8849854,
+  "tags": {
+    "artwork_type": "bust",
+    "check_date": "2026-10-31",
+    "name": "Homenaje a los Héroes de La Concepción",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5314525011,
+  "lat": -53.1486824,
+  "lon": -70.9026844,
+  "tags": {
+    "amenity": "driving_school",
+    "name": "Plaza de Educacion Vial"
+  }
+},
+{
+  "type": "node",
+  "id": 5323012825,
+  "lat": -53.1357684,
+  "lon": -70.8925356,
+  "tags": {
+    "addr:housenumber": "0268",
+    "addr:street": "José González",
+    "amenity": "place_of_worship",
+    "name": "Iglesia Evangélica Pentecostal",
+    "religion": "christian",
+    "short_name": "IEP"
+  }
+},
+{
+  "type": "node",
+  "id": 5330248221,
+  "lat": -53.1535276,
+  "lon": -70.9064474,
+  "tags": {
+    "amenity": "pub",
+    "name": "Pub Dejavu"
+  }
+},
+{
+  "type": "node",
+  "id": 5331152516,
+  "lat": -53.1636158,
+  "lon": -70.9107511,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Patagonia Life"
+  }
+},
+{
+  "type": "node",
+  "id": 5337199822,
+  "lat": -53.1533154,
+  "lon": -70.9025487,
+  "tags": {
+    "addr:housenumber": "175",
+    "addr:street": "Pasaje Darwin",
+    "name": "Hostal Sonia Kuscevic",
+    "phone": "5661248543",
+    "tourism": "hotel",
+    "website": "http://www.hostalsk.cl"
+  }
+},
+{
+  "type": "node",
+  "id": 5351299530,
+  "lat": -53.1566042,
+  "lon": -70.9144173,
+  "tags": {
+    "name": "Hotel Lacolet",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5365012021,
+  "lat": -53.1575588,
+  "lon": -70.8907626,
+  "tags": {
+    "addr:housenumber": "169",
+    "addr:street": "Caupolicán",
+    "name": "Dinka house",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5409859623,
+  "lat": -53.1593048,
+  "lon": -70.9289583,
+  "tags": {
+    "historic": "monument",
+    "inscription": "Monumento al planeta",
+    "name": "Globo Terraqueo"
+  }
+},
+{
+  "type": "node",
+  "id": 5409911973,
+  "lat": -53.1638689,
+  "lon": -70.9171113,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "monumento al estrecho",
+    "memorial": "statue",
+    "name": "Monumento al Abrazo del Estrecho"
+  }
+},
+{
+  "type": "node",
+  "id": 5409919275,
+  "lat": -53.1655565,
+  "lon": -70.9126961,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Monumento por la amistad Chileno Argentina",
+    "memorial": "plaque",
+    "name": "Por la amistad Chileno Argentina"
+  }
+},
+{
+  "type": "node",
+  "id": 5409919276,
+  "lat": -53.1661467,
+  "lon": -70.9111974,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Monumento a Bernardo O´higgins padre de la patria",
+    "memorial": "war_memorial",
+    "name": "Bernardo O'higgins"
+  }
+},
+{
+  "type": "node",
+  "id": 5465621174,
+  "lat": -53.1697855,
+  "lon": -70.9492141,
+  "tags": {
+    "name": "Domingo Espiñeira",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5565191839,
+  "lat": -53.1485447,
+  "lon": -70.8949505,
+  "tags": {
+    "name": "Mister Snack",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 5576513121,
+  "lat": -53.1274693,
+  "lon": -70.8983104,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Ermita de Schoenstatt Punta Arenas",
+    "name:en": "Hermitage of Schoenstatt Punta Arenas"
+  }
+},
+{
+  "type": "node",
+  "id": 5929802314,
+  "lat": -53.1243858,
+  "lon": -70.9465832,
+  "tags": {
+    "name": "Villa Andrea",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5994135285,
+  "lat": -53.1638734,
+  "lon": -70.9126338,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Punta arenas"
+  }
+},
+{
+  "type": "node",
+  "id": 6034632771,
+  "lat": -53.1632945,
+  "lon": -70.8989559,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Casa del Soldado"
+  }
+},
+{
+  "type": "node",
+  "id": 6089048785,
+  "lat": -53.1546916,
+  "lon": -70.9027631,
+  "tags": {
+    "addr:housenumber": "604",
+    "addr:street": "Maipú",
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "señor Sushi",
+    "name:en": "Senor Sushi",
+    "name:es": "Señor Sushi",
+    "name:fr": "Senor Sushi"
+  }
+},
+{
+  "type": "node",
+  "id": 6104487185,
+  "lat": -53.1505130,
+  "lon": -70.8948034,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger",
+    "name": "Burger Patagon",
+    "phone": "+56 61 223 3181",
+    "website": "http://burgerpatagon.cl"
+  }
+},
+{
+  "type": "node",
+  "id": 6135935885,
+  "lat": -53.1557997,
+  "lon": -70.8978221,
+  "tags": {
+    "addr:housenumber": "230",
+    "addr:street": "Lautaro Navarro",
+    "email": "hostalainil@gmail.com",
+    "internet_access": "wlan",
+    "name": "Ainil",
+    "name:es": "Hostal y Cabañas Ainil",
+    "opening_hours": "24/7",
+    "phone": "+56612220962",
+    "tourism": "hotel",
+    "website": "http://www.hostalainil.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6169140285,
+  "lat": -53.1627271,
+  "lon": -70.9068544,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Sir Drake Café",
+    "name:en": "Sir Drake Café"
+  }
+},
+{
+  "type": "node",
+  "id": 6231383265,
+  "lat": -53.1160812,
+  "lon": -70.8810120,
+  "tags": {
+    "name": "Mirador Humedal Tres Puentes",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6254336891,
+  "lat": -53.1590772,
+  "lon": -70.9048658,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Xiaoyan comida china"
+  }
+},
+{
+  "type": "node",
+  "id": 6258290589,
+  "lat": -53.1605185,
+  "lon": -70.9041593,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Speed Pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 6284975171,
+  "lat": -53.1595427,
+  "lon": -70.9321196,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida José Martínez de Aldunate",
+    "amenity": "fire_station",
+    "name": "8a. Compañía de Bomberos"
+  }
+},
+{
+  "type": "node",
+  "id": 6284976178,
+  "lat": -53.1601756,
+  "lon": -70.9317950,
+  "tags": {
+    "addr:city": "PUNTA ARENAS",
+    "addr:street": "Cancha Rayada",
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "name": "Iglesia Fátima",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6285006395,
+  "lat": -53.1369787,
+  "lon": -70.9201745,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01448",
+    "addr:street": "Capitán Juan Guillermos",
+    "amenity": "fast_food",
+    "cuisine": "regional;burger;sandwich;chicken;fish_and_chips",
+    "name": "Sabor Kasero"
+  }
+},
+{
+  "type": "node",
+  "id": 6292298786,
+  "lat": -53.1562658,
+  "lon": -70.8989456,
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:street": "Maipú",
+    "amenity": "restaurant",
+    "check_date:opening_hours": "2022-11-16",
+    "name": "Sangucheria Enfret Tiempos",
+    "opening_hours:signed": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6311217285,
+  "lat": -53.1384257,
+  "lon": -70.8925708,
+  "tags": {
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "name": "Unimarc",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 6336638087,
+  "lat": -53.1717035,
+  "lon": -70.9383878,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Comidas preparadas"
+  }
+},
+{
+  "type": "node",
+  "id": 6352927204,
+  "lat": -53.1601121,
+  "lon": -70.9158127,
+  "tags": {
+    "name": "Cerro de la Cruz",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6359255989,
+  "lat": -53.1672664,
+  "lon": -70.9110413,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "level": "1",
+    "name": "Cocineria Anita",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa-Su 10:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6397313385,
+  "lat": -53.1582598,
+  "lon": -70.9072363,
+  "tags": {
+    "addr:street": "Capitán Ignacio Carrera Pinto",
+    "amenity": "bus_station",
+    "name": "Autobús El Andino",
+    "name:en": "Bus Station to El Andino"
+  }
+},
+{
+  "type": "node",
+  "id": 6455500685,
+  "lat": -53.1621763,
+  "lon": -70.9140819,
+  "tags": {
+    "addr:housenumber": "474",
+    "addr:street": "Presidente Federico Errázuriz",
+    "amenity": "place_of_worship",
+    "name": "Iglesia Metodista Pentecostal de Chile",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6578976704,
+  "lat": -53.1769301,
+  "lon": -70.9184650,
+  "tags": {
+    "historic": "wreck",
+    "name": "Muñoz Gamero",
+    "seamark:type": "wreck"
+  }
+},
+{
+  "type": "node",
+  "id": 6579063383,
+  "lat": -53.1328034,
+  "lon": -70.8803763,
+  "tags": {
+    "board_type": "welcome_sign",
+    "information": "board",
+    "name": "Punta Arenas",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6608032985,
+  "lat": -53.1394664,
+  "lon": -70.9113048,
+  "tags": {
+    "addr:housenumber": "0914",
+    "addr:street": "Coronel José de los Santos Mardones",
+    "amenity": "place_of_worship",
+    "email": "samuoban@hotmail.com",
+    "name": "Iglesia Bautista Vertientes",
+    "opening_hours": "Th 19:30-21:00; Sa-Su 19:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6653023076,
+  "lat": -53.1582931,
+  "lon": -70.9073506,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Estación Buses Municipales"
+  }
+},
+{
+  "type": "node",
+  "id": 6907291185,
+  "lat": -53.1684646,
+  "lon": -70.9141132,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "El Fogon de Lalo"
+  }
+},
+{
+  "type": "node",
+  "id": 6938420985,
+  "lat": -53.1597387,
+  "lon": -70.9122065,
+  "tags": {
+    "addr:housenumber": "959",
+    "addr:street": "Avenida España",
+    "name": "Chalet Milward",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7011352885,
+  "lat": -53.1643148,
+  "lon": -70.9057884,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Tante Mozza"
+  }
+},
+{
+  "type": "node",
+  "id": 7042963091,
+  "lat": -53.1580567,
+  "lon": -70.9040537,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Koko-men",
+    "name:ko": "코코멘 신라면"
+  }
+},
+{
+  "type": "node",
+  "id": 7068484242,
+  "lat": -53.1739123,
+  "lon": -70.9307717,
+  "tags": {
+    "addr:housenumber": "2545",
+    "addr:street": "Manuel Rodríguez",
+    "description": "Almacén amplio surtido en mercadería",
+    "name": "El Ahorro",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "612226175",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 7089165065,
+  "lat": -53.1627824,
+  "lon": -70.8948089,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "ice_cream",
+    "name": "Iceberg Gelateria Artesanal"
+  }
+},
+{
+  "type": "node",
+  "id": 7142516386,
+  "lat": -53.1635244,
+  "lon": -70.9121082,
+  "tags": {
+    "amenity": "bar",
+    "name": "Schoperia El Glaciar"
+  }
+},
+{
+  "type": "node",
+  "id": 7222745986,
+  "lat": -53.1646548,
+  "lon": -70.9078129,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pagano"
+  }
+},
+{
+  "type": "node",
+  "id": 7222750785,
+  "lat": -53.1646700,
+  "lon": -70.9077772,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Pagano"
+  }
+},
+{
+  "type": "node",
+  "id": 7477265931,
+  "lat": -53.1354629,
+  "lon": -70.8868468,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida España",
+    "amenity": "place_of_worship",
+    "denomination": "roman_catholic",
+    "name": "Iglesia Nuestra Señora de Loreto",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7477265937,
+  "lat": -53.1351537,
+  "lon": -70.8859888,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1696",
+    "addr:street": "Avenida España",
+    "amenity": "place_of_worship",
+    "name": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097550,
+  "lat": -53.1270480,
+  "lon": -70.8951625,
+  "tags": {
+    "name": "Altos del Bosque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097551,
+  "lat": -53.1288988,
+  "lon": -70.8892290,
+  "tags": {
+    "name": "Loteo del Estero",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097552,
+  "lat": -53.1313845,
+  "lon": -70.8940734,
+  "tags": {
+    "name": "Lomas del Bosque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097553,
+  "lat": -53.1303787,
+  "lon": -70.9009746,
+  "tags": {
+    "name": "Ginebra",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097554,
+  "lat": -53.1403597,
+  "lon": -70.8927533,
+  "tags": {
+    "name": "Nueva España",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097555,
+  "lat": -53.1562582,
+  "lon": -70.8911803,
+  "tags": {
+    "name": "Los Carrera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097556,
+  "lat": -53.1319180,
+  "lon": -70.9222155,
+  "tags": {
+    "name": "Loteo Pampa Redonda",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097565,
+  "lat": -53.1507346,
+  "lon": -70.8902541,
+  "tags": {
+    "name": "Cubillos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097566,
+  "lat": -53.1501521,
+  "lon": -70.8982046,
+  "tags": {
+    "name": "Bitsch",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097579,
+  "lat": -53.1469305,
+  "lon": -70.9058817,
+  "tags": {
+    "name": "José Montes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097580,
+  "lat": -53.1475870,
+  "lon": -70.9081621,
+  "tags": {
+    "name": "Obrera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097581,
+  "lat": -53.1379509,
+  "lon": -70.9167100,
+  "tags": {
+    "name": "Barceló Lira",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097582,
+  "lat": -53.1392004,
+  "lon": -70.9188768,
+  "tags": {
+    "name": "José Grimaldi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097583,
+  "lat": -53.1467609,
+  "lon": -70.9277701,
+  "tags": {
+    "name": "Villa Sendero Austral",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869097584,
+  "lat": -53.1457334,
+  "lon": -70.9293723,
+  "tags": {
+    "name": "Jardín de la Patagonia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107385,
+  "lat": -53.1635211,
+  "lon": -70.9448471,
+  "tags": {
+    "alt_name": "Linch",
+    "name": "Lynch",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107386,
+  "lat": -53.1713612,
+  "lon": -70.9424309,
+  "tags": {
+    "name": "Cerro Primavera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107387,
+  "lat": -53.1708164,
+  "lon": -70.9490441,
+  "tags": {
+    "name": "Lomas del Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107389,
+  "lat": -53.1844287,
+  "lon": -70.9303778,
+  "tags": {
+    "name": "Lomas del Estrecho",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107390,
+  "lat": -53.1836123,
+  "lon": -70.9287368,
+  "tags": {
+    "name": "Mirador del Estrecho",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107391,
+  "lat": -53.1814212,
+  "lon": -70.9372212,
+  "tags": {
+    "name": "Villa Anef",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107392,
+  "lat": -53.1814275,
+  "lon": -70.9300928,
+  "tags": {
+    "name": "Terrazas del Estrecho",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107397,
+  "lat": -53.1692701,
+  "lon": -70.9397355,
+  "tags": {
+    "name": "Nuevo Horizonte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107398,
+  "lat": -53.1687831,
+  "lon": -70.9315825,
+  "tags": {
+    "name": "Zanjón Río de la Mano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107399,
+  "lat": -53.1620017,
+  "lon": -70.9311625,
+  "tags": {
+    "name": "Manuel Rodríguez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107412,
+  "lat": -53.1552049,
+  "lon": -70.9426251,
+  "tags": {
+    "name": "Nueva Independencia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107413,
+  "lat": -53.1522139,
+  "lon": -70.9221243,
+  "tags": {
+    "name": "Villa Santa Inés",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107431,
+  "lat": -53.1405653,
+  "lon": -70.9071002,
+  "tags": {
+    "name": "29 de Diciembre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7869107432,
+  "lat": -53.1442051,
+  "lon": -70.9061850,
+  "tags": {
+    "name": "Juan Williams",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7902952099,
+  "lat": -53.1301103,
+  "lon": -70.9216393,
+  "tags": {
+    "name": "Villa Austral",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8033607517,
+  "lat": -53.1501253,
+  "lon": -70.9472133,
+  "tags": {
+    "name": "Condominio San Ignacio 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8033607519,
+  "lat": -53.1511140,
+  "lon": -70.9488636,
+  "tags": {
+    "name": "Condominio San Ignacio 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8033607520,
+  "lat": -53.1507192,
+  "lon": -70.9486725,
+  "tags": {
+    "name": "Condominio San Ignacio 4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8085957350,
+  "lat": -53.1767492,
+  "lon": -70.9496628,
+  "tags": {
+    "name": "Condominio Pioneros 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8085957351,
+  "lat": -53.1765595,
+  "lon": -70.9491746,
+  "tags": {
+    "name": "Condominio Pioneros 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8085957352,
+  "lat": -53.1770868,
+  "lon": -70.9502582,
+  "tags": {
+    "name": "Condominio Pioneros 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8086015042,
+  "lat": -53.1735628,
+  "lon": -70.9470718,
+  "tags": {
+    "name": "Condominio Brisas del Sur 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8203322652,
+  "lat": -53.1332672,
+  "lon": -70.8783161,
+  "tags": {
+    "amenity": "cinema",
+    "name": "CineStar"
+  }
+},
+{
+  "type": "node",
+  "id": 8243865124,
+  "lat": -53.1524677,
+  "lon": -70.9481878,
+  "tags": {
+    "name": "Condominio San Ignacio 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8243892104,
+  "lat": -53.1490672,
+  "lon": -70.9482039,
+  "tags": {
+    "name": "Condominio San Ignacio 6",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8243893135,
+  "lat": -53.1495369,
+  "lon": -70.9475656,
+  "tags": {
+    "name": "Condomio San Ignacio 5",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8283993364,
+  "lat": -53.1657794,
+  "lon": -70.9370577,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizzería La 18",
+    "phone": "+56972843231"
+  }
+},
+{
+  "type": "node",
+  "id": 8283993379,
+  "lat": -53.1250796,
+  "lon": -70.9300625,
+  "tags": {
+    "name": "Pampa Redonda",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8298163782,
+  "lat": -53.1462781,
+  "lon": -70.9314090,
+  "tags": {
+    "name": "Población Jardín de la Patagonia Etapa 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8298163783,
+  "lat": -53.1442752,
+  "lon": -70.9310684,
+  "tags": {
+    "name": "Población Jardín de la Patagonia Etapa 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8298163784,
+  "lat": -53.1433984,
+  "lon": -70.9344989,
+  "tags": {
+    "name": "Población Jardín de la Patagonia Etapa 5",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8298163785,
+  "lat": -53.1453804,
+  "lon": -70.9349603,
+  "tags": {
+    "name": "Población Jardín de la Patagonia Etapa 4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8343684239,
+  "lat": -53.1660698,
+  "lon": -70.9104571,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Retaurant-Bar Esquina 21"
+  }
+},
+{
+  "type": "node",
+  "id": 8376006182,
+  "lat": -53.1342328,
+  "lon": -70.9270240,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Parroquia Santuario Santa Teresa de los Andes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 8403376852,
+  "lat": -53.1601273,
+  "lon": -70.9148984,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1048",
+    "addr:street": "Avenida España",
+    "name": "Hotel Patagonia B&B",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8403499825,
+  "lat": -53.1636752,
+  "lon": -70.9100383,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1191",
+    "addr:street": "José Nogueira",
+    "amenity": "cafe",
+    "name": "Café Caribe"
+  }
+},
+{
+  "type": "node",
+  "id": 8512109626,
+  "lat": -53.1623733,
+  "lon": -70.9008280,
+  "tags": {
+    "artist_name": "Edmundo Casanova",
+    "historic": "memorial",
+    "inscription": "Gabriela Mistral",
+    "material": "bronze",
+    "memorial": "bust",
+    "name": "Gabriela Mistral",
+    "start_date": "1958",
+    "subject:wikidata": "Q80871",
+    "subject:wikipedia": "es:Gabriela Mistral"
+  }
+},
+{
+  "type": "node",
+  "id": 8512148973,
+  "lat": -53.1577410,
+  "lon": -70.9121132,
+  "tags": {
+    "artist_name": "Montero Martinelli",
+    "description": "Se compone de tres partes: pedestal, placa y busto de bronce de tres cuartos. El pedestal se presenta como un monolito de roca y cemento pétreo de forma orgánica.",
+    "historic": "memorial",
+    "inscription": "Alfonsina Storni. 1892-1933",
+    "material": "bronze",
+    "memorial": "bust",
+    "name": "Alfonsina Storni",
+    "start_date": "1973",
+    "subject:wikidata": "Q238557",
+    "subject:wikipedia": "es:Alfonsina Storni"
+  }
+},
+{
+  "type": "node",
+  "id": 8939979346,
+  "lat": -53.1445081,
+  "lon": -70.9383213,
+  "tags": {
+    "name": "Villa Pasos Fronterizos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8939979347,
+  "lat": -53.1224938,
+  "lon": -70.9178370,
+  "tags": {
+    "name": "Villa Andrés Pivcevic Rajcevic",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8939979348,
+  "lat": -53.1211970,
+  "lon": -70.9199583,
+  "tags": {
+    "name": "Villa Pudeto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8939979349,
+  "lat": -53.1592904,
+  "lon": -70.9492292,
+  "tags": {
+    "name": "Monte Darwin y Francisco Coloane",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9061022317,
+  "lat": -53.1626174,
+  "lon": -70.9060883,
+  "tags": {
+    "name": "Hotel Faro Evangelista",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9169488156,
+  "lat": -53.1625187,
+  "lon": -70.9129733,
+  "tags": {
+    "amenity": "bar",
+    "name": "Rilan 2"
+  }
+},
+{
+  "type": "node",
+  "id": 9169488157,
+  "lat": -53.1627298,
+  "lon": -70.9132334,
+  "tags": {
+    "amenity": "bar",
+    "name": "Barón Rojo"
+  }
+},
+{
+  "type": "node",
+  "id": 9251511928,
+  "lat": -53.1404014,
+  "lon": -70.9517279,
+  "tags": {
+    "name": "San Isidro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9366355777,
+  "lat": -53.1487265,
+  "lon": -70.9179497,
+  "tags": {
+    "addr:country": "CL",
+    "addr:district": "Punta Arenas",
+    "addr:housenumber": "346",
+    "addr:street": "Teniente Luis Uribe",
+    "amenity": "school",
+    "name": "Escuela de Lenguaje Santa Laura"
+  }
+},
+{
+  "type": "node",
+  "id": 9404576663,
+  "lat": -53.1605323,
+  "lon": -70.8972366,
+  "tags": {
+    "amenity": "cafe",
+    "name": "1896 Almacen"
+  }
+},
+{
+  "type": "node",
+  "id": 9407995083,
+  "lat": -53.1643589,
+  "lon": -70.9043064,
+  "tags": {
+    "addr:street": "Libertador Bernardo O'Higgins",
+    "amenity": "restaurant",
+    "check_date": "2026-12-06",
+    "cuisine": "regional",
+    "internet_access": "wlan",
+    "name": "Speechless Patagonia",
+    "outdoor_seating": "no",
+    "website:menu": "https://patagoniasinpalabras.ola.click/products/?from=qrcode"
+  }
+},
+{
+  "type": "node",
+  "id": 9408869300,
+  "lat": -53.1642434,
+  "lon": -70.9041920,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "peruvian",
+    "name": "Qapak"
+  }
+},
+{
+  "type": "node",
+  "id": 9408869301,
+  "lat": -53.1638305,
+  "lon": -70.9059053,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Ruta 9"
+  }
+},
+{
+  "type": "node",
+  "id": 9420770821,
+  "lat": -53.1598362,
+  "lon": -70.9162310,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Café Sarmiento"
+  }
+},
+{
+  "type": "node",
+  "id": 9420821852,
+  "lat": -53.1517229,
+  "lon": -70.9277056,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "jehovahs_witness",
+    "name": "La Iglesia de la Ciudad Centro Familiar Cristiano",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 9420821855,
+  "lat": -53.1381634,
+  "lon": -70.9276671,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Mastodonte"
+  }
+},
+{
+  "type": "node",
+  "id": 9420845274,
+  "lat": -53.1472852,
+  "lon": -70.8971746,
+  "tags": {
+    "name": "Condominio Los Coigües",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9420845278,
+  "lat": -53.1298962,
+  "lon": -70.8840176,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "380",
+    "addr:street": "Los Flamencos",
+    "name": "Distribuidora Oviedo",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 9789212291,
+  "lat": -53.1261334,
+  "lon": -70.9193049,
+  "tags": {
+    "name": "Villa Las Etnias",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9789212292,
+  "lat": -53.1386885,
+  "lon": -70.9348369,
+  "tags": {
+    "name": "Foresta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9951916858,
+  "lat": -53.1704058,
+  "lon": -70.9566001,
+  "tags": {
+    "name": "Tierra Austral",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9951916859,
+  "lat": -53.1198901,
+  "lon": -70.9150011,
+  "tags": {
+    "name": "Villa Pudeto II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9951916860,
+  "lat": -53.1260408,
+  "lon": -70.9120565,
+  "tags": {
+    "name": "Condominio Enrique Abello 3 y 4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9960613970,
+  "lat": -53.1186245,
+  "lon": -70.9103449,
+  "tags": {
+    "name": "Loteo Estepa Austral 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9960674904,
+  "lat": -53.1898144,
+  "lon": -70.9522163,
+  "tags": {
+    "name": "Loteo Río de los Ciervos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10013345964,
+  "lat": -53.1602073,
+  "lon": -70.9123165,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "454",
+    "addr:street": "Juez Waldo Seguel",
+    "amenity": "place_of_worship",
+    "denomination": "anglican",
+    "name": "Iglesia Anglicana St James Church",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 10030611688,
+  "lat": -53.1420791,
+  "lon": -70.9140766,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Gimnasio de la Mujer"
+  }
+},
+{
+  "type": "node",
+  "id": 10045984839,
+  "lat": -53.1539703,
+  "lon": -70.9120649,
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Green Hill"
+  }
+},
+{
+  "type": "node",
+  "id": 10148452844,
+  "lat": -53.1188934,
+  "lon": -70.9236804,
+  "tags": {
+    "name": "Enrique Abello 5",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10184642671,
+  "lat": -53.1444753,
+  "lon": -70.9302082,
+  "tags": {
+    "name": "Villa General del Canto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10188856723,
+  "lat": -53.1650114,
+  "lon": -70.9018381,
+  "tags": {
+    "historic": "monument",
+    "name": "Sir Ernest Shackleton",
+    "name:es": "Monumento al Piloto Pardo"
+  }
+},
+{
+  "type": "node",
+  "id": 10231999134,
+  "lat": -53.1450283,
+  "lon": -70.9422940,
+  "tags": {
+    "name": "Valle Las Lengas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10253069582,
+  "lat": -53.1631851,
+  "lon": -70.9120952,
+  "tags": {
+    "name": "El Ahorro",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10270528409,
+  "lat": -53.1635012,
+  "lon": -70.9045112,
+  "tags": {
+    "addr:housenumber": "969",
+    "addr:street": "Presidente Pedro Montt",
+    "name": "Scoop",
+    "opening_hours": "Su-Fr 08:30-08:30, 21:00-21:00; Sa 10:30-21:00",
+    "shop": "supermarket",
+    "website": "https://www.scoop.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10276731723,
+  "lat": -53.1888493,
+  "lon": -70.9492617,
+  "tags": {
+    "name": "Monte Fenton, Sarmiento y Aymond",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10276731724,
+  "lat": -53.1832448,
+  "lon": -70.9564829,
+  "tags": {
+    "name": "Weche Pepiukelen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10291740591,
+  "lat": -53.1876968,
+  "lon": -70.9473345,
+  "tags": {
+    "name": "Pueblos Originarios",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10300594719,
+  "lat": -53.1311147,
+  "lon": -70.9199877,
+  "tags": {
+    "name": "Condominio Valle Austral",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10303526873,
+  "lat": -53.1290183,
+  "lon": -70.9203486,
+  "tags": {
+    "name": "Loteo Hornillas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10700232005,
+  "lat": -53.1767568,
+  "lon": -70.9189306,
+  "tags": {
+    "name": "Pontón Muñoz Gamero",
+    "tourism": "attraction",
+    "wikidata": "Q1137308",
+    "wikipedia": "en:County of Peebles (ship)"
+  }
+},
+{
+  "type": "node",
+  "id": 10751645353,
+  "lat": -53.1431365,
+  "lon": -70.9402614,
+  "tags": {
+    "name": "Loteo Valle Las Lengas 1B",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10762221027,
+  "lat": -53.1267761,
+  "lon": -70.8822240,
+  "tags": {
+    "name": "Alto Bulnes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10762222282,
+  "lat": -53.1256914,
+  "lon": -70.8847596,
+  "tags": {
+    "name": "Alto Bulnes II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10922899149,
+  "lat": -53.1347960,
+  "lon": -70.9384245,
+  "tags": {
+    "name": "Valle Los Sauces",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10959536135,
+  "lat": -53.1624744,
+  "lon": -70.9495800,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "2080",
+    "addr:street": "Circunvalación",
+    "amenity": "school",
+    "name": "Colegio Andino"
+  }
+},
+{
+  "type": "node",
+  "id": 10992444183,
+  "lat": -53.1676531,
+  "lon": -70.9232606,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1857",
+    "addr:street": "Almirante Manuel Señoret",
+    "amenity": "school",
+    "name": "Escuela de Lenguaje José Grimaldi",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11001897018,
+  "lat": -53.1490498,
+  "lon": -70.9098005,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "77",
+    "addr:street": "CarLos Condell",
+    "amenity": "school",
+    "name": "Escuela Especial mi mundo",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11033608173,
+  "lat": -53.1314545,
+  "lon": -70.8781466,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Don Bosco"
+  }
+},
+{
+  "type": "node",
+  "id": 11040478209,
+  "lat": -53.1630377,
+  "lon": -70.8983374,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Bernardo E. Philippi",
+    "name:en": "Bernhard Eunom Philippi",
+    "start_date": "2014-01"
+  }
+},
+{
+  "type": "node",
+  "id": 11040478215,
+  "lat": -53.1647776,
+  "lon": -70.9008828,
+  "tags": {
+    "board_type": "welcome_sign",
+    "information": "board",
+    "name": "Punta Arenas",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11040478217,
+  "lat": -53.1632789,
+  "lon": -70.8909265,
+  "tags": {
+    "artist_name": "Francisco Gazitúa",
+    "artwork_type": "installation",
+    "name": "Circunnavegación",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11040478218,
+  "lat": -53.1631631,
+  "lon": -70.8910110,
+  "tags": {
+    "artwork_type": "bust",
+    "name": "Juan Sebastián Elcano",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11126044697,
+  "lat": -53.1578552,
+  "lon": -70.9051856,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "665",
+    "addr:street": "Mejicana",
+    "amenity": "university",
+    "name": "SeDe Santo Tomás Punta Arenas",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11229685165,
+  "lat": -53.1605538,
+  "lon": -70.9023278,
+  "tags": {
+    "addr:street": "Lautaro Navarro 739",
+    "amenity": "restaurant",
+    "description": "Café/Restaurante inclusivo 🏳️‍🌈\nComida tradicional o vegana",
+    "name": "Be Happy",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 10:00-21:00",
+    "phone": "+56612289620"
+  }
+},
+{
+  "type": "node",
+  "id": 11249170045,
+  "lat": -53.1641834,
+  "lon": -70.9060412,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Centro de Estudios de la Patagonia",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11308353988,
+  "lat": -53.1442558,
+  "lon": -70.9129521,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Escuela de Lenguaje Pasitos",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366641068,
+  "lat": -53.1207157,
+  "lon": -70.8944345,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "college",
+    "name": "Escuela Especial Club de Leones Cruz del Sur",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366740521,
+  "lat": -53.1577127,
+  "lon": -70.9053827,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Greenhill College",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366820638,
+  "lat": -53.1503649,
+  "lon": -70.8946930,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Escuela Especial de Lenguaje Lerun Talj",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366826498,
+  "lat": -53.1638139,
+  "lon": -70.9297615,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Escuela Especial de Lenguaje Nuevo Sol",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366869780,
+  "lat": -53.1476857,
+  "lon": -70.9107727,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "129",
+    "addr:street": "Calle Capitán Manuel Orella",
+    "amenity": "school",
+    "name": "Escuela Especial de Trastornos de la Comunicación \"Alacer\"",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11366893699,
+  "lat": -53.1608605,
+  "lon": -70.9258493,
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "school",
+    "name": "Escuela Especial de Lenguajae Rayito de Luz",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 11544279832,
+  "lat": -53.1248779,
+  "lon": -70.9079007,
+  "tags": {
+    "name": "Loteo Lomas del Bosque 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272018,
+  "lat": -53.1820407,
+  "lon": -70.9371829,
+  "tags": {
+    "amenity": "cafe",
+    "name": "La Esquina del Bajón y Sabor",
+    "website": "https://esquinabajonysabor.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272019,
+  "lat": -53.1814064,
+  "lon": -70.9378586,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Sabores Del Portal"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272044,
+  "lat": -53.1672984,
+  "lon": -70.9123313,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "San Telmo"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272048,
+  "lat": -53.1668894,
+  "lon": -70.9092263,
+  "tags": {
+    "amenity": "bar",
+    "name": "Pop Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272091,
+  "lat": -53.1647209,
+  "lon": -70.9009058,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Letras Punta Arenas 500 años",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272092,
+  "lat": -53.1645666,
+  "lon": -70.9004589,
+  "tags": {
+    "name": "Costanera",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272096,
+  "lat": -53.1632234,
+  "lon": -70.9019542,
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:housenumber": "1073",
+    "addr:street": "José Menéndez",
+    "amenity": "restaurant",
+    "capacity": "70",
+    "cuisine": "regional",
+    "name": "Hotel Savoy",
+    "phone": "+56 61 2247979",
+    "smoking": "no",
+    "website": "https://www.hotelsavoy.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272097,
+  "lat": -53.1633183,
+  "lon": -70.9017210,
+  "tags": {
+    "name": "Savoy",
+    "tourism": "hotel",
+    "website": "https://www.hotelsavoy.cl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272098,
+  "lat": -53.1630553,
+  "lon": -70.8982704,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Monument to Revendications territoriales chiliennes",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11749272099,
+  "lat": -53.1626036,
+  "lon": -70.9003430,
+  "tags": {
+    "name": "Patagonia Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11873797934,
+  "lat": -53.1416100,
+  "lon": -70.8808427,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Pizza'N Go",
+    "opening_hours": "Mo-Su 00:30-20:30"
+  }
+},
+{
+  "type": "node",
+  "id": 11939670929,
+  "lat": -53.1636270,
+  "lon": -70.9099755,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1183",
+    "addr:street": "José Nogueira",
+    "amenity": "restaurant",
+    "name": "Restaurante Nuevo Siglo"
+  }
+},
+{
+  "type": "node",
+  "id": 11980823928,
+  "lat": -53.1628317,
+  "lon": -70.9021901,
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:housenumber": "1042",
+    "addr:street": "José Menéndez",
+    "amenity": "college",
+    "name": "Centro de Formación Técnica Profesional de Magallanes"
+  }
+},
+{
+  "type": "node",
+  "id": 11980830568,
+  "lat": -53.1614883,
+  "lon": -70.8998184,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "798",
+    "addr:street": "Presidente Jorge Montt",
+    "amenity": "college",
+    "name": "Instituto Profesional Santo Tomás Sede Jorge Montt"
+  }
+},
+{
+  "type": "node",
+  "id": 11998424691,
+  "lat": -53.1569753,
+  "lon": -70.9033584,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "4 Estaciones Pizza´s"
+  }
+},
+{
+  "type": "node",
+  "id": 12027592262,
+  "lat": -53.1224998,
+  "lon": -70.8971125,
+  "tags": {
+    "amenity": "school",
+    "name": "Aula Hospitalaria"
+  }
+},
+{
+  "type": "node",
+  "id": 12030490367,
+  "lat": -53.1851594,
+  "lon": -70.9469894,
+  "tags": {
+    "name": "Valle Bicentenario 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030490368,
+  "lat": -53.1854114,
+  "lon": -70.9458565,
+  "tags": {
+    "name": "Valle Bicentenario 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516180,
+  "lat": -53.1829548,
+  "lon": -70.9339172,
+  "tags": {
+    "name": "Portal del Sur 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516181,
+  "lat": -53.1806264,
+  "lon": -70.9364203,
+  "tags": {
+    "name": "Villa Portal del Estrecho",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516182,
+  "lat": -53.1820817,
+  "lon": -70.9377877,
+  "tags": {
+    "name": "Portal del Sur 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516183,
+  "lat": -53.1822294,
+  "lon": -70.9319670,
+  "tags": {
+    "name": "Portal del Estrecho 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516184,
+  "lat": -53.1645880,
+  "lon": -70.9488949,
+  "tags": {
+    "name": "General del Canto 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516185,
+  "lat": -53.1625988,
+  "lon": -70.9473170,
+  "tags": {
+    "name": "General del Canto 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516186,
+  "lat": -53.1494940,
+  "lon": -70.9449338,
+  "tags": {
+    "name": "Loteo Patagonia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12030516187,
+  "lat": -53.1552818,
+  "lon": -70.9471656,
+  "tags": {
+    "name": "Villa Vistandino",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12379495801,
+  "lat": -53.1564739,
+  "lon": -70.9071934,
+  "tags": {
+    "addr:housenumber": "546",
+    "addr:street": "Armando Sanhueza",
+    "amenity": "restaurant",
+    "name": "EL CHILE RESTAURANT",
+    "opening_hours": "Su, We 12:00-15:00; Th-Sa 20:00-23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12381020101,
+  "lat": -53.1646223,
+  "lon": -70.9003485,
+  "tags": {
+    "name": "Punta Arenas Sign",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12403755501,
+  "lat": -53.1618423,
+  "lon": -70.9022522,
+  "tags": {
+    "addr:housenumber": "975",
+    "addr:street": "Avenida Cristóbal Colón",
+    "internet_access": "wlan",
+    "name": "Karol Hostal B&B",
+    "tourism": "hotel",
+    "website": "https://hostalkarol.wixsite.com/my-site"
+  }
+},
+{
+  "type": "node",
+  "id": 12497084101,
+  "lat": -53.1637335,
+  "lon": -70.9256674,
+  "tags": {
+    "addr:housenumber": "1631",
+    "addr:street": "José Ignacio Zenteno",
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "El jardín de las delicias sushi",
+    "opening_hours": "We-Su 18:30-00:00",
+    "phone": "9 5028 8535",
+    "website:menu": "https://el-jardin-de-las-delicias-spa.ps.me/?r=q"
+  }
+},
+{
+  "type": "node",
+  "id": 12497327001,
+  "lat": -53.1634594,
+  "lon": -70.9255481,
+  "tags": {
+    "addr:street": "José Ignacio Zenteno",
+    "amenity": "fast_food",
+    "name": "Donde Pollo"
+  }
+},
+{
+  "type": "node",
+  "id": 12521822001,
+  "lat": -53.1410473,
+  "lon": -70.8943196,
+  "tags": {
+    "addr:housenumber": "0989",
+    "addr:street": "Avenida España",
+    "amenity": "cafe",
+    "contact:facebook": "CoffeeMarketPuntaArenas",
+    "cuisine": "coffee_shop;tea",
+    "email": "coffeemarketpuq@gmail.com",
+    "name": "Coffee Market By Iris & Julio",
+    "website": "https://m.facebook.com/CoffeeMarketPuntaArenas/"
+  }
+},
+{
+  "type": "node",
+  "id": 12584844579,
+  "lat": -53.1638308,
+  "lon": -70.9041054,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Mateo Bencur",
+    "subject:wikidata": "Q1384769"
+  }
+},
+{
+  "type": "node",
+  "id": 12588195999,
+  "lat": -53.1592693,
+  "lon": -70.9080396,
+  "tags": {
+    "artwork_type": "bust",
+    "height": "1.6",
+    "inscription": "Homenaje del Colegio de Periodistas de Magallanes al Padre de la Prensa Nacional Fray Camilo Henríquez. Pta. Arenas 19 de septiembre de 1980.",
+    "name": "Camilo Henríquez",
+    "start_date": "1980-09-18",
+    "tourism": "artwork",
+    "wikidata": "Q3344888",
+    "wikimedia_commons": "File:Camilo_henriquez_punta_arenas_nov2018_-_3.jpg",
+    "wikipedia": "es:Camilo Henríquez"
+  }
+},
+{
+  "type": "node",
+  "id": 12685657228,
+  "lat": -53.1654658,
+  "lon": -70.9076413,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Lautaro Navarro",
+    "museum": "nature",
+    "name": "Colección Paleontológica de Antártica y Patagonia",
+    "operator": "INACH",
+    "operator:type": "public",
+    "source": "https://www.registromuseoschile.cl/663/w3-article-118021.html",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12685657229,
+  "lat": -53.1643201,
+  "lon": -70.9085348,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "812",
+    "addr:street": "Presidente Federico Errázuriz",
+    "museum": "history",
+    "name": "Museo de la Inmigración Croata en Magallanes",
+    "source": "https://www.registromuseoschile.cl/663/w3-article-120369.html",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13101203151,
+  "lat": -53.1576127,
+  "lon": -70.9123375,
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Cristóbal Colón",
+    "name": "Árbol de Boric",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 13280190901,
+  "lat": -53.1542958,
+  "lon": -70.9009894,
+  "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "Bessons - Coffee & Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 13544550140,
+  "lat": -53.1545368,
+  "lon": -70.9098670,
+  "tags": {
+    "check_date": "2026-02-12",
+    "contact:instagram": "patagoniaheritagehome",
+    "contact:whatsapp": "+56 9 9640 7204",
+    "email": "reservas@patagoniaheritagehome.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Hostal Patagonia Heritage Home",
+    "phone": "+56 9 9640 7204",
+    "tourism": "hotel",
+    "website": "https://patagoniaheritagehome.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13577986001,
+  "lat": -53.1685220,
+  "lon": -70.9124241,
+  "tags": {
+    "description": "Susana Estrella Obando Coñué et Gloria Esther Lagos Nilsson",
+    "historic": "memorial",
+    "name": "Memorial a víctimas de la dictadura"
+  }
+},
+{
+  "type": "node",
+  "id": 13726778601,
+  "lat": -53.1618149,
+  "lon": -70.9063315,
+  "tags": {
+    "addr:street": "Hernando de Magallanes",
+    "name": "Hotel Ochen",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13746864202,
+  "lat": -53.1331427,
+  "lon": -70.8762957,
+  "tags": {
+    "addr:street": "Avenida 2 Sur",
+    "amenity": "bank",
+    "name": "Santander"
+  }
+},
+{
+  "type": "node",
+  "id": 13750327401,
+  "lat": -53.1615958,
+  "lon": -70.9061847,
+  "tags": {
+    "amenity": "bank",
+    "name": "BancoEstado express"
+  }
+},
+{
+  "type": "node",
+  "id": 13801991901,
+  "lat": -53.1570727,
+  "lon": -70.9098038,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Cueva Bloke - Escalada"
+  }
+},
+{
+  "type": "node",
+  "id": 14337038401,
+  "lat": -53.1292208,
+  "lon": -70.8858640,
+  "tags": {
+    "check_date": "2026-10-31",
+    "name": "Dulce Salado Market",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 14337073201,
+  "lat": -53.1374368,
+  "lon": -70.8852941,
+  "tags": {
+    "amenity": "fast_food",
+    "check_date": "2026-10-31",
+    "name": "Karukinka"
+  }
+},
+{
+  "type": "node",
+  "id": 14339189201,
+  "lat": -53.1376648,
+  "lon": -70.8886183,
+  "tags": {
+    "addr:housenumber": "01449",
+    "addr:street": "Avenida España",
+    "amenity": "restaurant",
+    "check_date": "2026-11-01",
+    "name": "Centro Hijos De Chiloe"
+  }
+},
+{
+  "type": "node",
+  "id": 14368640601,
+  "lat": -53.1649522,
+  "lon": -70.9151190,
+  "tags": {
+    "addr:housenumber": "533",
+    "addr:postcode": "6201265",
+    "addr:street": "Avenida Independencia",
+    "amenity": "restaurant",
+    "check_date": "2026-11-11",
+    "contact:instagram": "ippai.cl",
+    "cuisine": "noodles;ramen",
+    "name": "Ipai Ramen"
+  }
+},
+{
+  "type": "node",
+  "id": 14380837301,
+  "lat": -53.1455782,
+  "lon": -70.9197891,
+  "tags": {
+    "addr:housenumber": "0698",
+    "addr:street": "General Estanislao del Canto",
+    "check_date": "2026-11-15",
+    "name": "Supermercado Real",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 14380845101,
+  "lat": -53.1462642,
+  "lon": -70.9188093,
+  "tags": {
+    "amenity": "bar",
+    "check_date": "2026-11-15",
+    "name": "El Otro Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 14380864001,
+  "lat": -53.1481031,
+  "lon": -70.9113655,
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2026-11-15",
+    "name": "Amanda"
+  }
+},
+{
+  "type": "node",
+  "id": 14396902701,
+  "lat": -53.1788098,
+  "lon": -70.9360516,
+  "tags": {
+    "addr:housenumber": "3077",
+    "addr:street": "Manuel Rodríguez",
+    "amenity": "marketplace",
+    "check_date": "2026-11-19",
+    "name": "Comercial Fratelli"
+  }
+},
+{
+  "type": "node",
+  "id": 14411835778,
+  "lat": -53.1678954,
+  "lon": -70.9173824,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "evangelical",
+    "name": "Ejército de Salvación"
+  }
+},
+{
+  "type": "node",
+  "id": 14431191080,
+  "lat": -53.1858815,
+  "lon": -70.9385071,
+  "tags": {
+    "name": "Loteo Brisas del Estrecho",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14458716901,
+  "lat": -53.1641603,
+  "lon": -70.9040988,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-12-06",
+    "name": "Le Petit Cafe"
+  }
+},
+{
+  "type": "way",
+  "id": 28335199,
+  "center": {
+    "lat": -53.1362918,
+    "lon": -70.8787465
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01855",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "university",
+    "education": "university",
+    "name": "Universidad de Magallanes",
+    "name:en": "University of Magallanes",
+    "short_name": "UMAG",
+    "wikidata": "Q5746005",
+    "wikipedia": "es:Campus Central de la Universidad de Magallanes"
+  }
+},
+{
+  "type": "way",
+  "id": 38898931,
+  "center": {
+    "lat": -53.1595468,
+    "lon": -70.9018766
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Sampaio"
+  }
+},
+{
+  "type": "way",
+  "id": 39085726,
+  "center": {
+    "lat": -53.1305825,
+    "lon": -70.9092893
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1110",
+    "addr:street": "Avenida Presidente Eduardo Frei Montalva",
+    "name": "Mall Espacio Urbano Pionero",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 88525031,
+  "center": {
+    "lat": -53.1681462,
+    "lon": -70.9147022
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza 21 de mayo (Plaza Lautaro)"
+  }
+},
+{
+  "type": "way",
+  "id": 88679606,
+  "center": {
+    "lat": -53.1468955,
+    "lon": -70.8911206
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0601",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "alt_name": "Hipódromo de Punta Arenas",
+    "leisure": "stadium",
+    "name": "Club Hípico",
+    "sport": "horse_racing"
+  }
+},
+{
+  "type": "way",
+  "id": 88679696,
+  "center": {
+    "lat": -53.1467751,
+    "lon": -70.9157208
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Esmeralda"
+  }
+},
+{
+  "type": "way",
+  "id": 88681945,
+  "center": {
+    "lat": -53.1361055,
+    "lon": -70.8857583
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Don Bosco"
+  }
+},
+{
+  "type": "way",
+  "id": 88682043,
+  "center": {
+    "lat": -53.1431640,
+    "lon": -70.8883589
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza La Exploradora"
+  }
+},
+{
+  "type": "way",
+  "id": 88682075,
+  "center": {
+    "lat": -53.1411037,
+    "lon": -70.8849374
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "stadium",
+    "name": "Estadio Fiscal Antonio Ríspoli Díaz"
+  }
+},
+{
+  "type": "way",
+  "id": 88687712,
+  "center": {
+    "lat": -53.1459262,
+    "lon": -70.8933271
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Croacia"
+  }
+},
+{
+  "type": "way",
+  "id": 107932021,
+  "center": {
+    "lat": -53.1655404,
+    "lon": -70.9004983
+  },
+  "tags": {
+    "historic": "ruins",
+    "man_made": "pier",
+    "name": "Muelle Loreto"
+  }
+},
+{
+  "type": "way",
+  "id": 107932029,
+  "center": {
+    "lat": -53.1663720,
+    "lon": -70.9031914
+  },
+  "tags": {
+    "alt_name": "Antiguo muelle de pasajeros",
+    "historic": "ruins",
+    "man_made": "pier",
+    "name": "Muelle Stubenrauch",
+    "source": "http://www.bibliotecanacionaldigital.gob.cl/visor/BND:331605"
+  }
+},
+{
+  "type": "way",
+  "id": 108654663,
+  "center": {
+    "lat": -53.1656800,
+    "lon": -70.9074005
+  },
+  "tags": {
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "building": "yes",
+    "name": "Unimarc",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 09:00-18:00",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 114932346,
+  "center": {
+    "lat": -53.1339614,
+    "lon": -70.8767532
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Modulo Central",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 114932349,
+  "center": {
+    "lat": -53.1322799,
+    "lon": -70.8772966
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Sánchez & Sánchez",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 122267536,
+  "center": {
+    "lat": -53.1552597,
+    "lon": -70.9029929
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "615",
+    "addr:street": "Maipú",
+    "amenity": "school",
+    "name": "Instituto Don Bosco",
+    "operator": "Iglesia Católica"
+  }
+},
+{
+  "type": "way",
+  "id": 122274744,
+  "center": {
+    "lat": -53.1221178,
+    "lon": -70.8963282
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "01364",
+    "addr:street": "Los Flamencos",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Clinico de Magallanes Doctor Lautaro Navarro"
+  }
+},
+{
+  "type": "way",
+  "id": 122275064,
+  "center": {
+    "lat": -53.1790075,
+    "lon": -70.9291113
+  },
+  "tags": {
+    "designation": "Area Verde",
+    "leisure": "park",
+    "name": "Parque María Behety",
+    "wikidata": "Q23657829"
+  }
+},
+{
+  "type": "way",
+  "id": 122912266,
+  "center": {
+    "lat": -53.1126462,
+    "lon": -70.8914383
+  },
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio Cruz de Froward"
+  }
+},
+{
+  "type": "way",
+  "id": 134120503,
+  "center": {
+    "lat": -53.1375498,
+    "lon": -70.8874697
+  },
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "hospital",
+    "healthcare": "clinic",
+    "name": "Clínica RedSalud Magallanes",
+    "wikidata": "Q93744197"
+  }
+},
+{
+  "type": "way",
+  "id": 134120504,
+  "center": {
+    "lat": -53.1381860,
+    "lon": -70.8979989
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "amenity": "school",
+    "name": "Colegio Charles Darwin"
+  }
+},
+{
+  "type": "way",
+  "id": 134120505,
+  "center": {
+    "lat": -53.1406498,
+    "lon": -70.8823967
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Gimnasio Fiscal Antonio Ríspoli Díaz",
+    "sport": "Polideportivo"
+  }
+},
+{
+  "type": "way",
+  "id": 134128115,
+  "center": {
+    "lat": -53.1312848,
+    "lon": -70.8850870
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01890",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "university",
+    "name": "Instituto de la Patagonia",
+    "operator": "Universidad de Magallanes",
+    "operator:type": "university",
+    "website": "http://www.umag.cl/facultades/instituto",
+    "wikidata": "Q5918392",
+    "wikipedia": "es:Instituto de la Patagonia"
+  }
+},
+{
+  "type": "way",
+  "id": 134129051,
+  "center": {
+    "lat": -53.1336462,
+    "lon": -70.8817156
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la Banderas"
+  }
+},
+{
+  "type": "way",
+  "id": 134149286,
+  "center": {
+    "lat": -53.1556674,
+    "lon": -70.9121442
+  },
+  "tags": {
+    "addr:housenumber": "216",
+    "addr:street": "Mejicana",
+    "amenity": "school",
+    "name": "Colegio Miguel de Cervantes"
+  }
+},
+{
+  "type": "way",
+  "id": 134149287,
+  "center": {
+    "lat": -53.1546790,
+    "lon": -70.9117854
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Miguel de Cervantes"
+  }
+},
+{
+  "type": "way",
+  "id": 134149290,
+  "center": {
+    "lat": -53.1516580,
+    "lon": -70.9115793
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Liceo Experimental Universidad de Magallanes"
+  }
+},
+{
+  "type": "way",
+  "id": 134196374,
+  "center": {
+    "lat": -53.1558515,
+    "lon": -70.9011687
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "university",
+    "name": "Conservatorio de Música Universidad de Magallanes"
+  }
+},
+{
+  "type": "way",
+  "id": 134196950,
+  "center": {
+    "lat": -53.1660916,
+    "lon": -70.9057945
+  },
+  "tags": {
+    "amenity": "casino",
+    "name": "Hotel Casino Dreams Punta Arenas",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 134442720,
+  "center": {
+    "lat": -53.1521785,
+    "lon": -70.9049841
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Parque Centenario"
+  }
+},
+{
+  "type": "way",
+  "id": 139715129,
+  "center": {
+    "lat": -53.1534132,
+    "lon": -70.8948087
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Estadio Ramón Cañas Montalva"
+  }
+},
+{
+  "type": "way",
+  "id": 148283235,
+  "center": {
+    "lat": -53.1584207,
+    "lon": -70.9015550
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "830",
+    "addr:street": "Mejicana",
+    "amenity": "school",
+    "name": "Instituto Sagrada Familia"
+  }
+},
+{
+  "type": "way",
+  "id": 168376799,
+  "center": {
+    "lat": -53.1588098,
+    "lon": -70.9312262
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "name": "Unimarc",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 168379208,
+  "center": {
+    "lat": -53.1581725,
+    "lon": -70.9403328
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "845",
+    "addr:street": "Avenida Salvador Allende Gossens",
+    "amenity": "school",
+    "name": "Escuela La Milagrosa",
+    "operator": "Iglesia Católica"
+  }
+},
+{
+  "type": "way",
+  "id": 168379822,
+  "center": {
+    "lat": -53.1670687,
+    "lon": -70.9455401
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "2472",
+    "addr:street": "Eusebio Lillo",
+    "amenity": "school",
+    "name": "Escuela Padre Hurtado",
+    "operator": "Municipal",
+    "phone": "+56 61 2265904"
+  }
+},
+{
+  "type": "way",
+  "id": 168379959,
+  "center": {
+    "lat": -53.1742546,
+    "lon": -70.9377515
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "035",
+    "addr:street": "Avenida Presidente Pedro Aguirre Cerda",
+    "amenity": "school",
+    "name": "Escuela Manuel Bulnes",
+    "operator": "Municipal",
+    "phone": "+56 61 2261189"
+  }
+},
+{
+  "type": "way",
+  "id": 168380524,
+  "center": {
+    "lat": -53.1746481,
+    "lon": -70.9385171
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Jardin Infantil Laguna Azul"
+  }
+},
+{
+  "type": "way",
+  "id": 168380987,
+  "center": {
+    "lat": -53.1660443,
+    "lon": -70.9141664
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1443",
+    "addr:street": "Chiloé",
+    "amenity": "school",
+    "name": "Escuela Libertador General Bernardo O'Higgins",
+    "operator": "Municipal",
+    "phone": "+56 61 2241399"
+  }
+},
+{
+  "type": "way",
+  "id": 168381113,
+  "center": {
+    "lat": -53.1611573,
+    "lon": -70.9287024
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Estadio La Bombonera 18 de Septiembre",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 168381163,
+  "center": {
+    "lat": -53.1601500,
+    "lon": -70.9290852
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Gimnasio 18 de Septiembre"
+  }
+},
+{
+  "type": "way",
+  "id": 168381268,
+  "center": {
+    "lat": -53.1603909,
+    "lon": -70.9276555
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Centro Polideportivo"
+  }
+},
+{
+  "type": "way",
+  "id": 168381726,
+  "center": {
+    "lat": -53.1647520,
+    "lon": -70.9305066
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Mateo de Toro y Zambrano",
+    "amenity": "police",
+    "name": "1 Comisaría Punta Arenas",
+    "nohousenumber": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 168381788,
+  "center": {
+    "lat": -53.1656009,
+    "lon": -70.9287853
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1875",
+    "addr:street": "Arturo Prat Chacón",
+    "amenity": "school",
+    "name": "Liceo Polivalente Maria Behety de Menendez",
+    "operator": "Municipal",
+    "phone": "+56 61 2265775"
+  }
+},
+{
+  "type": "way",
+  "id": 168381901,
+  "center": {
+    "lat": -53.1588736,
+    "lon": -70.9039020
+  },
+  "tags": {
+    "name": "Unimarc Centro",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 168381959,
+  "center": {
+    "lat": -53.1607056,
+    "lon": -70.9059430
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "763",
+    "addr:street": "Avenida Cristobal Colón",
+    "amenity": "school",
+    "denomination": "catholic",
+    "grades": "k4-12",
+    "image": "https://cdnsae.mineduc.cl/imagenes/8455/Frontis+LMA+(3).jpg",
+    "name": "Liceo María Auxiliadora",
+    "phone": "+56 67 2292700",
+    "ref:RBD": "8455",
+    "religion": "christian",
+    "website": "https://liceomariaauxiliadora.cl/",
+    "wikidata": "Q16948171",
+    "wikipedia": "en:Liceo María Auxiliadora"
+  }
+},
+{
+  "type": "way",
+  "id": 168381964,
+  "center": {
+    "lat": -53.1599546,
+    "lon": -70.9076503
+  },
+  "tags": {
+    "name": "Caracol Austral",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 168436845,
+  "center": {
+    "lat": -53.1432129,
+    "lon": -70.9023729
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0498",
+    "addr:street": "Otto Magens",
+    "amenity": "school",
+    "name": "Liceo Juan Bautista Contardi (Básica)",
+    "operator": "Municipal",
+    "phone": "+56 61 2212227"
+  }
+},
+{
+  "type": "way",
+  "id": 168437063,
+  "center": {
+    "lat": -53.1421628,
+    "lon": -70.9041638
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0265",
+    "addr:street": "El Ovejero",
+    "amenity": "school",
+    "designation": "School",
+    "name": "Escuela Pedro Pablo Lemaitre",
+    "operator": "Municipal",
+    "phone": "+56 61 2214440"
+  }
+},
+{
+  "type": "way",
+  "id": 168447066,
+  "center": {
+    "lat": -53.1629520,
+    "lon": -70.8965620
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Hotel Diego de Almagro",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 168447067,
+  "center": {
+    "lat": -53.1625068,
+    "lon": -70.8976737
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1250",
+    "addr:street": "Avenida Cristóbal Colón",
+    "amenity": "school",
+    "name": "Liceo Luis Alberto Barrera",
+    "operator": "Municipal",
+    "phone": "+56 61 2220780"
+  }
+},
+{
+  "type": "way",
+  "id": 168448644,
+  "center": {
+    "lat": -53.1718715,
+    "lon": -70.9243504
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "424",
+    "addr:street": "Pasaje Esteban Robles",
+    "amenity": "school",
+    "name": "Escuela España",
+    "name:etymology:wikidata": "Q29",
+    "operator": "Municipal",
+    "phone": "+56 61 2269873"
+  }
+},
+{
+  "type": "way",
+  "id": 168499440,
+  "center": {
+    "lat": -53.1495265,
+    "lon": -70.9283670
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Cancha de la Liga Popular Santos Mardones",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 168500196,
+  "center": {
+    "lat": -53.1475626,
+    "lon": -70.9273634
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housename": "Escuela Argentina",
+    "addr:housenumber": "01028",
+    "addr:street": "Manuel Aguilar",
+    "amenity": "school",
+    "name": "Escuela \"República Argentina\"",
+    "operator": "Municipal",
+    "phone": "+56 61 2241132"
+  }
+},
+{
+  "type": "way",
+  "id": 168500590,
+  "center": {
+    "lat": -53.1486231,
+    "lon": -70.9245286
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Templo"
+  }
+},
+{
+  "type": "way",
+  "id": 168513597,
+  "center": {
+    "lat": -53.1313006,
+    "lon": -70.8900633
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "398",
+    "addr:street": "Avenida El Bosque",
+    "amenity": "school",
+    "education": "school",
+    "name": "Colegio Alemán"
+  }
+},
+{
+  "type": "way",
+  "id": 168517985,
+  "center": {
+    "lat": -53.1541039,
+    "lon": -70.9391829
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Gimnasio de la Pingüino",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 168520315,
+  "center": {
+    "lat": -53.1363073,
+    "lon": -70.9233237
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "140",
+    "addr:street": "Karukinka",
+    "amenity": "school",
+    "name": "Liceo Politecnico \"Cardenal Raul Silva Henríquez\"",
+    "operator": "Municipal",
+    "phone": "+56 61 2247671"
+  }
+},
+{
+  "type": "way",
+  "id": 168520736,
+  "center": {
+    "lat": -53.1426149,
+    "lon": -70.9120961
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0185",
+    "addr:street": "Covadonga",
+    "amenity": "school",
+    "name": "Escuela Patagonia",
+    "operator": "Municipal",
+    "phone": "+56 61 2214526"
+  }
+},
+{
+  "type": "way",
+  "id": 168648588,
+  "center": {
+    "lat": -53.1784470,
+    "lon": -70.9394997
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Complejo Deportivo del Barrio Sur",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 170281690,
+  "center": {
+    "lat": -53.1827968,
+    "lon": -70.9515629
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Jardín Infantil Archipiélagos de Chiloé"
+  }
+},
+{
+  "type": "way",
+  "id": 170284530,
+  "center": {
+    "lat": -53.1601987,
+    "lon": -70.9318133
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia Nuestra Señora de Fatima",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 170952573,
+  "center": {
+    "lat": -53.1613621,
+    "lon": -70.9048240
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "847",
+    "addr:street": "Hernando de Magallanes",
+    "amenity": "school",
+    "building": "yes",
+    "name": "Instituto Superior de Comercio José Menendez",
+    "operator": "Municipal",
+    "phone": "+56 61 2241332"
+  }
+},
+{
+  "type": "way",
+  "id": 170952751,
+  "center": {
+    "lat": -53.1624621,
+    "lon": -70.9015237
+  },
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:housenumber": "1027",
+    "addr:street": "Avenida Cristóbal Colón",
+    "amenity": "school",
+    "ascent": "school",
+    "name": "Liceo Polivalente Sara Braun",
+    "operator": "Municipal",
+    "phone": "61-22615280"
+  }
+},
+{
+  "type": "way",
+  "id": 171571367,
+  "center": {
+    "lat": -53.1173493,
+    "lon": -70.8744608
+  },
+  "tags": {
+    "name": "Corcoran",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 171571409,
+  "center": {
+    "lat": -53.1244878,
+    "lon": -70.8795432
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0530",
+    "addr:street": "Avenida Los Generales",
+    "amenity": "school",
+    "name": "Colegio Villa Las Nieves",
+    "operator": "Municipal",
+    "phone": "+56 61 2217981"
+  }
+},
+{
+  "type": "way",
+  "id": 172106391,
+  "center": {
+    "lat": -53.1624529,
+    "lon": -70.9096261
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Plaza Benjamín Muñoz Gamero",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "catholic",
+    "name": "Catedral de Punta Arenas",
+    "religion": "christian",
+    "wheelchair": "yes",
+    "wikidata": "Q21209387",
+    "wikipedia": "es:Catedral de Punta Arenas"
+  }
+},
+{
+  "type": "way",
+  "id": 172106460,
+  "center": {
+    "lat": -53.1612590,
+    "lon": -70.9126862
+  },
+  "tags": {
+    "amenity": "public_building",
+    "building": "yes",
+    "name": "Gimnasio SOKOL"
+  }
+},
+{
+  "type": "way",
+  "id": 172470034,
+  "center": {
+    "lat": -53.1573750,
+    "lon": -70.9069037
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "527",
+    "addr:street": "Mejicana",
+    "amenity": "school",
+    "name": "Escuela \"Portugal\"",
+    "operator": "Municipal",
+    "phone": "+56 61 2613715"
+  }
+},
+{
+  "type": "way",
+  "id": 172470671,
+  "center": {
+    "lat": -53.1617699,
+    "lon": -70.9002039
+  },
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Cruz Roja",
+    "operator": "Cruz Roja",
+    "operator:type": "ngo",
+    "operator:wikidata": "Q7178"
+  }
+},
+{
+  "type": "way",
+  "id": 172470672,
+  "center": {
+    "lat": -53.1671406,
+    "lon": -70.9114503
+  },
+  "tags": {
+    "addr:housenumber": "1469",
+    "addr:street": "21 de Mayo",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restauran El Remezón",
+    "name:en": "Restauran “Bodega 87”",
+    "name:es": "Restauran “Bodega 87”"
+  }
+},
+{
+  "type": "way",
+  "id": 172470673,
+  "center": {
+    "lat": -53.1599053,
+    "lon": -70.8970983
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1101",
+    "addr:street": "Croacia",
+    "amenity": "school",
+    "name": "Escuela \"República de Croacia\"",
+    "operator": "Municipal",
+    "phone": "+56 61 2613557"
+  }
+},
+{
+  "type": "way",
+  "id": 173222970,
+  "center": {
+    "lat": -53.1312977,
+    "lon": -70.8799267
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "4",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "university",
+    "name": "Inacap",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "way",
+  "id": 173531005,
+  "center": {
+    "lat": -53.1635327,
+    "lon": -70.9083665
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "799",
+    "addr:street": "Plaza Benjamín Muñoz Gamero",
+    "amenity": "bank",
+    "brand": "Banco Estado",
+    "brand:wikidata": "Q5718188",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Banco Estado",
+    "official_name": "Banco del Estado de Chile"
+  }
+},
+{
+  "type": "way",
+  "id": 173531389,
+  "center": {
+    "lat": -53.1624621,
+    "lon": -70.9063425
+  },
+  "tags": {
+    "amenity": "bank",
+    "brand": "Banco Santander",
+    "brand:wikidata": "Q6496310",
+    "brand:wikipedia": "en:Santander Bank",
+    "building": "service",
+    "name": "Banco Santander",
+    "official_name": "Santander Group"
+  }
+},
+{
+  "type": "way",
+  "id": 174126361,
+  "center": {
+    "lat": -53.1636163,
+    "lon": -70.9062570
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Galería Roca",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 198198536,
+  "center": {
+    "lat": -53.1348026,
+    "lon": -70.8839877
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de los Bomberos"
+  }
+},
+{
+  "type": "way",
+  "id": 221080869,
+  "center": {
+    "lat": -53.1601728,
+    "lon": -70.9122715
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "454",
+    "addr:street": "Juez Waldo Seguel",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "anglican",
+    "name": "Iglesia Anglicana St James Church",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 221080870,
+  "center": {
+    "lat": -53.1600880,
+    "lon": -70.9118002
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "454",
+    "addr:street": "Juez Waldo Seguel",
+    "amenity": "school",
+    "name": "The British School",
+    "name:es": "Colegio Británico"
+  }
+},
+{
+  "type": "way",
+  "id": 221081248,
+  "center": {
+    "lat": -53.1576343,
+    "lon": -70.9035140
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "557",
+    "addr:street": "Gobernador Carlos Bories",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Dino's Pizza"
+  }
+},
+{
+  "type": "way",
+  "id": 231989691,
+  "center": {
+    "lat": -53.1494481,
+    "lon": -70.8963560
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Bandejón Avenida Presidente Manuel Bulnes"
+  }
+},
+{
+  "type": "way",
+  "id": 231993095,
+  "center": {
+    "lat": -53.1557658,
+    "lon": -70.9027813
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Maria Auxiliadora Don Bosco",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 231993101,
+  "center": {
+    "lat": -53.1621850,
+    "lon": -70.9058926
+  },
+  "tags": {
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palacio Braun Menéndez"
+  }
+},
+{
+  "type": "way",
+  "id": 231993104,
+  "center": {
+    "lat": -53.1610867,
+    "lon": -70.9047592
+  },
+  "tags": {
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "Teatro Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 300347930,
+  "center": {
+    "lat": -53.1652192,
+    "lon": -70.9300472
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0140",
+    "addr:street": "Gaspar Marín",
+    "amenity": "school",
+    "name": "Escuela 18 de Septiembre",
+    "operator": "Municipal",
+    "phone": "+56 61 2261244"
+  }
+},
+{
+  "type": "way",
+  "id": 300349887,
+  "center": {
+    "lat": -53.1341665,
+    "lon": -70.8805833
+  },
+  "tags": {
+    "amenity": "public_building",
+    "building": "yes",
+    "leisure": "sports_hall",
+    "name": "Gimnasio Universidad de Magallanes",
+    "short_name": "Gimnasio UMAG"
+  }
+},
+{
+  "type": "way",
+  "id": 316681294,
+  "center": {
+    "lat": -53.1389015,
+    "lon": -70.8850390
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0461",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "leisure": "sports_centre",
+    "name": "Centro de Eventos CORDENAP",
+    "sport": "gymnastics"
+  }
+},
+{
+  "type": "way",
+  "id": 316682282,
+  "center": {
+    "lat": -53.1390100,
+    "lon": -70.8858901
+  },
+  "tags": {
+    "addr:city": "punta Arenas",
+    "addr:housenumber": "0461",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "building": "yes",
+    "building:levels": "1",
+    "leisure": "sports_centre",
+    "name": "Gimnasio CORDENAP",
+    "phone": "+56612710355",
+    "website": "https://cordenap.cl/"
+  }
+},
+{
+  "type": "way",
+  "id": 324982511,
+  "center": {
+    "lat": -53.1386545,
+    "lon": -70.8894420
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "229",
+    "addr:street": "José González",
+    "amenity": "school",
+    "name": "Liceo Adventista"
+  }
+},
+{
+  "type": "way",
+  "id": 334104722,
+  "center": {
+    "lat": -53.1386036,
+    "lon": -70.8968717
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01050",
+    "addr:street": "José Davet",
+    "amenity": "school",
+    "building:levels": "1",
+    "name": "Colegio Luterano",
+    "phone": "+56 61 2613172"
+  }
+},
+{
+  "type": "way",
+  "id": 334105425,
+  "center": {
+    "lat": -53.1398078,
+    "lon": -70.8893781
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "01240",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "school",
+    "name": "Colegio Punta Arenas",
+    "phone": "+56 61 2214615",
+    "website": "https://www.colegiopuntaarenas.cl/"
+  }
+},
+{
+  "type": "way",
+  "id": 334106370,
+  "center": {
+    "lat": -53.1437600,
+    "lon": -70.9052054
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0353",
+    "addr:street": "Coronel José de los Santos Mardones",
+    "amenity": "school",
+    "name": "Escuela Juan Williams",
+    "operator": "Municipal",
+    "phone": "+56 61 2211101"
+  }
+},
+{
+  "type": "way",
+  "id": 334106596,
+  "center": {
+    "lat": -53.1506917,
+    "lon": -70.9099565
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "191",
+    "addr:street": "General José Ignacio Zenteno",
+    "amenity": "school",
+    "name": "Escuela Capitan Arturo Prat Chacón",
+    "operator": "Municipal",
+    "phone": "+56 61 2613505"
+  }
+},
+{
+  "type": "way",
+  "id": 334107303,
+  "center": {
+    "lat": -53.1615783,
+    "lon": -70.9109039
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "550",
+    "addr:street": "Monseñor José Fagnano",
+    "amenity": "school",
+    "name": "Liceo San José",
+    "phone": "+56 61 2722300"
+  }
+},
+{
+  "type": "way",
+  "id": 334117546,
+  "center": {
+    "lat": -53.1389039,
+    "lon": -70.8804434
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "777",
+    "addr:street": "Comodoro Arturo Merino Benítez",
+    "amenity": "school",
+    "name": "Liceo \"Nobelius\"",
+    "phone": "+56 61 2231196"
+  }
+},
+{
+  "type": "way",
+  "id": 334118003,
+  "center": {
+    "lat": -53.1509724,
+    "lon": -70.9119844
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "256",
+    "addr:street": "General José Ignacio Zenteno",
+    "amenity": "school",
+    "name": "Centro de Capacitación Laboral \"León Humberto Seguel\"",
+    "note": ".",
+    "phone": "+56 61 2242743"
+  }
+},
+{
+  "type": "way",
+  "id": 334118641,
+  "center": {
+    "lat": -53.1686700,
+    "lon": -70.9157703
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Bellavista",
+    "amenity": "school",
+    "name": "Colegio Pierre Faure",
+    "operator": "Particular",
+    "phone": "+56 61 2613859"
+  }
+},
+{
+  "type": "way",
+  "id": 334118846,
+  "center": {
+    "lat": -53.1666176,
+    "lon": -70.9115202
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1430",
+    "addr:street": "21 de Mayo",
+    "amenity": "school",
+    "name": "Colegio Francés",
+    "phone": "+56 61 2226610"
+  }
+},
+{
+  "type": "way",
+  "id": 342661368,
+  "center": {
+    "lat": -53.1670997,
+    "lon": -70.9111315
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Mercado Municipal de Punta Arenas",
+    "name:ru": "Рынок Мунисипаль Пунта-Аренас",
+    "smoking": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 351485860,
+  "center": {
+    "lat": -53.1555734,
+    "lon": -70.9312278
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1105",
+    "addr:street": "José del Carmen Galindo",
+    "amenity": "school",
+    "name": "Escuela Hernando de Magallanes",
+    "operator": "Municipal",
+    "phone": "+56 61 2282613",
+    "website": "https://m.facebook.com/Escuela-Hernando-de-Magallanes-1044044699053820/"
+  }
+},
+{
+  "type": "way",
+  "id": 351541737,
+  "center": {
+    "lat": -53.1425036,
+    "lon": -70.9132367
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "0780",
+    "addr:street": "Emilio Covasevich",
+    "amenity": "school",
+    "name": "Escuela Parvularia Joshkee",
+    "operator": "Municipal",
+    "phone": "+56 61 2245955"
+  }
+},
+{
+  "type": "way",
+  "id": 361993965,
+  "center": {
+    "lat": -53.1585976,
+    "lon": -70.9323091
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Salvador Allende Gossens",
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Banco Estado",
+    "brand:wikidata": "Q5718188",
+    "brand:wikipedia": "es:Banco del Estado de Chile",
+    "drive_through": "no",
+    "name": "Banco Estado",
+    "official_name": "Banco del Estado de Chile"
+  }
+},
+{
+  "type": "way",
+  "id": 361993966,
+  "center": {
+    "lat": -53.1580883,
+    "lon": -70.9309107
+  },
+  "tags": {
+    "amenity": "fuel",
+    "food": "yes",
+    "fuel:cng": "yes",
+    "fuel:diesel": "yes",
+    "fuel:gasoline": "yes",
+    "fuel:octane_93": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_97": "yes",
+    "name": "Copec",
+    "operator": "Copec"
+  }
+},
+{
+  "type": "way",
+  "id": 362186937,
+  "center": {
+    "lat": -53.1628944,
+    "lon": -70.9067636
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1093",
+    "addr:postcode": "6200000",
+    "addr:street": "Plaza Muñoz Gamero",
+    "building": "hotel",
+    "building:levels": "7",
+    "email": "Reservas@hotelesaustralis.com",
+    "height": "21",
+    "internet_access": "wlan",
+    "name": "Hotel Cabo de Hornos",
+    "phone": "56-61-2715000",
+    "tourism": "hotel",
+    "website": "https://www.hotelcabodehornos.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q111415365"
+  }
+},
+{
+  "type": "way",
+  "id": 369928515,
+  "center": {
+    "lat": -53.1620506,
+    "lon": -70.9088593
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palacio de Gobierno de Magallanes - Intendencia"
+  }
+},
+{
+  "type": "way",
+  "id": 386397189,
+  "center": {
+    "lat": -53.1638167,
+    "lon": -70.9106836
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "685",
+    "addr:street": "Presidente Federico Errázuriz",
+    "building": "retail",
+    "name": "El Ovejero",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 388849087,
+  "center": {
+    "lat": -53.1714585,
+    "lon": -70.9194767
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "2052",
+    "addr:street": "21 de Mayo",
+    "amenity": "school",
+    "name": "Liceo Industrial Armando Quezada Acharán",
+    "operator": "Municipal",
+    "phone": "+61 2 261913"
+  }
+},
+{
+  "type": "way",
+  "id": 396334059,
+  "center": {
+    "lat": -53.1605287,
+    "lon": -70.9106915
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "965",
+    "addr:postcode": "6200729",
+    "addr:street": "Armando Sanhueza",
+    "name": "Hotel Rey Don Felipe",
+    "phone": "+56 61 229 5000",
+    "smoking": "no",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://www.hotelreydonfelipe.com"
+  }
+},
+{
+  "type": "way",
+  "id": 410590126,
+  "center": {
+    "lat": -53.1603098,
+    "lon": -70.9155095
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "310",
+    "addr:postcode": "6200000",
+    "addr:street": "Monseñor José Fagnano",
+    "building": "yes",
+    "contact:email": "info@yegualoca.com",
+    "contact:phone": "+56 612371734",
+    "contact:website": "http://www.yegualoca.com/",
+    "name": "La Yegua Loca",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 421579705,
+  "center": {
+    "lat": -53.1589606,
+    "lon": -70.9341391
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1484",
+    "addr:street": "José Victorino Lastarria",
+    "amenity": "school",
+    "name": "Jardin Infantil Copito de Nieve"
+  }
+},
+{
+  "type": "way",
+  "id": 421579812,
+  "center": {
+    "lat": -53.1155834,
+    "lon": -70.8768770
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "brand:wikipedia": "en:Royal Dutch Shell",
+    "name": "Shell"
+  }
+},
+{
+  "type": "way",
+  "id": 422896053,
+  "center": {
+    "lat": -53.1600447,
+    "lon": -70.9323447
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1539",
+    "addr:street": "Avenida José Martínez de Aldunate",
+    "amenity": "school",
+    "name": "FIDE XII"
+  }
+},
+{
+  "type": "way",
+  "id": 426705843,
+  "center": {
+    "lat": -53.1596445,
+    "lon": -70.9043403
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "781",
+    "addr:street": "Capitán Ignacio Carrera Pinto",
+    "amenity": "school",
+    "name": "Centro De Educación Integral De Adultos CEIA"
+  }
+},
+{
+  "type": "way",
+  "id": 450903306,
+  "center": {
+    "lat": -53.1552638,
+    "lon": -70.9022049
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "615",
+    "addr:street": "Maipú",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Gimnasio Instituto Don Bosco"
+  }
+},
+{
+  "type": "way",
+  "id": 450903307,
+  "center": {
+    "lat": -53.1556216,
+    "lon": -70.9022953
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "336",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "building": "yes",
+    "fee": "yes",
+    "name": "Museo Regional Salesiano Maggiorino Borgatello",
+    "opening_hours": "Tu-Su 10:00-12:30,15:00-17:30",
+    "tourism": "museum",
+    "website": "https://museomaggiorinoborgatello.cl",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 486650604,
+  "center": {
+    "lat": -53.1543749,
+    "lon": -70.9004776
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Bandejón Avenida Presidente Manuel Bulnes"
+  }
+},
+{
+  "type": "way",
+  "id": 521394845,
+  "center": {
+    "lat": -53.1584436,
+    "lon": -70.8906258
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1321",
+    "addr:street": "Angamos",
+    "amenity": "school",
+    "name": "Escuela Especial \"Rotario Paul Harris\"",
+    "phone": "+56 612613493"
+  }
+},
+{
+  "type": "way",
+  "id": 545551552,
+  "center": {
+    "lat": -53.1493128,
+    "lon": -70.9342623
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Santos Mardones"
+  }
+},
+{
+  "type": "way",
+  "id": 547239568,
+  "center": {
+    "lat": -53.1632429,
+    "lon": -70.9088227
+  },
+  "tags": {
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palacio Montes Pello",
+    "wikidata": "Q60394749",
+    "wikipedia": "es:Palacio Montes"
+  }
+},
+{
+  "type": "way",
+  "id": 547241369,
+  "center": {
+    "lat": -53.1617830,
+    "lon": -70.9092289
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Prefectura Magallanes N°28",
+    "operator": "Carabineros de Chile",
+    "operator:wikidata": "Q2317752"
+  }
+},
+{
+  "type": "way",
+  "id": 547241370,
+  "center": {
+    "lat": -53.1607774,
+    "lon": -70.9054108
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Iglesia María Auxiliadora",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 557846686,
+  "center": {
+    "lat": -53.1529107,
+    "lon": -70.8970714
+  },
+  "tags": {
+    "alt_name": "Cementerio Municipal de Punta Arenas",
+    "landuse": "cemetery",
+    "name": "Cementerio Municipal Sara Braun",
+    "religion": "christian",
+    "wikidata": "Q5058719",
+    "wikipedia": "es:Cementerio Municipal de Punta Arenas"
+  }
+},
+{
+  "type": "way",
+  "id": 559913797,
+  "center": {
+    "lat": -53.1319242,
+    "lon": -70.9221955
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "description": "Parque de juegos sector Pampa Redonda",
+    "leisure": "park",
+    "name": "Parque de juegos",
+    "object:street": "Mateo Karmelic"
+  }
+},
+{
+  "type": "way",
+  "id": 559913798,
+  "center": {
+    "lat": -53.1314953,
+    "lon": -70.9227293
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "description": "Plaza de juegos infantiles ubicado en calle Rene Lillo, Punta Arenas.",
+    "leisure": "park",
+    "name": "Plaza de juegos infantiles",
+    "object:street": "René Lillo González"
+  }
+},
+{
+  "type": "way",
+  "id": 559913799,
+  "center": {
+    "lat": -53.1313433,
+    "lon": -70.9224355
+  },
+  "tags": {
+    "description": "Multicancha de futbol de usos multiples abierta a la comunidad",
+    "leisure": "park",
+    "name": "Multicancha de baby futbol"
+  }
+},
+{
+  "type": "way",
+  "id": 561010921,
+  "center": {
+    "lat": -53.1470590,
+    "lon": -70.9298228
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza las Campanitas"
+  }
+},
+{
+  "type": "way",
+  "id": 561010922,
+  "center": {
+    "lat": -53.1463402,
+    "lon": -70.9293746
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza los Cheucheu"
+  }
+},
+{
+  "type": "way",
+  "id": 562492798,
+  "center": {
+    "lat": -53.1640501,
+    "lon": -70.9088498
+  },
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Scotiabank",
+    "brand:wikidata": "Q451476",
+    "building": "yes",
+    "drive_through": "no",
+    "name": "Scotiabank"
+  }
+},
+{
+  "type": "way",
+  "id": 563171886,
+  "center": {
+    "lat": -53.1617406,
+    "lon": -70.9078051
+  },
+  "tags": {
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palacio Sara Braun",
+    "name:en": "Sara Braun Palace",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 565191832,
+  "center": {
+    "lat": -53.1404196,
+    "lon": -70.9166312
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Ramón Rada"
+  }
+},
+{
+  "type": "way",
+  "id": 567969869,
+  "center": {
+    "lat": -53.1721555,
+    "lon": -70.9442800
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "413",
+    "addr:street": "Avenida Presidente Pedro Aguirre Cerda",
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "building": "yes",
+    "name": "Unimarc",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 568830076,
+  "center": {
+    "lat": -53.1400937,
+    "lon": -70.9090594
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Molinera"
+  }
+},
+{
+  "type": "way",
+  "id": 569068150,
+  "center": {
+    "lat": -53.1418089,
+    "lon": -70.9141582
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Claudio Bustos"
+  }
+},
+{
+  "type": "way",
+  "id": 577905208,
+  "center": {
+    "lat": -53.1873415,
+    "lon": -70.9487153
+  },
+  "tags": {
+    "highway": "residential",
+    "historic": "ruins",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Patagona",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 577905213,
+  "center": {
+    "lat": -53.1867866,
+    "lon": -70.9486123
+  },
+  "tags": {
+    "highway": "residential",
+    "historic": "ruins",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Pueblos Unidos",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 577905218,
+  "center": {
+    "lat": -53.1882053,
+    "lon": -70.9483901
+  },
+  "tags": {
+    "highway": "residential",
+    "historic": "ruins",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Ñuke Ruka (Madre Casa)",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 582730255,
+  "center": {
+    "lat": -53.1621415,
+    "lon": -70.9028562
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "850",
+    "addr:street": "Libertador Bernardo O'Higgins",
+    "amenity": "school",
+    "building": "yes",
+    "name": "Centro de Estudios La Araucana"
+  }
+},
+{
+  "type": "way",
+  "id": 582738828,
+  "center": {
+    "lat": -53.1623888,
+    "lon": -70.9010376
+  },
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:housenumber": "1027",
+    "addr:postcode": "6200000",
+    "addr:street": "Avenida Cristóbal Colón",
+    "air_conditioning": "yes",
+    "building": "school",
+    "museum": "history",
+    "name": "Pabellón Gabriela Mistral",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Liceo Polivalente Sara Braun",
+    "operator:type": "public",
+    "toilets:wheelchair": "yes",
+    "tourism": "museum",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582790676,
+  "center": {
+    "lat": -53.1619843,
+    "lon": -70.9071414
+  },
+  "tags": {
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palacio José Menéndez",
+    "name:en": "José Menéndez Palace",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 582808377,
+  "center": {
+    "lat": -53.1593185,
+    "lon": -70.9070260
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Residencia Beaulier",
+    "wikidata": "Q101500328",
+    "wikipedia": "es:Residencia Beaulier"
+  }
+},
+{
+  "type": "way",
+  "id": 594017943,
+  "center": {
+    "lat": -53.1383550,
+    "lon": -70.8924313
+  },
+  "tags": {
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "building": "yes",
+    "name": "Unimarc",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 618270924,
+  "center": {
+    "lat": -53.1608044,
+    "lon": -70.9039555
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Central Avenida Cristóbal Colón"
+  }
+},
+{
+  "type": "way",
+  "id": 618618252,
+  "center": {
+    "lat": -53.1463659,
+    "lon": -70.8868700
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1027",
+    "addr:street": "Manantiales",
+    "amenity": "school",
+    "name": "Liceo Juan Bautista Contardi (Media)",
+    "operator": "Municipal",
+    "phone": "+56 61 2212227"
+  }
+},
+{
+  "type": "way",
+  "id": 628111661,
+  "center": {
+    "lat": -53.1609764,
+    "lon": -70.9027340
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Buses Pacheco",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 628576202,
+  "center": {
+    "lat": -53.1453560,
+    "lon": -70.9103247
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Sargento Aldea",
+    "building": "yes",
+    "name": "San Francisco",
+    "payment:cash": "yes",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 628576203,
+  "center": {
+    "lat": -53.1458053,
+    "lon": -70.9032462
+  },
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:street": "General José Ignacio Zenteno",
+    "amenity": "fast_food",
+    "building": "yes",
+    "delivery": "no",
+    "drive_through": "no",
+    "name": "rincón de moe",
+    "smoking": "outside",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 628576204,
+  "center": {
+    "lat": -53.1466735,
+    "lon": -70.9035607
+  },
+  "tags": {
+    "addr:city": "Punta arenas",
+    "addr:street": "Capitán Guillermos",
+    "amenity": "fast_food",
+    "building": "yes",
+    "cuisine": "pizza;sandwich",
+    "name": "Riki´s pizza",
+    "outdoor_seating": "no",
+    "smoking": "outside",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 628636227,
+  "center": {
+    "lat": -53.1466637,
+    "lon": -70.9047151
+  },
+  "tags": {
+    "brand": "Unimarc",
+    "brand:wikidata": "Q6156244",
+    "brand:wikipedia": "es:Unimarc",
+    "building": "yes",
+    "name": "Unimarc",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 631648266,
+  "center": {
+    "lat": -53.1590808,
+    "lon": -70.9123124
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+},
+{
+  "type": "way",
+  "id": 631648754,
+  "center": {
+    "lat": -53.1676218,
+    "lon": -70.9210691
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+},
+{
+  "type": "way",
+  "id": 646901808,
+  "center": {
+    "lat": -53.1350661,
+    "lon": -70.9197429
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Villa Selk Nam"
+  }
+},
+{
+  "type": "way",
+  "id": 657313661,
+  "center": {
+    "lat": -53.1493791,
+    "lon": -70.8982757
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "0256",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital de las Fuerzas Armadas Cirujano Cornelio Guzmán"
+  }
+},
+{
+  "type": "way",
+  "id": 671149963,
+  "center": {
+    "lat": -53.1561025,
+    "lon": -70.9447579
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Avenida Circunvalación Ramón Cañas Montalva",
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "name": "Santuario Jesús Nazareno",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 672178773,
+  "center": {
+    "lat": -53.1214423,
+    "lon": -70.9018358
+  },
+  "tags": {
+    "addr:country": "CL",
+    "amenity": "college",
+    "building": "yes",
+    "name": "Taller Laboral de Unpade",
+    "note": "Correcciones masivas a ortografía en nombres de importaciones hechas por equipo de gendarmería"
+  }
+},
+{
+  "type": "way",
+  "id": 673750438,
+  "center": {
+    "lat": -53.1603606,
+    "lon": -70.9036523
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Terminal Bus Sur",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 674465986,
+  "center": {
+    "lat": -53.1238450,
+    "lon": -70.8787605
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Complejo Deportivo Club Magallanes"
+  }
+},
+{
+  "type": "way",
+  "id": 676847942,
+  "center": {
+    "lat": -53.1449090,
+    "lon": -70.9310009
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza John Winter"
+  }
+},
+{
+  "type": "way",
+  "id": 679366156,
+  "center": {
+    "lat": -53.1458051,
+    "lon": -70.9323379
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Los Bacaris"
+  }
+},
+{
+  "type": "way",
+  "id": 698362025,
+  "center": {
+    "lat": -53.1665213,
+    "lon": -70.9100759
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362026,
+  "center": {
+    "lat": -53.1659927,
+    "lon": -70.9115519
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362027,
+  "center": {
+    "lat": -53.1653986,
+    "lon": -70.9130795
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362028,
+  "center": {
+    "lat": -53.1648231,
+    "lon": -70.9146036
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362029,
+  "center": {
+    "lat": -53.1642380,
+    "lon": -70.9161370
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362030,
+  "center": {
+    "lat": -53.1635216,
+    "lon": -70.9180683
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362031,
+  "center": {
+    "lat": -53.1629343,
+    "lon": -70.9195736
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362032,
+  "center": {
+    "lat": -53.1623654,
+    "lon": -70.9210844
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362033,
+  "center": {
+    "lat": -53.1617994,
+    "lon": -70.9225750
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362034,
+  "center": {
+    "lat": -53.1611991,
+    "lon": -70.9241354
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362035,
+  "center": {
+    "lat": -53.1605783,
+    "lon": -70.9257045
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362036,
+  "center": {
+    "lat": -53.1599455,
+    "lon": -70.9273420
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362037,
+  "center": {
+    "lat": -53.1593240,
+    "lon": -70.9289285
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698362038,
+  "center": {
+    "lat": -53.1586396,
+    "lon": -70.9306666
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida Independencia"
+  }
+},
+{
+  "type": "way",
+  "id": 698804256,
+  "center": {
+    "lat": -53.1637178,
+    "lon": -70.8965046
+  },
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Monumento a Tripulantes Goleta Ancud",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 699015790,
+  "center": {
+    "lat": -53.1326708,
+    "lon": -70.8826663
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "1890",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "museum": "history",
+    "name": "Museo del Recuerdo",
+    "operator": "Universidad de Magallanes",
+    "operator:type": "university",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 699015792,
+  "center": {
+    "lat": -53.1330914,
+    "lon": -70.8872896
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Friburgo"
+  }
+},
+{
+  "type": "way",
+  "id": 699015793,
+  "center": {
+    "lat": -53.1369523,
+    "lon": -70.8916767
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Villa Friburgo"
+  }
+},
+{
+  "type": "way",
+  "id": 700548782,
+  "center": {
+    "lat": -53.1685429,
+    "lon": -70.9138883
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Hindú"
+  }
+},
+{
+  "type": "way",
+  "id": 700589675,
+  "center": {
+    "lat": -53.1573179,
+    "lon": -70.9022452
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "464",
+    "addr:street": "Diagonal Don Bosco",
+    "amenity": "fuel",
+    "brand": "Aramco",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "name": "Aramco"
+  }
+},
+{
+  "type": "way",
+  "id": 700589679,
+  "center": {
+    "lat": -53.1567732,
+    "lon": -70.9013640
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "amenity": "fuel",
+    "brand": "Copec",
+    "brand:wikidata": "Q1130956",
+    "brand:wikipedia": "en:Empresas Copec",
+    "name": "Copec"
+  }
+},
+{
+  "type": "way",
+  "id": 700691200,
+  "center": {
+    "lat": -53.1379196,
+    "lon": -70.8908593
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "name": "Petrobras"
+  }
+},
+{
+  "type": "way",
+  "id": 700691220,
+  "center": {
+    "lat": -53.1392424,
+    "lon": -70.8884805
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Copec",
+    "brand:wikidata": "Q1130956",
+    "brand:wikipedia": "en:Empresas Copec",
+    "name": "Copec"
+  }
+},
+{
+  "type": "way",
+  "id": 700701287,
+  "center": {
+    "lat": -53.1278170,
+    "lon": -70.9033278
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 700962426,
+  "center": {
+    "lat": -53.1327240,
+    "lon": -70.9090477
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "name": "3º Compañía \"Bomba Alemana\""
+  }
+},
+{
+  "type": "way",
+  "id": 714471092,
+  "center": {
+    "lat": -53.1425081,
+    "lon": -70.9321769
+  },
+  "tags": {
+    "addr:city": "punta arenas",
+    "addr:housenumber": "01484",
+    "addr:postcode": "6200000",
+    "addr:street": "General Estalisnao del Canto",
+    "amenity": "fast_food",
+    "building": "house",
+    "cuisine": "pizza;sandwich;papas_fritas;pichangas;chorrillanas",
+    "drive_through": "no",
+    "name": "donde pedro-comida rapida",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "operator": "maria rosario huenchuman"
+  }
+},
+{
+  "type": "way",
+  "id": 714743388,
+  "center": {
+    "lat": -53.1422987,
+    "lon": -70.9323601
+  },
+  "tags": {
+    "addr:city": "punta arenas",
+    "addr:postcode": "6200000",
+    "addr:street": "Monte Tarn",
+    "amenity": "place_of_worship",
+    "building": "house",
+    "denomination": "free_evangelical",
+    "name": "iglesia evangelica",
+    "religion": "evangelica"
+  }
+},
+{
+  "type": "way",
+  "id": 740547911,
+  "center": {
+    "lat": -53.1413378,
+    "lon": -70.8833422
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Centro Deportivo Integral",
+    "short_name": "CDI",
+    "sport": "judo; karate; taekwondo; fencing; table_tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 740547928,
+  "center": {
+    "lat": -53.1738924,
+    "lon": -70.9209687
+  },
+  "tags": {
+    "addr:city": "Punta arenas",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "roman_catholic",
+    "name": "Iglesia Naval \"Nuestra Señora del Carmen\"",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 747349778,
+  "center": {
+    "lat": -53.1483632,
+    "lon": -70.8959926
+  },
+  "tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "name": "Bar Bulnes",
+    "smoking": "outside"
+  }
+},
+{
+  "type": "way",
+  "id": 747351067,
+  "center": {
+    "lat": -53.1480165,
+    "lon": -70.8980263
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club de Tenis",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 747947149,
+  "center": {
+    "lat": -53.1629491,
+    "lon": -70.9083638
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-12-12",
+    "information": "office",
+    "name": "Información Turística",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 747947154,
+  "center": {
+    "lat": -53.1626651,
+    "lon": -70.9080474
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de Armas Benjamín Muñoz Gamero"
+  }
+},
+{
+  "type": "way",
+  "id": 759056763,
+  "center": {
+    "lat": -53.1832419,
+    "lon": -70.9434517
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Isla Apiao"
+  }
+},
+{
+  "type": "way",
+  "id": 759118761,
+  "center": {
+    "lat": -53.1270933,
+    "lon": -70.8728202
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:housenumber": "04486",
+    "addr:street": "Avenida Presidente Manuel Bulnes",
+    "amenity": "fuel",
+    "brand": "Copec",
+    "brand:wikidata": "Q1130956",
+    "brand:wikipedia": "en:Empresas Copec",
+    "name": "Copec"
+  }
+},
+{
+  "type": "way",
+  "id": 808689303,
+  "center": {
+    "lat": -53.1591443,
+    "lon": -70.9127670
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Instituto Británico"
+  }
+},
+{
+  "type": "way",
+  "id": 808706570,
+  "center": {
+    "lat": -53.1555420,
+    "lon": -70.9051808
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Cruz Del Sur"
+  }
+},
+{
+  "type": "way",
+  "id": 826353550,
+  "center": {
+    "lat": -53.1626701,
+    "lon": -70.9080590
+  },
+  "tags": {
+    "designation": "Bronze and stone monument",
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Hernando de Magallanes",
+    "name:en": "Statue of Ferdinand Magellan",
+    "wikidata": "Q66124258",
+    "wikimedia_commons": "Category:Monumento a Hernando de Magallanes, Punta Arenas"
+  }
+},
+{
+  "type": "way",
+  "id": 843595570,
+  "center": {
+    "lat": -53.1383510,
+    "lon": -70.9266628
+  },
+  "tags": {
+    "name": "Santa Ana",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595571,
+  "center": {
+    "lat": -53.1345947,
+    "lon": -70.8854970
+  },
+  "tags": {
+    "name": "Lubano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595572,
+  "center": {
+    "lat": -53.1518706,
+    "lon": -70.9002616
+  },
+  "tags": {
+    "name": "El Roble",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595573,
+  "center": {
+    "lat": -53.1523409,
+    "lon": -70.9005785
+  },
+  "tags": {
+    "name": "Hermes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595574,
+  "center": {
+    "lat": -53.1717559,
+    "lon": -70.9218825
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Capremer",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595575,
+  "center": {
+    "lat": -53.1564360,
+    "lon": -70.9316813
+  },
+  "tags": {
+    "name": "Independencia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595576,
+  "center": {
+    "lat": -53.1560741,
+    "lon": -70.9348440
+  },
+  "tags": {
+    "name": "Fermin Roca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595577,
+  "center": {
+    "lat": -53.1558542,
+    "lon": -70.9365263
+  },
+  "tags": {
+    "name": "Ivelich",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595578,
+  "center": {
+    "lat": -53.1445448,
+    "lon": -70.9110080
+  },
+  "tags": {
+    "name": "Los Pioneros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595579,
+  "center": {
+    "lat": -53.1438178,
+    "lon": -70.9121463
+  },
+  "tags": {
+    "name": "Colombo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595580,
+  "center": {
+    "lat": -53.1427709,
+    "lon": -70.9069587
+  },
+  "tags": {
+    "name": "Magallanes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 843595581,
+  "center": {
+    "lat": -53.1451019,
+    "lon": -70.9078654
+  },
+  "tags": {
+    "name": "Los Pinos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 853755444,
+  "center": {
+    "lat": -53.1450056,
+    "lon": -70.9404195
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Población Jardín de la Patagonia 6",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 881484575,
+  "center": {
+    "lat": -53.1615621,
+    "lon": -70.9095825
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Penitenciaría local de Punta Arenas",
+    "wikidata": "Q16617953",
+    "wikipedia": "es:Penitenciaría local de Punta Arenas"
+  }
+},
+{
+  "type": "way",
+  "id": 881484701,
+  "center": {
+    "lat": -53.1616904,
+    "lon": -70.9093994
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Juez Waldo Seguel",
+    "amenity": "police",
+    "building": "yes",
+    "historic": "building",
+    "name": "Prefectura de Carabineros de Punta Arenas",
+    "opening_hours": "24/7",
+    "operator": "Carabineros de Chile",
+    "operator:wikidata": "Q2317752",
+    "wikidata": "Q16621356",
+    "wikipedia": "es:Prefectura de Carabineros de Punta Arenas"
+  }
+},
+{
+  "type": "way",
+  "id": 886718829,
+  "center": {
+    "lat": -53.1626240,
+    "lon": -70.9498337
+  },
+  "tags": {
+    "addr:street": "Avenida Circunvalación Ramón Cañas Montalva",
+    "amenity": "school",
+    "name": "Colegio Andino",
+    "nohousenumber": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 905990770,
+  "center": {
+    "lat": -53.1528209,
+    "lon": -70.9260757
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:street": "Capitán Ignacio Carrera Pinto",
+    "amenity": "police",
+    "building": "yes",
+    "name": "Carabineros de Chile",
+    "operator": "Carabineros de Chile",
+    "operator:wikidata": "Q2317752"
+  }
+},
+{
+  "type": "way",
+  "id": 917495744,
+  "center": {
+    "lat": -53.1577143,
+    "lon": -70.9121425
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "leisure": "park",
+    "name": "Parque Central Avenida Cristóbal Colón",
+    "object:street": "Avenida Cristóbal Colón"
+  }
+},
+{
+  "type": "way",
+  "id": 917495746,
+  "center": {
+    "lat": -53.1568518,
+    "lon": -70.9144063
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "leisure": "park",
+    "name": "Parque Central Avenida Cristóbal Colón",
+    "object:street": "Avenida Cristóbal Colón"
+  }
+},
+{
+  "type": "way",
+  "id": 917495748,
+  "center": {
+    "lat": -53.1559934,
+    "lon": -70.9166652
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "leisure": "park",
+    "name": "Parque Central Avenida Cristóbal Colón",
+    "object:street": "Avenida Cristóbal Colón"
+  }
+},
+{
+  "type": "way",
+  "id": 963951930,
+  "center": {
+    "lat": -53.1465785,
+    "lon": -70.9321744
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Las Centellas"
+  }
+},
+{
+  "type": "way",
+  "id": 963955571,
+  "center": {
+    "lat": -53.1453097,
+    "lon": -70.9349119
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque Jardines de la patagonia etapa 4"
+  }
+},
+{
+  "type": "way",
+  "id": 963959436,
+  "center": {
+    "lat": -53.1583738,
+    "lon": -70.9256989
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plazuela Calisto"
+  }
+},
+{
+  "type": "way",
+  "id": 964104266,
+  "center": {
+    "lat": -53.1758774,
+    "lon": -70.9298242
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+},
+{
+  "type": "way",
+  "id": 990145202,
+  "center": {
+    "lat": -53.1584855,
+    "lon": -70.8972375
+  },
+  "tags": {
+    "addr:city": "Punta Arenas",
+    "addr:country": "CL",
+    "addr:housenumber": "1071",
+    "addr:street": "Pedro Sarmiento de Gamboa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clínica Croacia",
+    "wikidata": "Q93744214"
+  }
+},
+{
+  "type": "way",
+  "id": 1019590625,
+  "center": {
+    "lat": -53.1278485,
+    "lon": -70.9089673
+  },
+  "tags": {
+    "name": "Villa Hernando de Magallanes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1019590734,
+  "center": {
+    "lat": -53.1235497,
+    "lon": -70.9160540
+  },
+  "tags": {
+    "name": "Loteo Enrique Abello 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1019590892,
+  "center": {
+    "lat": -53.1211990,
+    "lon": -70.9200544
+  },
+  "tags": {
+    "name": "Villa Pudeto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1021439278,
+  "center": {
+    "lat": -53.1494619,
+    "lon": -70.9444660
+  },
+  "tags": {
+    "name": "Loteo Patagonia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1065408845,
+  "center": {
+    "lat": -53.1523698,
+    "lon": -70.9067957
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "Escuela Karate Do Goju Ryu Kenshokan"
+  }
+},
+{
+  "type": "way",
+  "id": 1067049895,
+  "center": {
+    "lat": -53.1589766,
+    "lon": -70.9108524
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "The British School"
+  }
+},
+{
+  "type": "way",
+  "id": 1188210837,
+  "center": {
+    "lat": -53.1378872,
+    "lon": -70.8911203
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "Papa John's",
+    "brand:wikidata": "Q2759586",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Papa John's",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1221451626,
+  "center": {
+    "lat": -53.1475612,
+    "lon": -70.9321103
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "house",
+    "name": "Templo Santos Mardones"
+  }
+},
+{
+  "type": "way",
+  "id": 1221451627,
+  "center": {
+    "lat": -53.1477238,
+    "lon": -70.9314521
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "house",
+    "name": "Iglesia Adventista del Séptimo Día"
+  }
+},
+{
+  "type": "way",
+  "id": 1221457473,
+  "center": {
+    "lat": -53.1445952,
+    "lon": -70.9251038
+  },
+  "tags": {
+    "building": "yes",
+    "name": "El Clasico",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 1221577580,
+  "center": {
+    "lat": -53.1483101,
+    "lon": -70.9260479
+  },
+  "tags": {
+    "building": "yes",
+    "name": "El Favorito",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 1236129943,
+  "center": {
+    "lat": -53.1388389,
+    "lon": -70.8945452
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Calle Fidel Iturra"
+  }
+},
+{
+  "type": "way",
+  "id": 1236302852,
+  "center": {
+    "lat": -53.1437600,
+    "lon": -70.9009293
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza José Vicente Blokker"
+  }
+},
+{
+  "type": "way",
+  "id": 1321860245,
+  "center": {
+    "lat": -53.1434876,
+    "lon": -70.9296516
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Villa General del Canto"
+  }
+},
+{
+  "type": "way",
+  "id": 1333079608,
+  "center": {
+    "lat": -53.1545452,
+    "lon": -70.8980763
+  },
+  "tags": {
+    "historic": "tomb",
+    "name": "Mausoleo Familia Braun"
+  }
+},
+{
+  "type": "way",
+  "id": 1444034126,
+  "center": {
+    "lat": -53.1543307,
+    "lon": -70.9223876
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Primera Comisaría de Punta Arenas",
+    "operator": "Carabineros de Chile",
+    "operator:wikidata": "Q2317752",
+    "start_date": "2025"
+  }
+},
+{
+  "type": "way",
+  "id": 1491018369,
+  "center": {
+    "lat": -53.1621448,
+    "lon": -70.9006348
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Gabriela Mistral",
+    "object:street": "Avenida Cristóbal Colón"
+  }
+},
+{
+  "type": "way",
+  "id": 1499014991,
+  "center": {
+    "lat": -53.1731994,
+    "lon": -70.9269628
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+},
+{
+  "type": "way",
+  "id": 1499014993,
+  "center": {
+    "lat": -53.1638534,
+    "lon": -70.9170989
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+},
+{
+  "type": "way",
+  "id": 1499014994,
+  "center": {
+    "lat": -53.1627867,
+    "lon": -70.9159881
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Bandejón Avenida España"
+  }
+}
+
+  ]
+}

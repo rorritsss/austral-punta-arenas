@@ -1,0 +1,10 @@
+# notas privadas del modo editor (tienen ubicaciones personales)
+data/editor_pedidos.json
+# paquetes descargados (zips grandes; lo que usa el juego está en game/modelos/q)
+descargas/
+# respaldos viejos
+*.bak.js
+*.bak.py
+__pycache__/
+.claude/
+*.bak.html

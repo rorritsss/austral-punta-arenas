@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Austral — Punta Arenas (prototipo)</title>
+<style>
+  html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:"Arial Black",Impact,sans-serif;color:#fff}
+  canvas#c{display:block;width:100vw;height:100vh}
+  #calle{position:fixed;left:24px;top:18px;font-size:26px;letter-spacing:1px;text-shadow:3px 3px 0 #000,-1px -1px 0 #000;color:#ffd84a;transition:opacity .4s}
+  #hud{position:fixed;left:24px;bottom:18px;font-size:18px;text-shadow:2px 2px 0 #000;line-height:1.4}
+  #hud .v{font-size:40px;color:#9fe07a}
+  #msg{position:fixed;left:0;right:0;top:38%;text-align:center;font-size:64px;color:#ff4a3a;text-shadow:4px 4px 0 #000;opacity:0;transition:opacity .3s;pointer-events:none}
+  #mini{position:fixed;right:18px;top:18px;width:220px;height:220px;border:3px solid #000;border-radius:50%;box-shadow:0 0 0 2px #ffd84a}
+  #ayuda{position:fixed;right:18px;bottom:18px;font:13px/1.5 Consolas,monospace;background:#000a;padding:10px 14px;border-left:3px solid #ffd84a}
+  #sub{position:fixed;left:50%;bottom:150px;z-index:4;transform:translateX(-50%);max-width:70vw;text-align:center;font:bold 24px Arial,sans-serif;color:#fff;text-shadow:2px 2px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000;opacity:0;transition:opacity .3s;pointer-events:none}
+  #sub .az{color:#6ec3ff} #sub .am{color:#ffd84a}
+  #cel{position:fixed;right:24px;bottom:110px;width:250px;min-height:330px;background:#0d0f12;border:3px solid #333;border-radius:28px;padding:30px 14px 16px;font:14px/1.4 Arial,sans-serif;display:none;box-shadow:0 10px 30px #000a}
+  #cel .app{font:bold 16px Arial Black,Arial;color:#ffd84a;letter-spacing:1px} #cel .app span{font:11px Arial;color:#888}
+  #cel .saldo{font:bold 26px Arial;color:#9fe07a;margin:8px 0 12px} #cel .saldo small{font:12px Arial;color:#bbb}
+  #cel .card{background:#1b1f26;border-radius:12px;padding:12px;color:#eee} #cel .card.nuevo{border:2px solid #4ab0ff}
+  #cel .pie{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#666;font-size:11px}
+  #carga{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;background:#111}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<canvas id="mini" width="220" height="220"></canvas>
+<canvas id="mapa" style="position:fixed;inset:0;display:none;z-index:5"></canvas>
+<div id="calle"></div>
+<div id="hud"></div>
+<div id="msg"></div>
+<div id="sub"></div>
+<div id="cel"></div>
+<div id="ayuda">
+<b>A PIE</b> WASD / flechas · <b>ESPACIO</b> saltar · <b>E</b> comprar en kiosco · <b>F</b> subir/robar auto<br>
+<b>AUTO</b> W acelerar · S frenar/reversa · A/D doblar<br>
+ESPACIO freno de mano · <b>F</b> bajarse<br><b>C</b> cámara (arriba / 3ª / 1ª persona) · <b>M</b> mapa con zoom y GPS · <b>V</b> Street View real · <b>H</b> ocultar<br><b>T</b> celular (viajes Ruta Austral) · <b>Y</b>/<b>N</b> aceptar/rechazar<br><b>Clic izquierdo</b> pegar · <b>Clic derecho</b> interactuar con gente · <b>B</b> bocina · <b>U</b> taparse la cara · <b>Tab</b> objetos · <b>K</b> silenciar<br><b>L</b> adelantar la hora · <b>P</b> cambiar el clima · <b>O</b> modo editor
+</div>
+<div id="carga">Cargando Punta Arenas…</div>
+<script>/* mientras escribes en un cuadro de texto (charla con IA), las teclas no mueven al personaje ni abren menús */
+addEventListener("keydown", e => { if (window.ESCRIBIENDO && e.target && e.target.tagName === "INPUT") { if (window.__teclaTexto) window.__teclaTexto(e); e.stopImmediatePropagation(); } }, true);
+addEventListener("keyup", e => { if (window.ESCRIBIENDO && e.target && e.target.tagName === "INPUT") e.stopImmediatePropagation(); }, true);</script>
+<script src="map.js"></script>
+<script src="lejano.js"></script>
+<script src="game.js"></script>
+<script src="vida.js"></script>
+<script src="clima.js"></script>
+<script src="sonido.js"></script>
+<script src="combate.js"></script>
+<script src="editor.js"></script>
+<script src="tienda.js"></script>
+<script src="mapa.js"></script>
+<script src="radio.js"></script>
+<script src="tuning.js"></script>
+<script src="super.js"></script>
+<script src="casino.js"></script>
+<script src="choques.js"></script>
+<script src="derrape.js"></script>
+<script src="pololos.js"></script>
+<script src="armas.js"></script>
+<script src="pelea.js"></script>
+<script src="policia.js"></script>
+<script src="ia.js"></script>
+<script src="estilos_barrios.js"></script>
+<script src="ciudad_extra.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="vista3d.js"></script>
+</body>
+</html>

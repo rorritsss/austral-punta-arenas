@@ -1,0 +1,336 @@
+{
+ "borrados": [
+  {
+   "tipo": "edificio",
+   "x": -1683.35,
+   "z": -1172.55,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 935.9,
+   "z": -4108.88,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 106.73,
+   "z": -2634.65,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -421.37,
+   "z": -2264.32,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -273.93,
+   "z": -2040.28,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -697.06,
+   "z": 34.4,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1181.95,
+   "z": -10.33,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1869.6,
+   "z": -3540.15,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1446.45,
+   "z": -3797,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1432.35,
+   "z": -2531.67,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1550.45,
+   "z": -1451.25,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1686.55,
+   "z": -787.3,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1775.13,
+   "z": -261.43,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2056.45,
+   "z": 1955.35,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2076.8,
+   "z": 1942.25,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2228.65,
+   "z": 548.55,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1913.92,
+   "z": -120.53,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1944.57,
+   "z": -1843.57,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2254.18,
+   "z": -1818.45,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2389.55,
+   "z": -1817.9,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2703.7,
+   "z": -1912.78,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2487,
+   "z": 13.3,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2346.58,
+   "z": 475.07,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2329.15,
+   "z": -443,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2555.2,
+   "z": 1921.15,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3043.28,
+   "z": 2883.7,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3071.9,
+   "z": 785.55,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2834.5,
+   "z": -250.5,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2927.95,
+   "z": -2339.15,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2901.4,
+   "z": -3907.1,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2522.85,
+   "z": -3528.2,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -2401.9,
+   "z": -4361.02,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3206.15,
+   "z": -1073.47,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3188.32,
+   "z": 1110.67,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3202.75,
+   "z": 870.95,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3224.6,
+   "z": 600.05,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -3406.47,
+   "z": 2447.05,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 1983.95,
+   "z": -3385.75,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 2270.35,
+   "z": -3850.15,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 800.55,
+   "z": -1567.95,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 99.22,
+   "z": -2641.58,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": 71,
+   "z": -2318.13,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -756.38,
+   "z": -2055.63,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -619.67,
+   "z": -2137.7,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -433.95,
+   "z": -3383.77,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -283.5,
+   "z": -2050.75,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -248.2,
+   "z": -1025.65,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -723.07,
+   "z": 1210.5,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -906.28,
+   "z": 1506.38,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1172.9,
+   "z": -3438.78,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1208.45,
+   "z": -727.23,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -1027.1,
+   "z": -1481.22,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -910.58,
+   "z": -1213,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  },
+  {
+   "tipo": "edificio",
+   "x": -896.4,
+   "z": -1399.2,
+   "nota": "auto 09-12: edificio con el centro en plena calzada (dato erróneo); incl. nota #18"
+  }
+ ],
+ "sin_arboles": [
+  {
+   "x": 319.6,
+   "z": 287.3,
+   "r": 140,
+   "nota": "nota #8: en este tramo de la Costanera no hay árboles"
+  }
+ ]
+}

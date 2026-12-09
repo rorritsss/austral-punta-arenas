@@ -1,0 +1,1318 @@
+[
+ {
+  "barrio": "San Miguel",
+  "casas": 1377,
+  "lat": -53.164028,
+  "lon": -70.923892,
+  "rumbo_calle": 122
+ },
+ {
+  "barrio": "Cerro de la Cruz",
+  "casas": 1209,
+  "lat": -53.159827,
+  "lon": -70.915217,
+  "rumbo_calle": 225
+ },
+ {
+  "barrio": "Barrio Croata",
+  "casas": 1078,
+  "lat": -53.158891,
+  "lon": -70.895465,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Juan Ladrilleros",
+  "casas": 972,
+  "lat": -53.153485,
+  "lon": -70.911239,
+  "rumbo_calle": 336
+ },
+ {
+  "barrio": "Zanjón Río de la Mano",
+  "casas": 965,
+  "lat": -53.168122,
+  "lon": -70.930618,
+  "rumbo_calle": 308
+ },
+ {
+  "barrio": "Manuel Rodríguez",
+  "casas": 951,
+  "lat": -53.162043,
+  "lon": -70.931468,
+  "rumbo_calle": 300
+ },
+ {
+  "barrio": "18 de Septiembre",
+  "casas": 922,
+  "lat": -53.164019,
+  "lon": -70.9355,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Carlos Bories",
+  "casas": 771,
+  "lat": -53.169986,
+  "lon": -70.928104,
+  "rumbo_calle": 123
+ },
+ {
+  "barrio": "Jorge Cvitanic",
+  "casas": 743,
+  "lat": -53.150981,
+  "lon": -70.914654,
+  "rumbo_calle": 310
+ },
+ {
+  "barrio": "Centro de Punta Arenas",
+  "casas": 717,
+  "lat": -53.161538,
+  "lon": -70.905966,
+  "rumbo_calle": 123
+ },
+ {
+  "barrio": "Carlos Ibáñez",
+  "casas": 716,
+  "lat": -53.153447,
+  "lon": -70.934217,
+  "rumbo_calle": 202
+ },
+ {
+  "barrio": "Nuevo Horizonte",
+  "casas": 714,
+  "lat": -53.169189,
+  "lon": -70.940626,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Lord Cochrane",
+  "casas": 703,
+  "lat": -53.173679,
+  "lon": -70.934415,
+  "rumbo_calle": 214
+ },
+ {
+  "barrio": "Los Carrera",
+  "casas": 695,
+  "lat": -53.156006,
+  "lon": -70.891448,
+  "rumbo_calle": 33
+ },
+ {
+  "barrio": "Gobernador Viel",
+  "casas": 655,
+  "lat": -53.141911,
+  "lon": -70.902541,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Alfredo Lorca",
+  "casas": 569,
+  "lat": -53.133942,
+  "lon": -70.927036,
+  "rumbo_calle": 315
+ },
+ {
+  "barrio": "El Pingüino",
+  "casas": 564,
+  "lat": -53.153726,
+  "lon": -70.93961,
+  "rumbo_calle": 21
+ },
+ {
+  "barrio": "Calixto",
+  "casas": 554,
+  "lat": -53.157807,
+  "lon": -70.927247,
+  "rumbo_calle": 195
+ },
+ {
+  "barrio": "Pampa Redonda",
+  "casas": 552,
+  "lat": -53.125435,
+  "lon": -70.932839,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Obrera",
+  "casas": 530,
+  "lat": -53.147862,
+  "lon": -70.908719,
+  "rumbo_calle": 134
+ },
+ {
+  "barrio": "Weche Pepiukelen",
+  "casas": 529,
+  "lat": -53.183033,
+  "lon": -70.956653,
+  "rumbo_calle": 178
+ },
+ {
+  "barrio": "Villa Los Españoles",
+  "casas": 521,
+  "lat": -53.143758,
+  "lon": -70.920413,
+  "rumbo_calle": 43
+ },
+ {
+  "barrio": "Cardenal Silva Henríquez",
+  "casas": 515,
+  "lat": -53.130295,
+  "lon": -70.913925,
+  "rumbo_calle": 135
+ },
+ {
+  "barrio": "Monseñor Boric",
+  "casas": 512,
+  "lat": -53.159175,
+  "lon": -70.941526,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Barrio Sur",
+  "casas": 512,
+  "lat": -53.170754,
+  "lon": -70.920783,
+  "rumbo_calle": 302
+ },
+ {
+  "barrio": "Manuel Chaparro",
+  "casas": 512,
+  "lat": -53.146046,
+  "lon": -70.922903,
+  "rumbo_calle": 198
+ },
+ {
+  "barrio": "Cerro Primavera",
+  "casas": 489,
+  "lat": -53.171397,
+  "lon": -70.941144,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Hermes",
+  "casas": 488,
+  "lat": -53.152227,
+  "lon": -70.900724,
+  "rumbo_calle": 216
+ },
+ {
+  "barrio": "Villa Andrea",
+  "casas": 474,
+  "lat": -53.125614,
+  "lon": -70.948772,
+  "rumbo_calle": 39
+ },
+ {
+  "barrio": "Archipiélago de Chiloé",
+  "casas": 473,
+  "lat": -53.182294,
+  "lon": -70.946485,
+  "rumbo_calle": 210
+ },
+ {
+  "barrio": "Pedro Aguirre Cerda",
+  "casas": 472,
+  "lat": -53.176312,
+  "lon": -70.943738,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Playa Norte",
+  "casas": 442,
+  "lat": -53.15259,
+  "lon": -70.888841,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Fitz Roy",
+  "casas": 441,
+  "lat": -53.176398,
+  "lon": -70.92897,
+  "rumbo_calle": 332
+ },
+ {
+  "barrio": "Altos del Bosque",
+  "casas": 434,
+  "lat": -53.126811,
+  "lon": -70.895297,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Barrio Prat",
+  "casas": 427,
+  "lat": -53.15012,
+  "lon": -70.921227,
+  "rumbo_calle": 307
+ },
+ {
+  "barrio": "Aves Australes",
+  "casas": 422,
+  "lat": -53.138155,
+  "lon": -70.92955,
+  "rumbo_calle": 135
+ },
+ {
+  "barrio": "Villa Las Nieves",
+  "casas": 419,
+  "lat": -53.125637,
+  "lon": -70.880868,
+  "rumbo_calle": 224
+ },
+ {
+  "barrio": "Monte Darwin y Francisco Coloane",
+  "casas": 411,
+  "lat": -53.159263,
+  "lon": -70.949644,
+  "rumbo_calle": 248
+ },
+ {
+  "barrio": "Santos Mardones",
+  "casas": 407,
+  "lat": -53.148458,
+  "lon": -70.934268,
+  "rumbo_calle": 12
+ },
+ {
+  "barrio": "Alto Bulnes II",
+  "casas": 402,
+  "lat": -53.125027,
+  "lon": -70.885947,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Torres del Paine",
+  "casas": 396,
+  "lat": -53.13098,
+  "lon": -70.872973,
+  "rumbo_calle": 225
+ },
+ {
+  "barrio": "Ivelich",
+  "casas": 395,
+  "lat": -53.15595,
+  "lon": -70.935693,
+  "rumbo_calle": 198
+ },
+ {
+  "barrio": "Villa Selknam",
+  "casas": 391,
+  "lat": -53.136552,
+  "lon": -70.92043,
+  "rumbo_calle": 313
+ },
+ {
+  "barrio": "Loteo Lomas del Bosque 1",
+  "casas": 383,
+  "lat": -53.124741,
+  "lon": -70.90776,
+  "rumbo_calle": 259
+ },
+ {
+  "barrio": "Camilo Henríquez",
+  "casas": 377,
+  "lat": -53.161565,
+  "lon": -70.942211,
+  "rumbo_calle": 21
+ },
+ {
+  "barrio": "Manuel Bulnes Norte",
+  "casas": 376,
+  "lat": -53.176171,
+  "lon": -70.935936,
+  "rumbo_calle": 124
+ },
+ {
+  "barrio": "Dubrasic",
+  "casas": 371,
+  "lat": -53.152525,
+  "lon": -70.919303,
+  "rumbo_calle": 313
+ },
+ {
+  "barrio": "Diego Portales",
+  "casas": 366,
+  "lat": -53.163018,
+  "lon": -70.942663,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Población Naval Bermudez",
+  "casas": 363,
+  "lat": -53.17383,
+  "lon": -70.923937,
+  "rumbo_calle": 295
+ },
+ {
+  "barrio": "Nueva Independencia",
+  "casas": 358,
+  "lat": -53.154961,
+  "lon": -70.94283,
+  "rumbo_calle": 109
+ },
+ {
+  "barrio": "29 de Diciembre",
+  "casas": 357,
+  "lat": -53.140531,
+  "lon": -70.906755,
+  "rumbo_calle": 134
+ },
+ {
+  "barrio": "Villa Las Etnias",
+  "casas": 352,
+  "lat": -53.12614,
+  "lon": -70.919453,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Nelda Panicucci",
+  "casas": 342,
+  "lat": -53.171667,
+  "lon": -70.951247,
+  "rumbo_calle": 100
+ },
+ {
+  "barrio": "Tres Puentes",
+  "casas": 336,
+  "lat": -53.120503,
+  "lon": -70.876653,
+  "rumbo_calle": 307
+ },
+ {
+  "barrio": "Foresta",
+  "casas": 330,
+  "lat": -53.138482,
+  "lon": -70.934809,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Cecil Rasmussen",
+  "casas": 326,
+  "lat": -53.139565,
+  "lon": -70.912739,
+  "rumbo_calle": 225
+ },
+ {
+  "barrio": "Villa Tehuelche",
+  "casas": 326,
+  "lat": -53.144115,
+  "lon": -70.896278,
+  "rumbo_calle": 315
+ },
+ {
+  "barrio": "Nueva España",
+  "casas": 319,
+  "lat": -53.140435,
+  "lon": -70.892071,
+  "rumbo_calle": 201
+ },
+ {
+  "barrio": "Enrique Abello 5",
+  "casas": 312,
+  "lat": -53.118643,
+  "lon": -70.923672,
+  "rumbo_calle": 40
+ },
+ {
+  "barrio": "Villa Sendero Austral",
+  "casas": 311,
+  "lat": -53.146595,
+  "lon": -70.927909,
+  "rumbo_calle": 289
+ },
+ {
+  "barrio": "Valle Los Sauces",
+  "casas": 307,
+  "lat": -53.134926,
+  "lon": -70.938293,
+  "rumbo_calle": 293
+ },
+ {
+  "barrio": "Santa Ana",
+  "casas": 306,
+  "lat": -53.138179,
+  "lon": -70.927009,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Eusebio Lillo",
+  "casas": 299,
+  "lat": -53.16491,
+  "lon": -70.945095,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "El Golf",
+  "casas": 297,
+  "lat": -53.139408,
+  "lon": -70.874583,
+  "rumbo_calle": 276
+ },
+ {
+  "barrio": "Juan Pablo II",
+  "casas": 293,
+  "lat": -53.160093,
+  "lon": -70.944998,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "El Ovejero",
+  "casas": 288,
+  "lat": -53.133891,
+  "lon": -70.916444,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Javier Palacios",
+  "casas": 287,
+  "lat": -53.140377,
+  "lon": -70.879025,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Manuel Bulnes Sur",
+  "casas": 285,
+  "lat": -53.179822,
+  "lon": -70.941036,
+  "rumbo_calle": 34
+ },
+ {
+  "barrio": "Villa Split",
+  "casas": 285,
+  "lat": -53.134758,
+  "lon": -70.906957,
+  "rumbo_calle": 197
+ },
+ {
+  "barrio": "Tierra Austral",
+  "casas": 285,
+  "lat": -53.170169,
+  "lon": -70.9564,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Colombo",
+  "casas": 285,
+  "lat": -53.143737,
+  "lon": -70.912021,
+  "rumbo_calle": 135
+ },
+ {
+  "barrio": "Ríos Patagónicos",
+  "casas": 280,
+  "lat": -53.133096,
+  "lon": -70.925158,
+  "rumbo_calle": 225
+ },
+ {
+  "barrio": "Barceló Lira",
+  "casas": 279,
+  "lat": -53.137565,
+  "lon": -70.917105,
+  "rumbo_calle": 46
+ },
+ {
+  "barrio": "Condominio Enrique Abello 3 y 4",
+  "casas": 277,
+  "lat": -53.126143,
+  "lon": -70.91135,
+  "rumbo_calle": 315
+ },
+ {
+  "barrio": "Los Pioneros",
+  "casas": 276,
+  "lat": -53.144675,
+  "lon": -70.911166,
+  "rumbo_calle": 46
+ },
+ {
+  "barrio": "Villa Cervinia",
+  "casas": 268,
+  "lat": -53.137041,
+  "lon": -70.898045,
+  "rumbo_calle": 315
+ },
+ {
+  "barrio": "Loteo Río de los Ciervos",
+  "casas": 268,
+  "lat": -53.190316,
+  "lon": -70.952664,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Independencia",
+  "casas": 265,
+  "lat": -53.156753,
+  "lon": -70.930928,
+  "rumbo_calle": 116
+ },
+ {
+  "barrio": "Club Hípico",
+  "casas": 264,
+  "lat": -53.147384,
+  "lon": -70.887468,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Bicentenario",
+  "casas": 260,
+  "lat": -53.180997,
+  "lon": -70.942322,
+  "rumbo_calle": 125
+ },
+ {
+  "barrio": "Costanera Sur",
+  "casas": 258,
+  "lat": -53.177409,
+  "lon": -70.920855,
+  "rumbo_calle": 215
+ },
+ {
+  "barrio": "Mauricio Braun",
+  "casas": 256,
+  "lat": -53.147491,
+  "lon": -70.900226,
+  "rumbo_calle": 317
+ },
+ {
+  "barrio": "Villa Suiza",
+  "casas": 249,
+  "lat": -53.136687,
+  "lon": -70.908603,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "España",
+  "casas": 244,
+  "lat": -53.14788,
+  "lon": -70.904046,
+  "rumbo_calle": 43
+ },
+ {
+  "barrio": "Manantiales",
+  "casas": 243,
+  "lat": -53.145828,
+  "lon": -70.884418,
+  "rumbo_calle": 136
+ },
+ {
+  "barrio": "Cubillos",
+  "casas": 239,
+  "lat": -53.150805,
+  "lon": -70.89021,
+  "rumbo_calle": 300
+ },
+ {
+  "barrio": "Fermin Roca",
+  "casas": 238,
+  "lat": -53.15595,
+  "lon": -70.935693,
+  "rumbo_calle": 198
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia Etapa 2",
+  "casas": 236,
+  "lat": -53.146109,
+  "lon": -70.931502,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Pudeto II",
+  "casas": 236,
+  "lat": -53.119685,
+  "lon": -70.91381,
+  "rumbo_calle": 226
+ },
+ {
+  "barrio": "Sandy Point",
+  "casas": 234,
+  "lat": -53.135178,
+  "lon": -70.900554,
+  "rumbo_calle": 32
+ },
+ {
+  "barrio": "Valle Las Lengas",
+  "casas": 231,
+  "lat": -53.144773,
+  "lon": -70.942026,
+  "rumbo_calle": 22
+ },
+ {
+  "barrio": "Molinera",
+  "casas": 227,
+  "lat": -53.139611,
+  "lon": -70.90838,
+  "rumbo_calle": 133
+ },
+ {
+  "barrio": "Villa Bahía Catalina",
+  "casas": 219,
+  "lat": -53.141128,
+  "lon": -70.892426,
+  "rumbo_calle": 302
+ },
+ {
+  "barrio": "Claudio Bustos",
+  "casas": 213,
+  "lat": -53.141957,
+  "lon": -70.914568,
+  "rumbo_calle": 314
+ },
+ {
+  "barrio": "Alto Bulnes",
+  "casas": 213,
+  "lat": -53.127344,
+  "lon": -70.881256,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia Etapa 1",
+  "casas": 210,
+  "lat": -53.144508,
+  "lon": -70.926708,
+  "rumbo_calle": 284
+ },
+ {
+  "barrio": "Condominio Pioneros 3",
+  "casas": 210,
+  "lat": -53.176883,
+  "lon": -70.950281,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Pablo Neruda",
+  "casas": 209,
+  "lat": -53.167262,
+  "lon": -70.947702,
+  "rumbo_calle": 9
+ },
+ {
+  "barrio": "Las Vertientes",
+  "casas": 209,
+  "lat": -53.13784,
+  "lon": -70.911838,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Friburgo",
+  "casas": 207,
+  "lat": -53.136256,
+  "lon": -70.890102,
+  "rumbo_calle": 135
+ },
+ {
+  "barrio": "Terrazas del Estrecho",
+  "casas": 207,
+  "lat": -53.18121,
+  "lon": -70.930131,
+  "rumbo_calle": 131
+ },
+ {
+  "barrio": "Las Lengas",
+  "casas": 206,
+  "lat": -53.13744,
+  "lon": -70.894317,
+  "rumbo_calle": 315
+ },
+ {
+  "barrio": "San Isidro",
+  "casas": 201,
+  "lat": -53.14176,
+  "lon": -70.949248,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "General del Canto",
+  "casas": 197,
+  "lat": -53.142142,
+  "lon": -70.927066,
+  "rumbo_calle": 18
+ },
+ {
+  "barrio": "Capremer",
+  "casas": 197,
+  "lat": -53.172087,
+  "lon": -70.921048,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Los Apeninos",
+  "casas": 190,
+  "lat": -53.137099,
+  "lon": -70.883592,
+  "rumbo_calle": 48
+ },
+ {
+  "barrio": "Loteo del Mar",
+  "casas": 189,
+  "lat": -53.153032,
+  "lon": -70.945458,
+  "rumbo_calle": 10
+ },
+ {
+  "barrio": "Magallanes",
+  "casas": 188,
+  "lat": -53.142806,
+  "lon": -70.906861,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Los Flamencos",
+  "casas": 181,
+  "lat": -53.125587,
+  "lon": -70.889612,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Las Naciones",
+  "casas": 177,
+  "lat": -53.142395,
+  "lon": -70.88158,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia Etapa 5",
+  "casas": 177,
+  "lat": -53.143399,
+  "lon": -70.93461,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "General del Canto 2",
+  "casas": 177,
+  "lat": -53.162917,
+  "lon": -70.947371,
+  "rumbo_calle": 179
+ },
+ {
+  "barrio": "Villa Vistandino",
+  "casas": 172,
+  "lat": -53.155433,
+  "lon": -70.946867,
+  "rumbo_calle": 1
+ },
+ {
+  "barrio": "Loteo Hornillas",
+  "casas": 171,
+  "lat": -53.12847,
+  "lon": -70.920027,
+  "rumbo_calle": 314
+ },
+ {
+  "barrio": "Almirantazgo",
+  "casas": 169,
+  "lat": -53.141962,
+  "lon": -70.930471,
+  "rumbo_calle": 12
+ },
+ {
+  "barrio": "Villa Hernando de Magallanes",
+  "casas": 169,
+  "lat": -53.127586,
+  "lon": -70.908783,
+  "rumbo_calle": 45
+ },
+ {
+  "barrio": "5 de Abril",
+  "casas": 166,
+  "lat": -53.150897,
+  "lon": -70.893533,
+  "rumbo_calle": 31
+ },
+ {
+  "barrio": "21 de Mayo",
+  "casas": 165,
+  "lat": -53.155866,
+  "lon": -70.933795,
+  "rumbo_calle": 19
+ },
+ {
+  "barrio": "Lomas del Estrecho",
+  "casas": 165,
+  "lat": -53.184349,
+  "lon": -70.930164,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "General del Canto 1",
+  "casas": 165,
+  "lat": -53.164759,
+  "lon": -70.949362,
+  "rumbo_calle": 37
+ },
+ {
+  "barrio": "Gobernador Phillipi",
+  "casas": 163,
+  "lat": -53.145799,
+  "lon": -70.936183,
+  "rumbo_calle": 202
+ },
+ {
+  "barrio": "Loteo Valle Las Lengas 1B",
+  "casas": 163,
+  "lat": -53.142896,
+  "lon": -70.940748,
+  "rumbo_calle": 22
+ },
+ {
+  "barrio": "Juan Williams",
+  "casas": 161,
+  "lat": -53.144486,
+  "lon": -70.906304,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Portal del Estrecho 2",
+  "casas": 160,
+  "lat": -53.182231,
+  "lon": -70.931505,
+  "rumbo_calle": 33
+ },
+ {
+  "barrio": "Costanera del Río",
+  "casas": 156,
+  "lat": -53.150697,
+  "lon": -70.922319,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Empart",
+  "casas": 155,
+  "lat": -53.150287,
+  "lon": -70.89987,
+  "rumbo_calle": 224
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia Etapa 4",
+  "casas": 155,
+  "lat": -53.145609,
+  "lon": -70.935235,
+  "rumbo_calle": 283
+ },
+ {
+  "barrio": "La Concepción",
+  "casas": 154,
+  "lat": -53.142663,
+  "lon": -70.924376,
+  "rumbo_calle": 199
+ },
+ {
+  "barrio": "Loteo Estepa Austral 1",
+  "casas": 148,
+  "lat": -53.118665,
+  "lon": -70.910938,
+  "rumbo_calle": 227
+ },
+ {
+  "barrio": "Enapolis",
+  "casas": 144,
+  "lat": -53.143307,
+  "lon": -70.8881,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Jardín de la Patagonia",
+  "casas": 143,
+  "lat": -53.145568,
+  "lon": -70.929533,
+  "rumbo_calle": 18
+ },
+ {
+  "barrio": "Villa General del Canto",
+  "casas": 143,
+  "lat": -53.144513,
+  "lon": -70.931026,
+  "rumbo_calle": 200
+ },
+ {
+  "barrio": "Lomas del Sur",
+  "casas": 142,
+  "lat": -53.171119,
+  "lon": -70.948676,
+  "rumbo_calle": 234
+ },
+ {
+  "barrio": "Bois de Chesne",
+  "casas": 141,
+  "lat": -53.146248,
+  "lon": -70.89749,
+  "rumbo_calle": 224
+ },
+ {
+  "barrio": "Mirador del Estrecho",
+  "casas": 141,
+  "lat": -53.183526,
+  "lon": -70.928446,
+  "rumbo_calle": 171
+ },
+ {
+  "barrio": "Fresia Alessandri",
+  "casas": 140,
+  "lat": -53.174296,
+  "lon": -70.947678,
+  "rumbo_calle": 119
+ },
+ {
+  "barrio": "Condominio Los Coigües",
+  "casas": 140,
+  "lat": -53.146948,
+  "lon": -70.89629,
+  "rumbo_calle": 43
+ },
+ {
+  "barrio": "Domingo Espiñeira",
+  "casas": 136,
+  "lat": -53.169569,
+  "lon": -70.949609,
+  "rumbo_calle": 13
+ },
+ {
+  "barrio": "Villa Zurich",
+  "casas": 135,
+  "lat": -53.133956,
+  "lon": -70.892658,
+  "rumbo_calle": 133
+ },
+ {
+  "barrio": "Loteo del Estero",
+  "casas": 134,
+  "lat": -53.128705,
+  "lon": -70.889308,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Loteo Patagonia",
+  "casas": 134,
+  "lat": -53.149327,
+  "lon": -70.944398,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Valle Bicentenario 2",
+  "casas": 132,
+  "lat": -53.185569,
+  "lon": -70.945883,
+  "rumbo_calle": 120
+ },
+ {
+  "barrio": "Pueblos Originarios",
+  "casas": 131,
+  "lat": -53.187705,
+  "lon": -70.947456,
+  "rumbo_calle": 211
+ },
+ {
+  "barrio": "Los Pinos",
+  "casas": 131,
+  "lat": -53.145217,
+  "lon": -70.908299,
+  "rumbo_calle": 191
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia 6",
+  "casas": 128,
+  "lat": -53.144991,
+  "lon": -70.940825,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Loteo Pampa Redonda",
+  "casas": 127,
+  "lat": -53.132052,
+  "lon": -70.922268,
+  "rumbo_calle": 48
+ },
+ {
+  "barrio": "Portal del Sur 3",
+  "casas": 125,
+  "lat": -53.182837,
+  "lon": -70.933598,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Chorrillos",
+  "casas": 124,
+  "lat": -53.141906,
+  "lon": -70.921793,
+  "rumbo_calle": 224
+ },
+ {
+  "barrio": "Villa Santa Inés",
+  "casas": 124,
+  "lat": -53.152753,
+  "lon": -70.922229,
+  "rumbo_calle": 20
+ },
+ {
+  "barrio": "Condominio Valle Austral",
+  "casas": 124,
+  "lat": -53.131398,
+  "lon": -70.919609,
+  "rumbo_calle": 297
+ },
+ {
+  "barrio": "Condominio Brisas del Sur 3",
+  "casas": 123,
+  "lat": -53.173373,
+  "lon": -70.947283,
+  "rumbo_calle": 48
+ },
+ {
+  "barrio": "Villa Andrés Pivcevic Rajcevic",
+  "casas": 123,
+  "lat": -53.12269,
+  "lon": -70.917833,
+  "rumbo_calle": 44
+ },
+ {
+  "barrio": "José Montes",
+  "casas": 121,
+  "lat": -53.146911,
+  "lon": -70.906076,
+  "rumbo_calle": 134
+ },
+ {
+  "barrio": "José Grimaldi",
+  "casas": 119,
+  "lat": -53.139395,
+  "lon": -70.918921,
+  "rumbo_calle": 223
+ },
+ {
+  "barrio": "Villa Helvecia",
+  "casas": 118,
+  "lat": -53.136442,
+  "lon": -70.897047,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Valle Bicentenario 1",
+  "casas": 117,
+  "lat": -53.185091,
+  "lon": -70.947199,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Portal del Estrecho",
+  "casas": 108,
+  "lat": -53.180458,
+  "lon": -70.935949,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Monte Fenton, Sarmiento y Aymond",
+  "casas": 106,
+  "lat": -53.189157,
+  "lon": -70.949251,
+  "rumbo_calle": 172
+ },
+ {
+  "barrio": "El Roble",
+  "casas": 101,
+  "lat": -53.15195,
+  "lon": -70.900274,
+  "rumbo_calle": 29
+ },
+ {
+  "barrio": "Explotadora",
+  "casas": 99,
+  "lat": -53.142615,
+  "lon": -70.889194,
+  "rumbo_calle": 317
+ },
+ {
+  "barrio": "Villa El Bosque",
+  "casas": 98,
+  "lat": -53.132766,
+  "lon": -70.888925,
+  "rumbo_calle": 136
+ },
+ {
+  "barrio": "Lomas del Bosque",
+  "casas": 98,
+  "lat": -53.13124,
+  "lon": -70.894653,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Lynch",
+  "casas": 94,
+  "lat": -53.162678,
+  "lon": -70.945458,
+  "rumbo_calle": 112
+ },
+ {
+  "barrio": "Loteo Patagonia",
+  "casas": 93,
+  "lat": -53.149671,
+  "lon": -70.945303,
+  "rumbo_calle": 53
+ },
+ {
+  "barrio": "Condominio Pioneros 2",
+  "casas": 90,
+  "lat": -53.177048,
+  "lon": -70.948796,
+  "rumbo_calle": 270
+ },
+ {
+  "barrio": "Villa Berna",
+  "casas": 89,
+  "lat": -53.134155,
+  "lon": -70.890388,
+  "rumbo_calle": 348
+ },
+ {
+  "barrio": "Condominio San Ignacio 1",
+  "casas": 87,
+  "lat": -53.152189,
+  "lon": -70.948201,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Población Jardín de la Patagonia Etapa 3",
+  "casas": 82,
+  "lat": -53.144513,
+  "lon": -70.931026,
+  "rumbo_calle": 200
+ },
+ {
+  "barrio": "Villa Pudeto",
+  "casas": 78,
+  "lat": -53.120532,
+  "lon": -70.91912,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Portal del Sur 1",
+  "casas": 78,
+  "lat": -53.182207,
+  "lon": -70.93711,
+  "rumbo_calle": 33
+ },
+ {
+  "barrio": "Loteo Bellavista",
+  "casas": 76,
+  "lat": -53.131816,
+  "lon": -70.89761,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Cumbres Patagonicas",
+  "casas": 74,
+  "lat": -53.162956,
+  "lon": -70.946232,
+  "rumbo_calle": 202
+ },
+ {
+  "barrio": "Ginebra",
+  "casas": 72,
+  "lat": -53.13012,
+  "lon": -70.900414,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Loteo Enrique Abello 1",
+  "casas": 72,
+  "lat": -53.123276,
+  "lon": -70.915737,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Lubano",
+  "casas": 71,
+  "lat": -53.134902,
+  "lon": -70.885123,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Cataratas del Niágara",
+  "casas": 67,
+  "lat": -53.130927,
+  "lon": -70.903446,
+  "rumbo_calle": 47
+ },
+ {
+  "barrio": "Villa Anef",
+  "casas": 67,
+  "lat": -53.181456,
+  "lon": -70.937074,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Pudeto",
+  "casas": 63,
+  "lat": -53.120532,
+  "lon": -70.91912,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Villa Austral",
+  "casas": 58,
+  "lat": -53.129945,
+  "lon": -70.921045,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Condominio San Ignacio 2",
+  "casas": 53,
+  "lat": -53.15029,
+  "lon": -70.946623,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Bitsch",
+  "casas": 48,
+  "lat": -53.150636,
+  "lon": -70.89684,
+  "rumbo_calle": 299
+ },
+ {
+  "barrio": "Villa Pasos Fronterizos",
+  "casas": 48,
+  "lat": -53.144503,
+  "lon": -70.938534,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Condominio San Ignacio 3",
+  "casas": 47,
+  "lat": -53.151015,
+  "lon": -70.948597,
+  "rumbo_calle": 190
+ },
+ {
+  "barrio": "Condominio San Ignacio 6",
+  "casas": 42,
+  "lat": -53.149522,
+  "lon": -70.948516,
+  "rumbo_calle": 349
+ },
+ {
+  "barrio": "Condominio San Ignacio 4",
+  "casas": 25,
+  "lat": -53.150654,
+  "lon": -70.948265,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Condominio Pioneros 1",
+  "casas": 14,
+  "lat": -53.176883,
+  "lon": -70.950281,
+  "rumbo_calle": 180
+ },
+ {
+  "barrio": "Loteo Brisas del Estrecho",
+  "casas": 14,
+  "lat": -53.185767,
+  "lon": -70.938829,
+  "rumbo_calle": 275
+ },
+ {
+  "barrio": "Condomio San Ignacio 5",
+  "casas": 12,
+  "lat": -53.149608,
+  "lon": -70.948505,
+  "rumbo_calle": 33
+ }
+]
